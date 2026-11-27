@@ -1,0 +1,41 @@
+# Diagnoses kie Kling Avatar failures: runs a few input variants in parallel on a short slice of a video's VO. Costs only successful runs.
+name: kie-avatar-test
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        default: hak-data-bocor
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: std-jpg-5s,  model: kling/ai-avatar-standard, img: jpg, dur: 5 }
+          - { name: std-png-5s,  model: kling/ai-avatar-standard, img: png, dur: 5 }
+          - { name: pro-jpg-5s,  model: kling/ai-avatar-pro,      img: jpg, dur: 5 }
+          - { name: std-jpg-3s,  model: kling/ai-avatar-standard, img: jpg, dur: 3 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Run variant
+        env:
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          KIE_AVATAR_MODEL: ${{ matrix.model }}
+        run: |
+          D=videos/${{ inputs.video }}
+          P=$D/assets/presenter/presenter-studio.png
+          if [ "${{ matrix.img }}" = jpg ]; then ffmpeg -v error -y -i $P -q:v 2 /tmp/face.jpg; F=/tmp/face.jpg; else F=$P; fi
+          ffmpeg -v error -y -ss 0 -t ${{ matrix.dur }} -i $D/assets/vo/vo.wav -ar 44100 -ac 1 -b:a 128k /tmp/a.mp3
+          ls -l $F /tmp/a.mp3
+          node plugins/hyperframe-pro/scripts/kie.mjs avatar --image $F --audio /tmp/a.mp3 --out /tmp/out.mp4 2>&1 | tail -15
+          ls -l /tmp/out.mp4
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: ${{ matrix.name }}
+          path: /tmp/out.mp4
