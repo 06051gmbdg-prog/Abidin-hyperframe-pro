@@ -5,7 +5,8 @@ with word timings, then the transcript is aligned to the SCRIPT words (difflib),
 script's own tokens (cue words like "pasal" / "empat" keep matching) with Whisper's timings. Script words Whisper
 heard differently (numbers, names) get times interpolated inside the matched neighbours.
 Output format = tts.mjs words.json: [{id,text,start,end}]. Needs: pip install faster-whisper."""
-import sys, re, json, difflib
+import sys, re, json, difflib, subprocess
+import numpy as np
 from faster_whisper import WhisperModel
 
 audio, script_path, out = sys.argv[1:4]
@@ -13,7 +14,9 @@ script = open(script_path, encoding="utf8").read().split()
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 
 model = WhisperModel("small", device="cpu", compute_type="int8")
-segs, _ = model.transcribe(audio, language="id", word_timestamps=True, initial_prompt=" ".join(script)[:800], vad_filter=False, condition_on_previous_text=False)
+# decode with ffmpeg ourselves (bypasses PyAV version trouble inside faster-whisper)
+pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout, dtype=np.float32)
+segs, _ = model.transcribe(pcm, language="id", word_timestamps=True, initial_prompt=" ".join(script)[:800], vad_filter=False, condition_on_previous_text=False)
 heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words if norm(w.word)]
 if not heard: raise SystemExit("whisper heard no words")
 

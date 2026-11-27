@@ -25,7 +25,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Install Whisper (kie only)
         if: ${{ inputs.tts == 'kie' }}
-        run: pip install --quiet --upgrade "av>=14" faster-whisper
+        run: pip install --quiet faster-whisper numpy
       - name: Voice-over
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
