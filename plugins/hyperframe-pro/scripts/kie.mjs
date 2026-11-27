@@ -5,6 +5,7 @@
 //   node kie.mjs edit   --prompt "..." --image in.png[,in2.png] --out out.png
 //   node kie.mjs video  --image first.png --prompt "..." --out out.mp4 [--duration 6]   # Hailuo 02 Standard i2v, 768P
 //   node kie.mjs avatar --image face.png --audio line.mp3 --out clip.mp4 [--prompt "..."]  # Kling AI Avatar Standard
+//   node kie.mjs tts    --text-file script.txt --voice <voiceId|Name> --out vo.mp3 [--speed 1] [--stability .5] [--similarity .8] [--style .25]   # ElevenLabs Multilingual v2 via kie (NO word timestamps)
 //   node kie.mjs probe                                    # auth check, free
 //   node kie.mjs credit                                   # remaining credits, free (1 credit ≈ $0.005)
 //
@@ -127,6 +128,12 @@ if (cmd === "probe") {
   const dur = +(a.duration || 6) > 6 ? "10" : "6";      // Hailuo 02 clips are 6 s or 10 s
   const urls = await run("hailuo/02-image-to-video-standard", { prompt: a.prompt, image_url: await toUrl(a.image), duration: dur, resolution: "768P", prompt_optimizer: true }, { pollMs: 5000, label: "hailuo-02/i2v" });
   await download(urls[0], a.out); console.log(`${a.out}  ${dur}s`);
+} else if (cmd === "tts") {
+  if (!a["text-file"] || !a.out) throw new Error("tts needs --text-file and --out");
+  const text = fs.readFileSync(a["text-file"], "utf8").trim();
+  const input = { text, voice: a.voice || "Brian", stability: +(a.stability ?? 0.5), similarity_boost: +(a.similarity ?? 0.8), style: +(a.style ?? 0.25), speed: +(a.speed ?? 1), language_code: "" };
+  const urls = await run("elevenlabs/text-to-speech-multilingual-v2", input, { pollMs: 3000, label: "tts-v2" });
+  await download(urls[0], a.out); console.log(`${a.out}  ${text.length} chars (~$${(text.length * 0.00006).toFixed(3)})`);
 } else if (cmd === "avatar") {
   if (!a.image || !a.audio || !a.out) throw new Error("avatar needs --image --audio --out");
   const input = {

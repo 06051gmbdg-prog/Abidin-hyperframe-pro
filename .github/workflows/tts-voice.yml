@@ -1,0 +1,46 @@
+# Makes the voice-over for one video and commits it (assets/vo). tts=kie: voice from kie.ai + Whisper word alignment; tts=elevenlabs: as before.
+name: tts-voice
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder name, e.g. hak-data-bocor"
+        default: hak-data-bocor
+      tts:
+        description: "elevenlabs or kie"
+        type: choice
+        options: [kie, elevenlabs]
+        default: kie
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Whisper (kie only)
+        if: ${{ inputs.tts == 'kie' }}
+        run: pip install --quiet faster-whisper
+      - name: Voice-over
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          TTS_PROVIDER: ${{ inputs.tts }}
+        run: |
+          D="videos/${{ inputs.video }}"
+          [ -f "$D/script.json" ] || { echo "::error::$D not found"; exit 1; }
+          node plugins/hyperframe-pro/scripts/tts.mjs "$D/script.json" "$D/assets/vo"
+          node -e 'const m=require("./'$D'/assets/vo/audio_meta.json");const w=m.scenes[0].words;console.log("words",w.length,"first",JSON.stringify(w.slice(0,6)));console.log("dur",m.scenes[0].duration)'
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "videos/${{ inputs.video }}/assets/vo"
+          git commit -m "VO (${{ inputs.tts }}): ${{ inputs.video }}" || echo "nothing to commit"
+          git pull --rebase -q origin main
+          git push origin HEAD:main

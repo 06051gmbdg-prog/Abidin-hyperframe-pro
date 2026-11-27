@@ -17,7 +17,8 @@ if (!key) {
   const envf = path.join(os.homedir(), ".config/hyperframe-pro/.env");
   if (fs.existsSync(envf)) { const m = fs.readFileSync(envf, "utf8").match(/^ELEVENLABS_API_KEY=(\S+)/m); if (m) key = m[1]; }
 }
-if (!key) throw new Error("ELEVENLABS_API_KEY missing (env or ~/.config/hyperframe-pro/.env)");
+const KIE = (process.env.TTS_PROVIDER || "elevenlabs").toLowerCase() === "kie"; // TTS_PROVIDER=kie: voice from kie.ai + Whisper alignment (see align-words.py)
+if (!key && !KIE) throw new Error("ELEVENLABS_API_KEY missing (env or ~/.config/hyperframe-pro/.env)");
 const cfg = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
 const voiceId = voiceArg || cfg.voiceId || (() => { throw new Error("no voiceId: set `voiceId` in your script.json or pass one as the 3rd arg"); })();
 fs.mkdirSync(outDir, { recursive: true });
@@ -39,7 +40,14 @@ for (let i = 0; i < cfg.scenes.length; i++) {
   const sc = cfg.scenes[i];
   const mp3 = path.join(outDir, `${sc.id}.mp3`), wav = path.join(outDir, `${sc.id}.wav`), wordsPath = path.join(outDir, `${sc.id}.words.json`);
   if (!FORCE && fs.existsSync(wordsPath)) console.warn(`tts: REUSING cached take ${wordsPath} — if the script changed, re-run with --force (a mistake this cost us once)`);
-  if (FORCE || !fs.existsSync(wordsPath)) {
+  if ((FORCE || !fs.existsSync(wordsPath)) && KIE) {
+    const txt = path.join(outDir, `${sc.id}.txt`); fs.writeFileSync(txt, sc.text);
+    const here = path.dirname(new URL(import.meta.url).pathname), vs = cfg.voiceSettings || {};
+    execFileSync("node", [path.join(here, "kie.mjs"), "tts", "--text-file", txt, "--voice", voiceId, "--out", mp3, "--speed", String(vs.speed ?? 1), "--stability", String(vs.stability ?? 0.5), "--similarity", String(vs.similarity_boost ?? 0.8), "--style", String(vs.style ?? 0.25)], { stdio: "inherit", env: process.env });
+    execFileSync("python3", [path.join(here, "align-words.py"), mp3, txt, wordsPath], { stdio: "inherit" });
+    fs.rmSync(txt);
+    console.log(`tts ok (kie) ${sc.id}`);
+  } else if (FORCE || !fs.existsSync(wordsPath)) {
     const body = {
       text: sc.text, model_id: meta.modelId, language_code: cfg.language || "id", seed: cfg.seed ?? 42,
       voice_settings: cfg.voiceSettings || { stability: 0.45, similarity_boost: 0.8, style: 0.25, speed: 1.08, use_speaker_boost: true },
