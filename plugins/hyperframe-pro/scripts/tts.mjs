@@ -43,7 +43,7 @@ for (let i = 0; i < cfg.scenes.length; i++) {
   if ((FORCE || !fs.existsSync(wordsPath)) && KIE) {
     const txt = path.join(outDir, `${sc.id}.txt`); fs.writeFileSync(txt, sc.text);
     const here = path.dirname(new URL(import.meta.url).pathname), vs = cfg.voiceSettings || {};
-    execFileSync("node", [path.join(here, "kie.mjs"), "tts", "--text-file", txt, "--voice", voiceId, "--out", mp3, "--speed", String(vs.speed ?? 1), "--stability", String(vs.stability ?? 0.5), "--similarity", String(vs.similarity_boost ?? 0.8), "--style", String(vs.style ?? 0.25)], { stdio: "inherit", env: process.env });
+    if (FORCE || !fs.existsSync(mp3)) execFileSync("node", [path.join(here, "kie.mjs"), "tts", "--text-file", txt, "--voice", voiceId, "--out", mp3, "--speed", String(vs.speed ?? 1), "--stability", String(vs.stability ?? 0.5), "--similarity", String(vs.similarity_boost ?? 0.8), "--style", String(vs.style ?? 0.25)], { stdio: "inherit", env: process.env });
     execFileSync("python3", [path.join(here, "align-words.py"), mp3, txt, wordsPath], { stdio: "inherit" });
     fs.rmSync(txt);
     console.log(`tts ok (kie) ${sc.id}`);
