@@ -54,9 +54,9 @@ for (const [name, [s, e]] of Object.entries(slices)) {
   const MIN_AUDIO = 2.5;                                   // lip-sync models reject very short audio (kie/Kling: 500 on ~1.5 s) -> send more VO, cut the video back to e-s
   const eSend = Math.min(VO.duration, Math.max(e, s + MIN_AUDIO));
   execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", s.toFixed(3), "-to", eSend.toFixed(3), "-i", path.join(dir, "assets/vo", VO.wav), "-ar", "44100", "-ac", "1", "-b:a", "128k", mp3]);
-  for (let attempt = 1; ; attempt++) {
+  for (let attempt = 1; ; attempt++) {                       // kie/Kling returns random fast "500 internal error": retry with a pause
     try { execFileSync("node", [fal, "avatar", "--image", img, "--audio", mp3, "--out", raw], { stdio: "inherit", env: process.env }); break; }
-    catch (err) { if (attempt >= 2) throw err; console.log("avatar failed, retrying once…"); }
+    catch (err) { if (attempt >= 5) throw err; console.log(`avatar failed (attempt ${attempt}/5), retrying in ${attempt * 15}s…`); await new Promise((r) => setTimeout(r, attempt * 15000)); }
   }
   execFileSync("ffmpeg", ["-v", "error", "-y", "-i", raw, "-an", "-t", (e - s).toFixed(3), "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", fin]);
   fs.rmSync(raw); fs.rmSync(mp3);

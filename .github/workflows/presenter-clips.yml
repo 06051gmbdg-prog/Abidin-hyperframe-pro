@@ -47,7 +47,7 @@ jobs:
           if [ "${{ inputs.dry }}" = "Yes" ]; then node plugins/hyperframe-pro/scripts/presenter-clips.mjs "$D" --dry
           else node plugins/hyperframe-pro/scripts/presenter-clips.mjs "$D"; fi
       - name: Commit VO + clips
-        if: ${{ inputs.dry == 'No' }}
+        if: ${{ always() && inputs.dry == 'No' }}   # commit finished clips even if a later one failed (they cost money)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
