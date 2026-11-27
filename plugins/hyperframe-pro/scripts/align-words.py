@@ -13,12 +13,13 @@ audio, script_path, out = sys.argv[1:4]
 script = open(script_path, encoding="utf8").read().split()
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 
-model = WhisperModel("small", device="cpu", compute_type="int8")
+model = WhisperModel("medium", device="cpu", compute_type="int8")
 # decode with ffmpeg ourselves (bypasses PyAV version trouble inside faster-whisper)
 pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout, dtype=np.float32)
-segs, _ = model.transcribe(pcm, language="id", word_timestamps=True, initial_prompt=" ".join(script)[:800], vad_filter=False, condition_on_previous_text=False)
+segs, _ = model.transcribe(pcm, language="id", word_timestamps=True, beam_size=5, vad_filter=True, vad_parameters=dict(min_silence_duration_ms=300, speech_pad_ms=200), condition_on_previous_text=False)
 heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words if norm(w.word)]
 if not heard: raise SystemExit("whisper heard no words")
+print("HEARD:", " ".join(f"{h[0]}@{h[1]:.2f}" for h in heard)[:3000])
 
 sn = [norm(w) for w in script]; hn = [norm(h[0]) for h in heard]
 start = [None] * len(script); end = [None] * len(script)
