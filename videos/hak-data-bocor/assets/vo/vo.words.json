@@ -1,0 +1,920 @@
+[
+ {
+  "id": "w0",
+  "text": "Data",
+  "start": 6.94,
+  "end": 7.554
+ },
+ {
+  "id": "w1",
+  "text": "Anda",
+  "start": 7.554,
+  "end": 8.169
+ },
+ {
+  "id": "w2",
+  "text": "bocor?",
+  "start": 8.169,
+  "end": 8.936
+ },
+ {
+  "id": "w3",
+  "text": "Perusahaan",
+  "start": 8.936,
+  "end": 10.472
+ },
+ {
+  "id": "w4",
+  "text": "wajib",
+  "start": 10.472,
+  "end": 11.24
+ },
+ {
+  "id": "w5",
+  "text": "memberi",
+  "start": 11.24,
+  "end": 11.26
+ },
+ {
+  "id": "w6",
+  "text": "tahu",
+  "start": 11.24,
+  "end": 11.26
+ },
+ {
+  "id": "w7",
+  "text": "Anda.",
+  "start": 11.241,
+  "end": 11.261
+ },
+ {
+  "id": "w8",
+  "text": "Banyak",
+  "start": 11.242,
+  "end": 11.262
+ },
+ {
+  "id": "w9",
+  "text": "yang",
+  "start": 11.243,
+  "end": 11.263
+ },
+ {
+  "id": "w10",
+  "text": "memilih",
+  "start": 11.243,
+  "end": 11.263
+ },
+ {
+  "id": "w11",
+  "text": "diam.",
+  "start": 11.245,
+  "end": 11.265
+ },
+ {
+  "id": "w12",
+  "text": "Padahal",
+  "start": 11.246,
+  "end": 11.266
+ },
+ {
+  "id": "w13",
+  "text": "Undang-Undang",
+  "start": 11.247,
+  "end": 11.267
+ },
+ {
+  "id": "w14",
+  "text": "Pelindungan",
+  "start": 11.249,
+  "end": 11.269
+ },
+ {
+  "id": "w15",
+  "text": "Data",
+  "start": 11.251,
+  "end": 11.271
+ },
+ {
+  "id": "w16",
+  "text": "Pribadi",
+  "start": 11.252,
+  "end": 11.272
+ },
+ {
+  "id": "w17",
+  "text": "mengatur",
+  "start": 11.253,
+  "end": 11.273
+ },
+ {
+  "id": "w18",
+  "text": "kewajibannya.",
+  "start": 11.255,
+  "end": 11.275
+ },
+ {
+  "id": "w19",
+  "text": "Apa",
+  "start": 11.257,
+  "end": 11.277
+ },
+ {
+  "id": "w20",
+  "text": "kewajibannya?",
+  "start": 11.258,
+  "end": 11.278
+ },
+ {
+  "id": "w21",
+  "text": "Pasal",
+  "start": 11.28,
+  "end": 11.78
+ },
+ {
+  "id": "w22",
+  "text": "empat",
+  "start": 11.78,
+  "end": 11.83
+ },
+ {
+  "id": "w23",
+  "text": "puluh",
+  "start": 11.83,
+  "end": 11.88
+ },
+ {
+  "id": "w24",
+  "text": "enam:",
+  "start": 11.88,
+  "end": 11.93
+ },
+ {
+  "id": "w25",
+  "text": "kalau",
+  "start": 11.93,
+  "end": 11.98
+ },
+ {
+  "id": "w26",
+  "text": "terjadi",
+  "start": 11.98,
+  "end": 12.03
+ },
+ {
+  "id": "w27",
+  "text": "kegagalan",
+  "start": 12.03,
+  "end": 12.08
+ },
+ {
+  "id": "w28",
+  "text": "pelindungan",
+  "start": 12.08,
+  "end": 12.13
+ },
+ {
+  "id": "w29",
+  "text": "data,",
+  "start": 12.13,
+  "end": 12.18
+ },
+ {
+  "id": "w30",
+  "text": "pengendali",
+  "start": 12.18,
+  "end": 12.23
+ },
+ {
+  "id": "w31",
+  "text": "data",
+  "start": 12.23,
+  "end": 12.28
+ },
+ {
+  "id": "w32",
+  "text": "wajib",
+  "start": 12.28,
+  "end": 12.33
+ },
+ {
+  "id": "w33",
+  "text": "memberi",
+  "start": 12.33,
+  "end": 12.38
+ },
+ {
+  "id": "w34",
+  "text": "tahu",
+  "start": 12.38,
+  "end": 12.43
+ },
+ {
+  "id": "w35",
+  "text": "Anda",
+  "start": 12.43,
+  "end": 12.48
+ },
+ {
+  "id": "w36",
+  "text": "secara",
+  "start": 12.48,
+  "end": 12.53
+ },
+ {
+  "id": "w37",
+  "text": "tertulis,",
+  "start": 12.53,
+  "end": 12.58
+ },
+ {
+  "id": "w38",
+  "text": "paling",
+  "start": 12.58,
+  "end": 12.63
+ },
+ {
+  "id": "w39",
+  "text": "lambat",
+  "start": 12.63,
+  "end": 12.68
+ },
+ {
+  "id": "w40",
+  "text": "tiga",
+  "start": 11.78,
+  "end": 12.26
+ },
+ {
+  "id": "w41",
+  "text": "kali",
+  "start": 12.26,
+  "end": 20.82
+ },
+ {
+  "id": "w42",
+  "text": "dua",
+  "start": 20.82,
+  "end": 21.04
+ },
+ {
+  "id": "w43",
+  "text": "puluh",
+  "start": 21.04,
+  "end": 21.3
+ },
+ {
+  "id": "w44",
+  "text": "empat",
+  "start": 21.3,
+  "end": 21.52
+ },
+ {
+  "id": "w45",
+  "text": "jam.",
+  "start": 21.52,
+  "end": 21.8
+ },
+ {
+  "id": "w46",
+  "text": "Isinya",
+  "start": 22.3,
+  "end": 22.775
+ },
+ {
+  "id": "w47",
+  "text": "minimal",
+  "start": 22.775,
+  "end": 23.329
+ },
+ {
+  "id": "w48",
+  "text": "memuat",
+  "start": 23.329,
+  "end": 23.804
+ },
+ {
+  "id": "w49",
+  "text": "data",
+  "start": 23.804,
+  "end": 24.121
+ },
+ {
+  "id": "w50",
+  "text": "apa",
+  "start": 24.121,
+  "end": 24.359
+ },
+ {
+  "id": "w51",
+  "text": "yang",
+  "start": 24.359,
+  "end": 24.675
+ },
+ {
+  "id": "w52",
+  "text": "terungkap,",
+  "start": 24.675,
+  "end": 25.388
+ },
+ {
+  "id": "w53",
+  "text": "kapan",
+  "start": 25.388,
+  "end": 25.784
+ },
+ {
+  "id": "w54",
+  "text": "dan",
+  "start": 25.784,
+  "end": 26.021
+ },
+ {
+  "id": "w55",
+  "text": "bagaimana",
+  "start": 26.021,
+  "end": 26.734
+ },
+ {
+  "id": "w56",
+  "text": "bocornya,",
+  "start": 26.734,
+  "end": 27.367
+ },
+ {
+  "id": "w57",
+  "text": "serta",
+  "start": 27.367,
+  "end": 27.763
+ },
+ {
+  "id": "w58",
+  "text": "upaya",
+  "start": 27.763,
+  "end": 28.159
+ },
+ {
+  "id": "w59",
+  "text": "penanganannya.",
+  "start": 28.159,
+  "end": 29.188
+ },
+ {
+  "id": "w60",
+  "text": "Apa",
+  "start": 29.188,
+  "end": 29.426
+ },
+ {
+  "id": "w61",
+  "text": "hak",
+  "start": 29.426,
+  "end": 29.663
+ },
+ {
+  "id": "w62",
+  "text": "Anda?",
+  "start": 29.663,
+  "end": 29.98
+ },
+ {
+  "id": "w63",
+  "text": "Anda",
+  "start": 29.98,
+  "end": 30.64
+ },
+ {
+  "id": "w64",
+  "text": "berhak",
+  "start": 30.64,
+  "end": 30.98
+ },
+ {
+  "id": "w65",
+  "text": "tahu",
+  "start": 30.98,
+  "end": 31.32
+ },
+ {
+  "id": "w66",
+  "text": "untuk",
+  "start": 31.32,
+  "end": 31.64
+ },
+ {
+  "id": "w67",
+  "text": "apa",
+  "start": 31.64,
+  "end": 32.0
+ },
+ {
+  "id": "w68",
+  "text": "data",
+  "start": 32.0,
+  "end": 32.28
+ },
+ {
+  "id": "w69",
+  "text": "dipakai,",
+  "start": 32.28,
+  "end": 32.96
+ },
+ {
+  "id": "w70",
+  "text": "meminta",
+  "start": 33.36,
+  "end": 33.78
+ },
+ {
+  "id": "w71",
+  "text": "salinannya,",
+  "start": 33.78,
+  "end": 34.4
+ },
+ {
+  "id": "w72",
+  "text": "meminta",
+  "start": 34.78,
+  "end": 35.24
+ },
+ {
+  "id": "w73",
+  "text": "pemrosesan",
+  "start": 35.24,
+  "end": 36.06
+ },
+ {
+  "id": "w74",
+  "text": "dihentikan",
+  "start": 36.06,
+  "end": 36.68
+ },
+ {
+  "id": "w75",
+  "text": "atau",
+  "start": 36.68,
+  "end": 37.38
+ },
+ {
+  "id": "w76",
+  "text": "data",
+  "start": 37.38,
+  "end": 37.64
+ },
+ {
+  "id": "w77",
+  "text": "dihapus,",
+  "start": 37.64,
+  "end": 38.3
+ },
+ {
+  "id": "w78",
+  "text": "dan",
+  "start": 38.3,
+  "end": 38.8
+ },
+ {
+  "id": "w79",
+  "text": "menarik",
+  "start": 38.8,
+  "end": 39.28
+ },
+ {
+  "id": "w80",
+  "text": "persetujuan.",
+  "start": 39.28,
+  "end": 39.94
+ },
+ {
+  "id": "w81",
+  "text": "Hak-hak",
+  "start": 40.44,
+  "end": 40.98
+ },
+ {
+  "id": "w82",
+  "text": "ini",
+  "start": 40.98,
+  "end": 41.26
+ },
+ {
+  "id": "w83",
+  "text": "diatur",
+  "start": 41.26,
+  "end": 41.7
+ },
+ {
+  "id": "w84",
+  "text": "antara",
+  "start": 41.7,
+  "end": 42.08
+ },
+ {
+  "id": "w85",
+  "text": "lain",
+  "start": 42.08,
+  "end": 42.38
+ },
+ {
+  "id": "w86",
+  "text": "di",
+  "start": 42.38,
+  "end": 42.56
+ },
+ {
+  "id": "w87",
+  "text": "pasal",
+  "start": 42.56,
+  "end": 42.88
+ },
+ {
+  "id": "w88",
+  "text": "lima",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "id": "w89",
+  "text": "sampai",
+  "start": 43.12,
+  "end": 43.48
+ },
+ {
+  "id": "w90",
+  "text": "sembilan.",
+  "start": 43.48,
+  "end": 43.96
+ },
+ {
+  "id": "w91",
+  "text": "Kalau",
+  "start": 44.66,
+  "end": 45.0
+ },
+ {
+  "id": "w92",
+  "text": "tidak",
+  "start": 45.0,
+  "end": 45.24
+ },
+ {
+  "id": "w93",
+  "text": "beres?",
+  "start": 45.24,
+  "end": 45.68
+ },
+ {
+  "id": "w94",
+  "text": "Kirim",
+  "start": 46.1,
+  "end": 46.48
+ },
+ {
+  "id": "w95",
+  "text": "email",
+  "start": 46.48,
+  "end": 46.78
+ },
+ {
+  "id": "w96",
+  "text": "resmi",
+  "start": 46.78,
+  "end": 47.32
+ },
+ {
+  "id": "w97",
+  "text": "ke",
+  "start": 47.32,
+  "end": 47.52
+ },
+ {
+  "id": "w98",
+  "text": "kontak",
+  "start": 47.52,
+  "end": 47.92
+ },
+ {
+  "id": "w99",
+  "text": "privasi",
+  "start": 47.92,
+  "end": 48.4
+ },
+ {
+  "id": "w100",
+  "text": "perusahaan,",
+  "start": 48.4,
+  "end": 49.34
+ },
+ {
+  "id": "w101",
+  "text": "dan",
+  "start": 49.34,
+  "end": 49.68
+ },
+ {
+  "id": "w102",
+  "text": "simpan",
+  "start": 49.68,
+  "end": 50.22
+ },
+ {
+  "id": "w103",
+  "text": "bukti",
+  "start": 50.22,
+  "end": 50.6
+ },
+ {
+  "id": "w104",
+  "text": "kirimnya.",
+  "start": 50.6,
+  "end": 51.06
+ },
+ {
+  "id": "w105",
+  "text": "Anda",
+  "start": 51.58,
+  "end": 51.9
+ },
+ {
+  "id": "w106",
+  "text": "juga",
+  "start": 51.9,
+  "end": 52.12
+ },
+ {
+  "id": "w107",
+  "text": "berhak",
+  "start": 52.12,
+  "end": 52.5
+ },
+ {
+  "id": "w108",
+  "text": "menggugat",
+  "start": 52.5,
+  "end": 53.12
+ },
+ {
+  "id": "w109",
+  "text": "dan",
+  "start": 53.12,
+  "end": 53.3
+ },
+ {
+  "id": "w110",
+  "text": "menerima",
+  "start": 53.3,
+  "end": 53.74
+ },
+ {
+  "id": "w111",
+  "text": "ganti",
+  "start": 53.74,
+  "end": 54.08
+ },
+ {
+  "id": "w112",
+  "text": "rugi,",
+  "start": 54.08,
+  "end": 54.5
+ },
+ {
+  "id": "w113",
+  "text": "menurut",
+  "start": 54.86,
+  "end": 55.28
+ },
+ {
+  "id": "w114",
+  "text": "pasal",
+  "start": 55.28,
+  "end": 55.58
+ },
+ {
+  "id": "w115",
+  "text": "dua",
+  "start": 55.58,
+  "end": 55.715
+ },
+ {
+  "id": "w116",
+  "text": "belas.",
+  "start": 55.715,
+  "end": 55.94
+ },
+ {
+  "id": "w117",
+  "text": "Pelanggar",
+  "start": 55.94,
+  "end": 57.16
+ },
+ {
+  "id": "w118",
+  "text": "bisa",
+  "start": 57.16,
+  "end": 57.34
+ },
+ {
+  "id": "w119",
+  "text": "dikenai",
+  "start": 57.34,
+  "end": 57.9
+ },
+ {
+  "id": "w120",
+  "text": "sanksi",
+  "start": 57.9,
+  "end": 58.36
+ },
+ {
+  "id": "w121",
+  "text": "administratif,",
+  "start": 58.36,
+  "end": 59.28
+ },
+ {
+  "id": "w122",
+  "text": "dendanya",
+  "start": 59.72,
+  "end": 60.1
+ },
+ {
+  "id": "w123",
+  "text": "paling",
+  "start": 60.1,
+  "end": 60.36
+ },
+ {
+  "id": "w124",
+  "text": "tinggi",
+  "start": 60.36,
+  "end": 60.84
+ },
+ {
+  "id": "w125",
+  "text": "dua",
+  "start": 60.84,
+  "end": 60.913
+ },
+ {
+  "id": "w126",
+  "text": "persen",
+  "start": 60.913,
+  "end": 61.06
+ },
+ {
+  "id": "w127",
+  "text": "dari",
+  "start": 61.44,
+  "end": 61.9
+ },
+ {
+  "id": "w128",
+  "text": "pendapatan",
+  "start": 61.9,
+  "end": 62.52
+ },
+ {
+  "id": "w129",
+  "text": "tahunan.",
+  "start": 62.52,
+  "end": 63.02
+ },
+ {
+  "id": "w130",
+  "text": "Namun",
+  "start": 63.44,
+  "end": 63.78
+ },
+ {
+  "id": "w131",
+  "text": "lembaga",
+  "start": 63.78,
+  "end": 64.14
+ },
+ {
+  "id": "w132",
+  "text": "pengawasnya",
+  "start": 64.14,
+  "end": 64.86
+ },
+ {
+  "id": "w133",
+  "text": "belum",
+  "start": 64.86,
+  "end": 65.2
+ },
+ {
+  "id": "w134",
+  "text": "resmi",
+  "start": 65.2,
+  "end": 65.58
+ },
+ {
+  "id": "w135",
+  "text": "terbentuk,",
+  "start": 65.58,
+  "end": 66.12
+ },
+ {
+  "id": "w136",
+  "text": "jadi",
+  "start": 66.4,
+  "end": 66.62
+ },
+ {
+  "id": "w137",
+  "text": "penegakannya",
+  "start": 66.62,
+  "end": 67.36
+ },
+ {
+  "id": "w138",
+  "text": "masih",
+  "start": 67.36,
+  "end": 67.62
+ },
+ {
+  "id": "w139",
+  "text": "menunggu.",
+  "start": 67.62,
+  "end": 68.14
+ },
+ {
+  "id": "w140",
+  "text": "Informasi",
+  "start": 68.54,
+  "end": 69.18
+ },
+ {
+  "id": "w141",
+  "text": "umum,",
+  "start": 69.18,
+  "end": 69.6
+ },
+ {
+  "id": "w142",
+  "text": "bukan",
+  "start": 69.6,
+  "end": 70.22
+ },
+ {
+  "id": "w143",
+  "text": "nasihat",
+  "start": 70.22,
+  "end": 70.7
+ },
+ {
+  "id": "w144",
+  "text": "hukum.",
+  "start": 70.7,
+  "end": 71.14
+ },
+ {
+  "id": "w145",
+  "text": "Untuk",
+  "start": 71.6,
+  "end": 71.88
+ },
+ {
+  "id": "w146",
+  "text": "kasus",
+  "start": 71.88,
+  "end": 72.28
+ },
+ {
+  "id": "w147",
+  "text": "Anda,",
+  "start": 72.28,
+  "end": 72.54
+ },
+ {
+  "id": "w148",
+  "text": "konsultasikan",
+  "start": 72.54,
+  "end": 73.64
+ },
+ {
+  "id": "w149",
+  "text": "ke",
+  "start": 73.64,
+  "end": 73.809
+ },
+ {
+  "id": "w150",
+  "text": "advokat",
+  "start": 73.809,
+  "end": 74.4
+ },
+ {
+  "id": "w151",
+  "text": "atau",
+  "start": 74.4,
+  "end": 74.6
+ },
+ {
+  "id": "w152",
+  "text": "LBH.",
+  "start": 74.6,
+  "end": 75.16
+ }
+]
