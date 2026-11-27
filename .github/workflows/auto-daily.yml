@@ -1,6 +1,6 @@
 # Otomatis: 2 video otomotif per hari (naskah Anthropic API + footage Pixabay + presenter lip-sync fal + suara ElevenLabs),
 # render, lalu jadwalkan ke Buffer (YouTube/Instagram/Facebook) jam 12:00 dan 16:00 WIB hari itu.
-# Secrets: ANTHROPIC_API_KEY, PIXABAY_API_KEY, ELEVENLABS_API_KEY, FAL_KEY, BUFFER_TOKEN
+# Secrets: ANTHROPIC_API_KEY, PIXABAY_API_KEY, ELEVENLABS_API_KEY, FAL_KEY (provider=fal) atau KIE_API_KEY (provider=kie), BUFFER_TOKEN
 name: auto-daily
 on:
   # schedule NONAKTIF sampai footage Pixabay terbukti relevan. Aktifkan lagi dengan memulihkan:
@@ -16,6 +16,11 @@ on:
         type: choice
         default: full
         options: [full, dry]
+      provider:
+        description: "Penyedia presenter lip-sync: fal atau kie (kie butuh secret KIE_API_KEY)"
+        type: choice
+        default: fal
+        options: [fal, kie]
       resume:
         description: "yes = lanjutkan setelah ada video gagal (kegagalan lama diakui)"
         type: choice
@@ -44,6 +49,8 @@ jobs:
           P: ${{ secrets.PIXABAY_API_KEY }}
           E: ${{ secrets.ELEVENLABS_API_KEY }}
           F: ${{ secrets.FAL_KEY }}
+          K: ${{ secrets.KIE_API_KEY }}
+          PROVIDER: ${{ inputs.provider || 'fal' }}
           B: ${{ secrets.BUFFER_TOKEN }}
           MODE: ${{ inputs.mode || 'full' }}
         run: |
@@ -52,7 +59,7 @@ jobs:
           [ -n "$P" ] || miss="$miss PIXABAY_API_KEY"
           if [ "$MODE" = full ]; then
             [ -n "$E" ] || miss="$miss ELEVENLABS_API_KEY"
-            [ -n "$F" ] || miss="$miss FAL_KEY"
+            if [ "$PROVIDER" = kie ]; then [ -n "$K" ] || miss="$miss KIE_API_KEY"; else [ -n "$F" ] || miss="$miss FAL_KEY"; fi
             [ -n "$B" ] || miss="$miss BUFFER_TOKEN"
           fi
           if [ -n "$miss" ]; then echo "::error::Secret belum diisi:$miss (Settings > Secrets and variables > Actions)"; exit 1; fi
@@ -62,6 +69,8 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          PROVIDER: ${{ inputs.provider || 'fal' }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           COUNT: ${{ inputs.count || '2' }}

@@ -1,6 +1,6 @@
 # Makes the lip-sync presenter clips (hook + closing) for a video that has assets/presenter/presenter.png.
 # Steps: ElevenLabs VO (cached, committed) -> cut audio at the cue words -> Kling Avatar v2 Standard (~$0.056/s, ~20 s total) -> commit clips.
-# dry=Yes only computes the slices and the price, no fal call. Needs secrets ELEVENLABS_API_KEY and FAL_KEY.
+# dry=Yes only computes the slices and the price, no fal call. Needs secrets ELEVENLABS_API_KEY and FAL_KEY (provider=fal) or KIE_API_KEY (provider=kie).
 name: presenter-clips
 on:
   workflow_dispatch:
@@ -8,6 +8,11 @@ on:
       video:
         description: "Video folder name, e.g. hemat-listrik"
         default: hemat-listrik
+      provider:
+        description: "fal or kie (kie.ai needs secret KIE_API_KEY)"
+        type: choice
+        options: [fal, kie]
+        default: fal
       dry:
         description: "Yes = only compute slices + price (free for fal)"
         type: choice
@@ -35,6 +40,8 @@ jobs:
       - name: Presenter clips
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          PROVIDER: ${{ inputs.provider }}
         run: |
           D="videos/${{ inputs.video }}"
           if [ "${{ inputs.dry }}" = "Yes" ]; then node plugins/hyperframe-pro/scripts/presenter-clips.mjs "$D" --dry

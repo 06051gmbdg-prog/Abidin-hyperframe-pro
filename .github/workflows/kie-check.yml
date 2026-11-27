@@ -1,0 +1,18 @@
+# Checks the KIE_API_KEY secret and reads the kie.ai credit balance. Free, generates nothing.
+name: kie-check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Probe + credit
+        env:
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+        run: |
+          [ -n "$KIE_API_KEY" ] || { echo "::error::Secret KIE_API_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; }
+          node plugins/hyperframe-pro/scripts/kie.mjs probe
+          node plugins/hyperframe-pro/scripts/kie.mjs credit

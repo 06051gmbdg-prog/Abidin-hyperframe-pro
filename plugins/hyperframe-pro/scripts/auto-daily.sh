@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Buat COUNT video otomotif (default 2) dan jadwalkan ke Buffer jam 12:00 dan 16:00 WIB hari ini.
-# Env: COUNT, MODE (full|dry), secrets: ANTHROPIC_API_KEY PIXABAY_API_KEY ELEVENLABS_API_KEY FAL_KEY BUFFER_TOKEN, GH_TOKEN
+# Env: COUNT, MODE (full|dry), secrets: ANTHROPIC_API_KEY PIXABAY_API_KEY ELEVENLABS_API_KEY FAL_KEY|KIE_API_KEY (PROVIDER=fal|kie) BUFFER_TOKEN, GH_TOKEN
 set -uo pipefail
 S=plugins/hyperframe-pro/scripts
 SLOTS=("12:00" "16:00")
@@ -24,7 +24,7 @@ make_one() {
   if [ "$MODE" = dry ]; then set_status "$slug" draft "mode dry"; commit_meta "$slug"; return 0; fi
   fail() { echo "::error::$slug: $1"; set_status "$slug" failed "$1"; commit_meta "$slug"; return 1; }
   node $S/tts.mjs "$D/script.json" "$D/assets/vo" || { fail "suara (ElevenLabs) gagal"; return 1; }
-  node $S/presenter-clips.mjs "$D" || { fail "presenter lip-sync (fal/Kling) gagal, cek saldo fal"; return 1; }
+  node $S/presenter-clips.mjs "$D" || { fail "presenter lip-sync (${PROVIDER:-fal}/Kling) gagal, cek saldo ${PROVIDER:-fal}"; return 1; }
   node "$D/build.mjs" "$D" || { fail "build pertama gagal"; return 1; }
   node $S/auto-video.mjs prep "$D" || { fail "penyesuaian klip Pixabay gagal"; return 1; }
   node "$D/build.mjs" "$D" || { fail "build kedua gagal"; return 1; }

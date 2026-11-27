@@ -1,11 +1,15 @@
 // presenter-clips.mjs — cut the hook + closing audio out of the video's VO and make lip-sync presenter clips.
-// usage: node presenter-clips.mjs <videoDir> [--dry]      (needs assets/vo/audio_meta.json from tts.mjs, FAL_KEY unless --dry)
+// usage: node presenter-clips.mjs <videoDir> [--dry]      (needs assets/vo/audio_meta.json from tts.mjs, FAL_KEY or KIE_API_KEY unless --dry)
+// PROVIDER=fal (default) | kie  picks the lip-sync backend (fal.mjs or kie.mjs, same CLI).
 // storyboard.json: hookEnd = cue word where the hook ends, endStart = cue word where the closing starts, presenterImage.
 // Writes <videoDir>/assets/presenter/{hook,end}.mp4 (1080x1920, 30 fps, silent) and slices.json.
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 const dir = process.argv[2]; const dry = process.argv.includes("--dry");
+const PROVIDER = (process.env.PROVIDER || "fal").toLowerCase();
+if (!["fal", "kie"].includes(PROVIDER)) throw new Error(`PROVIDER must be fal or kie, got ${PROVIDER}`);
+const PER_SEC = PROVIDER === "kie" ? 0.0505 : 0.0562;
 const SB = JSON.parse(fs.readFileSync(path.join(dir, "storyboard.json"), "utf8"));
 const meta = JSON.parse(fs.readFileSync(path.join(dir, "assets/vo/audio_meta.json"), "utf8"));
 const VO = meta.scenes[0], out = path.join(dir, "assets/presenter");
@@ -41,9 +45,9 @@ if (SB.perScene) {
 }
 fs.writeFileSync(path.join(out, "slices.json"), JSON.stringify(slices, null, 1));
 const total = Object.values(slices).reduce((a, [s, e]) => a + (e - s), 0);
-console.log(`${Object.entries(slices).map(([k, [a, b]]) => `${k} ${a}-${b}`).join(", ")}  → ${total.toFixed(1)}s of lip-sync ≈ $${(total * 0.0562).toFixed(2)}`);
+console.log(`${Object.entries(slices).map(([k, [a, b]]) => `${k} ${a}-${b}`).join(", ")}  → ${total.toFixed(1)}s of lip-sync ≈ $${(total * PER_SEC).toFixed(2)} (${PROVIDER})`);
 if (dry) process.exit(0);
-const fal = new URL("./fal.mjs", import.meta.url).pathname;
+const fal = new URL(`./${PROVIDER}.mjs`, import.meta.url).pathname;
 for (const [name, [s, e]] of Object.entries(slices)) {
   if (fs.existsSync(path.join(out, `${name}.mp4`))) { console.log(`${name}.mp4 exists, skip`); continue; }
   const mp3 = path.join(out, `${name}.mp3`), raw = path.join(out, `${name}.raw.mp4`), fin = path.join(out, `${name}.mp4`);

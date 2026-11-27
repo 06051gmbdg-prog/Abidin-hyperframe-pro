@@ -1,8 +1,8 @@
-# Generates ONE paid asset with fal.ai and commits it to the repo, so later renders reuse it for free.
+# Generates ONE paid asset with fal.ai (default) or kie.ai (provider=kie) and commits it to the repo, so later renders reuse it for free.
 #   action = probe : checks the FAL_KEY works. Free. Run this first.
 #   action = image : one still (gpt-image-2). Look at it before spending on a video.
 #   action = video : animates an existing still (image-to-video, 768P, max 10 s).
-# Needs the repo secret FAL_KEY.
+# Needs the repo secret FAL_KEY (provider=fal) or KIE_API_KEY (provider=kie).
 name: generate-footage
 on:
   workflow_dispatch:
@@ -12,6 +12,11 @@ on:
         type: choice
         options: [probe, image, video, edit]
         default: probe
+      provider:
+        description: "fal or kie (kie.ai needs secret KIE_API_KEY)"
+        type: choice
+        options: [fal, kie]
+        default: fal
       name:
         description: "File name without extension"
         default: hook-bank
@@ -40,12 +45,17 @@ jobs:
           node-version: 22
       - name: Check secret
         env:
-          KEY: ${{ secrets.FAL_KEY }}
+          FAL: ${{ secrets.FAL_KEY }}
+          KIE: ${{ secrets.KIE_API_KEY }}
+          PROVIDER: ${{ inputs.provider }}
         run: |
-          if [ -z "$KEY" ]; then echo "::error::Secret FAL_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; fi
-      - name: Run fal.ai
+          if [ "$PROVIDER" = kie ]; then [ -n "$KIE" ] || { echo "::error::Secret KIE_API_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; }
+          else [ -n "$FAL" ] || { echo "::error::Secret FAL_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; }; fi
+      - name: Run generator
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          PROVIDER: ${{ inputs.provider }}
           ACTION: ${{ inputs.action }}
           NAME: ${{ inputs.name }}
           PROMPT: ${{ inputs.prompt }}
@@ -55,17 +65,18 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$FOLDER"
+          GEN="plugins/hyperframe-pro/scripts/$PROVIDER.mjs"
           case "$ACTION" in
             probe)
-              node plugins/hyperframe-pro/scripts/fal.mjs probe ;;
+              node "$GEN" probe ;;
             image)
-              node plugins/hyperframe-pro/scripts/fal.mjs image --prompt "$PROMPT" --size 1088x1920 --out "$FOLDER/$NAME.png" ;;
+              node "$GEN" image --prompt "$PROMPT" --size 1088x1920 --out "$FOLDER/$NAME.png" ;;
             edit)
               for f in ${SRC//,/ }; do [ -f "$f" ] || { echo "::error::source_image '$f' not found in the repo"; exit 1; }; done
-              node plugins/hyperframe-pro/scripts/fal.mjs edit --image "$SRC" --prompt "$PROMPT" --out "$FOLDER/$NAME.png" ;;
+              node "$GEN" edit --image "$SRC" --prompt "$PROMPT" --out "$FOLDER/$NAME.png" ;;
             video)
               [ -f "$SRC" ] || { echo "::error::source_image '$SRC' not found in the repo"; exit 1; }
-              node plugins/hyperframe-pro/scripts/fal.mjs video --image "$SRC" --prompt "$PROMPT" --duration "$DUR" --resolution 768P --out "$FOLDER/$NAME.mp4" ;;
+              node "$GEN" video --image "$SRC" --prompt "$PROMPT" --duration "$DUR" --resolution 768P --out "$FOLDER/$NAME.mp4" ;;
           esac
       - name: Commit the result
         if: ${{ inputs.action != 'probe' }}
