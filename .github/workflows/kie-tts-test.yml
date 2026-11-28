@@ -1,0 +1,33 @@
+# Short kie.ai TTS test for one voice (id or name). Costs ~$0.01. Uploads the mp3 as an artifact.
+name: kie-tts-test
+on:
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: "ElevenLabs voice id or name"
+        default: zmqLb9Ysr8fUvDD7hXK8
+      text:
+        description: "Test sentence"
+        default: "Data Anda bocor? Perusahaan wajib memberi tahu Anda. Ini hak Anda menurut Undang-Undang Pelindungan Data Pribadi."
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: TTS
+        env:
+          KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
+          TXT: ${{ inputs.text }}
+          VOICE: ${{ inputs.voice }}
+        run: |
+          printf '%s' "$TXT" > /tmp/t.txt
+          node plugins/hyperframe-pro/scripts/kie.mjs tts --text-file /tmp/t.txt --voice "$VOICE" --out /tmp/test.mp3 --stability 0.4 --style 0.4 2>&1 | tail -8
+          ls -l /tmp/test.mp3
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: voice-test
+          path: /tmp/test.mp3
