@@ -48,3 +48,6 @@ Tiru di HyperFrames (aset sendiri saja):
 - Visual AI: gambar dibuat dengan gpt-image-2 (lewat fal.ai, quality high) dengan arahan gaya konsisten per video; periksa tiap gambar sebelum lanjut.
 - Image-to-video: lebih banyak adegan bergerak (bukan hanya 3), durasi pas dengan kalimat.
 - Motion grafik: animasi diagram/infografik buatan kode di tiap video (seperti penampang rem tromol), bukan hanya kartu.
+
+## Suara default channel (dipilih 28 Nov 2026)
+George (ElevenLabs premade, voiceId `JBFqnCBsd6RMkjVDRZzb`), mode ramah/akrab: stability 0.4, similarity 0.75, style 0.4. Dibuat lewat kie.ai (`TTS_PROVIDER=kie`, timestamp kata dari Whisper) selama ElevenLabs bermasalah pembayaran. Suara Zan (`zmqLb9Ysr8fUvDD7hXK8`, Voice Library) tidak bisa lewat kie (daftar suara kie terbatas); hanya lewat akun ElevenLabs sendiri.

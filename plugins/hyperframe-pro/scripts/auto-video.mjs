@@ -193,7 +193,9 @@ for (const g of narr.segs) {
 fs.writeFileSync(path.join(dir, "publish/sources.txt"), sources.join("\n") + "\n");
 
 const base = readJson(path.join(ROOT, "videos/damai-kecelakaan/script.json"));
-writeJson(path.join(dir, "script.json"), { ...base, slug, scenes: [{ id: "vo", text: narr.text }] });
+// Suara default channel: George (ElevenLabs premade, hangat), gaya ramah/akrab. Ganti lewat env AUTO_VOICE_ID.
+const VOICE_ID = process.env.AUTO_VOICE_ID || "JBFqnCBsd6RMkjVDRZzb";
+writeJson(path.join(dir, "script.json"), { ...base, slug, voiceId: VOICE_ID, voiceSettings: { ...base.voiceSettings, stability: 0.4, similarity_boost: 0.75, style: 0.4, speed: 1.0 }, scenes: [{ id: "vo", text: narr.text }] });
 writeJson(path.join(dir, "storyboard.json"), { presenterImage: "presenter-studio.png", light: true, darkPresenter: true, perScene: true, keys: [], scenes });
 
 const caption = `${plan.caption.trim()}\n\n🛒 Produk terkait: ${PRODUCT.link}\n(Cek harga, spesifikasi, dan ulasan pembeli di listing. Pastikan cocok dengan kendaraan Anda.)\n\n⚠️ Info edukasi umum. Untuk komponen keselamatan, periksakan ke bengkel.`;
