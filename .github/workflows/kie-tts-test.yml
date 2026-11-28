@@ -37,3 +37,18 @@ jobs:
         with:
           name: voice-${{ matrix.v.n }}
           path: /tmp/test.mp3
+  publish:
+    needs: t
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: samples
+      - name: Push samples to branch voice-tests
+        run: |
+          mkdir out && for d in samples/voice-*; do n=${d#samples/voice-}; cp "$d/test.mp3" "out/$n.mp3"; done
+          cd out && git init -q -b voice-tests && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "voice samples" && git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" voice-tests
