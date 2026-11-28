@@ -69,7 +69,7 @@ jobs:
           if [ "$MODE" = full ]; then
             if [ "$TTS" = elevenlabs ]; then [ -n "$E" ] || miss="$miss ELEVENLABS_API_KEY"; fi
             if [ "$PROVIDER" = kie ] || [ "$TTS" != elevenlabs ]; then [ -n "$K" ] || miss="$miss KIE_API_KEY"; fi
-            if [ "$PROVIDER" != kie ]; then [ -n "$K" ] || miss="$miss KIE_API_KEY"; else [ -n "$F" ] || miss="$miss FAL_KEY"; fi
+            if [ "$PROVIDER" != kie ]; then [ -n "$F" ] || miss="$miss FAL_KEY"; fi
             [ -n "$B" ] || miss="$miss BUFFER_TOKEN"
           fi
           if [ -n "$miss" ]; then echo "::error::Secret belum diisi:$miss (Settings > Secrets and variables > Actions)"; exit 1; fi
