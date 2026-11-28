@@ -1,0 +1,896 @@
+[
+ {
+  "id": "w0",
+  "text": "Keluarga",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "id": "w1",
+  "text": "Anda",
+  "start": 0.64,
+  "end": 0.86
+ },
+ {
+  "id": "w2",
+  "text": "kecelakaan",
+  "start": 0.86,
+  "end": 1.5
+ },
+ {
+  "id": "w3",
+  "text": "di",
+  "start": 1.5,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "jalan?",
+  "start": 1.68,
+  "end": 2.22
+ },
+ {
+  "id": "w5",
+  "text": "Tunggu",
+  "start": 2.59,
+  "end": 2.87
+ },
+ {
+  "id": "w6",
+  "text": "dulu,",
+  "start": 2.87,
+  "end": 3.13
+ },
+ {
+  "id": "w7",
+  "text": "jangan",
+  "start": 3.31,
+  "end": 3.49
+ },
+ {
+  "id": "w8",
+  "text": "buru-buru",
+  "start": 3.49,
+  "end": 3.97
+ },
+ {
+  "id": "w9",
+  "text": "damai",
+  "start": 3.97,
+  "end": 4.31
+ },
+ {
+  "id": "w10",
+  "text": "di",
+  "start": 4.31,
+  "end": 4.45
+ },
+ {
+  "id": "w11",
+  "text": "tempat.",
+  "start": 4.45,
+  "end": 5.05
+ },
+ {
+  "id": "w12",
+  "text": "Apa",
+  "start": 5.6,
+  "end": 5.76
+ },
+ {
+  "id": "w13",
+  "text": "yang",
+  "start": 5.76,
+  "end": 5.94
+ },
+ {
+  "id": "w14",
+  "text": "harus",
+  "start": 5.94,
+  "end": 6.2
+ },
+ {
+  "id": "w15",
+  "text": "didahulukan?",
+  "start": 6.2,
+  "end": 6.86
+ },
+ {
+  "id": "w16",
+  "text": "Keselamatan.",
+  "start": 7.36,
+  "end": 8.0
+ },
+ {
+  "id": "w17",
+  "text": "Amankan",
+  "start": 8.61,
+  "end": 9.01
+ },
+ {
+  "id": "w18",
+  "text": "lokasi,",
+  "start": 9.01,
+  "end": 9.49
+ },
+ {
+  "id": "w19",
+  "text": "panggil",
+  "start": 9.63,
+  "end": 9.89
+ },
+ {
+  "id": "w20",
+  "text": "bantuan,",
+  "start": 9.89,
+  "end": 10.57
+ },
+ {
+  "id": "w21",
+  "text": "dan",
+  "start": 10.71,
+  "end": 10.91
+ },
+ {
+  "id": "w22",
+  "text": "jangan",
+  "start": 10.91,
+  "end": 11.17
+ },
+ {
+  "id": "w23",
+  "text": "pindahkan",
+  "start": 11.17,
+  "end": 11.75
+ },
+ {
+  "id": "w24",
+  "text": "korban",
+  "start": 11.75,
+  "end": 12.11
+ },
+ {
+  "id": "w25",
+  "text": "yang",
+  "start": 12.11,
+  "end": 12.29
+ },
+ {
+  "id": "w26",
+  "text": "dicurigai",
+  "start": 12.29,
+  "end": 12.91
+ },
+ {
+  "id": "w27",
+  "text": "cedera",
+  "start": 12.91,
+  "end": 13.29
+ },
+ {
+  "id": "w28",
+  "text": "serius,",
+  "start": 13.29,
+  "end": 14.03
+ },
+ {
+  "id": "w29",
+  "text": "kecuali",
+  "start": 14.05,
+  "end": 14.65
+ },
+ {
+  "id": "w30",
+  "text": "ada",
+  "start": 14.65,
+  "end": 14.89
+ },
+ {
+  "id": "w31",
+  "text": "bahaya",
+  "start": 14.89,
+  "end": 15.21
+ },
+ {
+  "id": "w32",
+  "text": "langsung.",
+  "start": 15.21,
+  "end": 15.77
+ },
+ {
+  "id": "w33",
+  "text": "Lalu",
+  "start": 16.56,
+  "end": 16.8
+ },
+ {
+  "id": "w34",
+  "text": "apa?",
+  "start": 16.8,
+  "end": 17.06
+ },
+ {
+  "id": "w35",
+  "text": "Pastikan",
+  "start": 17.28,
+  "end": 17.68
+ },
+ {
+  "id": "w36",
+  "text": "korban",
+  "start": 17.68,
+  "end": 18.1
+ },
+ {
+  "id": "w37",
+  "text": "mendapat",
+  "start": 18.1,
+  "end": 18.52
+ },
+ {
+  "id": "w38",
+  "text": "pertolongan",
+  "start": 18.52,
+  "end": 19.12
+ },
+ {
+  "id": "w39",
+  "text": "medis,",
+  "start": 19.12,
+  "end": 19.54
+ },
+ {
+  "id": "w40",
+  "text": "dan",
+  "start": 19.54,
+  "end": 19.86
+ },
+ {
+  "id": "w41",
+  "text": "catat",
+  "start": 19.86,
+  "end": 20.26
+ },
+ {
+  "id": "w42",
+  "text": "identitas",
+  "start": 20.26,
+  "end": 20.84
+ },
+ {
+  "id": "w43",
+  "text": "pihak",
+  "start": 20.84,
+  "end": 21.14
+ },
+ {
+  "id": "w44",
+  "text": "yang",
+  "start": 21.14,
+  "end": 21.4
+ },
+ {
+  "id": "w45",
+  "text": "terlibat.",
+  "start": 21.4,
+  "end": 22.06
+ },
+ {
+  "id": "w46",
+  "text": "Bagaimana",
+  "start": 22.63,
+  "end": 23.05
+ },
+ {
+  "id": "w47",
+  "text": "soal",
+  "start": 23.05,
+  "end": 23.35
+ },
+ {
+  "id": "w48",
+  "text": "santunan?",
+  "start": 23.35,
+  "end": 24.01
+ },
+ {
+  "id": "w49",
+  "text": "Dalam",
+  "start": 24.29,
+  "end": 24.57
+ },
+ {
+  "id": "w50",
+  "text": "kondisi",
+  "start": 24.57,
+  "end": 24.97
+ },
+ {
+  "id": "w51",
+  "text": "tertentu,",
+  "start": 24.97,
+  "end": 25.59
+ },
+ {
+  "id": "w52",
+  "text": "korban",
+  "start": 25.67,
+  "end": 25.99
+ },
+ {
+  "id": "w53",
+  "text": "kecelakaan",
+  "start": 25.99,
+  "end": 26.65
+ },
+ {
+  "id": "w54",
+  "text": "lalu",
+  "start": 26.65,
+  "end": 26.87
+ },
+ {
+  "id": "w55",
+  "text": "lintas",
+  "start": 26.87,
+  "end": 27.55
+ },
+ {
+  "id": "w56",
+  "text": "bisa",
+  "start": 27.55,
+  "end": 27.87
+ },
+ {
+  "id": "w57",
+  "text": "memperoleh",
+  "start": 27.87,
+  "end": 28.37
+ },
+ {
+  "id": "w58",
+  "text": "santunan",
+  "start": 28.37,
+  "end": 28.89
+ },
+ {
+  "id": "w59",
+  "text": "Jasa",
+  "start": 28.89,
+  "end": 29.19
+ },
+ {
+  "id": "w60",
+  "text": "Raharja,",
+  "start": 29.19,
+  "end": 29.89
+ },
+ {
+  "id": "w61",
+  "text": "sesuai",
+  "start": 30.13,
+  "end": 30.39
+ },
+ {
+  "id": "w62",
+  "text": "aturan",
+  "start": 30.39,
+  "end": 30.81
+ },
+ {
+  "id": "w63",
+  "text": "dan",
+  "start": 30.81,
+  "end": 30.99
+ },
+ {
+  "id": "w64",
+  "text": "hasil",
+  "start": 30.99,
+  "end": 31.33
+ },
+ {
+  "id": "w65",
+  "text": "verifikasi.",
+  "start": 31.33,
+  "end": 32.11
+ },
+ {
+  "id": "w66",
+  "text": "Tidak",
+  "start": 32.45,
+  "end": 32.73
+ },
+ {
+  "id": "w67",
+  "text": "semua",
+  "start": 32.73,
+  "end": 32.99
+ },
+ {
+  "id": "w68",
+  "text": "kejadian",
+  "start": 32.99,
+  "end": 33.49
+ },
+ {
+  "id": "w69",
+  "text": "otomatis",
+  "start": 33.49,
+  "end": 34.11
+ },
+ {
+  "id": "w70",
+  "text": "memenuhi",
+  "start": 34.11,
+  "end": 34.57
+ },
+ {
+  "id": "w71",
+  "text": "syarat.",
+  "start": 34.57,
+  "end": 35.19
+ },
+ {
+  "id": "w72",
+  "text": "Dokumen",
+  "start": 35.7,
+  "end": 36.02
+ },
+ {
+  "id": "w73",
+  "text": "apa",
+  "start": 36.02,
+  "end": 36.26
+ },
+ {
+  "id": "w74",
+  "text": "yang",
+  "start": 36.26,
+  "end": 36.48
+ },
+ {
+  "id": "w75",
+  "text": "diurus?",
+  "start": 36.48,
+  "end": 37.2
+ },
+ {
+  "id": "w76",
+  "text": "Koordinasi",
+  "start": 37.6,
+  "end": 38.18
+ },
+ {
+  "id": "w77",
+  "text": "dengan",
+  "start": 38.18,
+  "end": 38.46
+ },
+ {
+  "id": "w78",
+  "text": "kepolisian",
+  "start": 38.46,
+  "end": 39.12
+ },
+ {
+  "id": "w79",
+  "text": "untuk",
+  "start": 39.12,
+  "end": 39.42
+ },
+ {
+  "id": "w80",
+  "text": "laporan",
+  "start": 39.42,
+  "end": 39.88
+ },
+ {
+  "id": "w81",
+  "text": "kecelakaan,",
+  "start": 39.88,
+  "end": 40.78
+ },
+ {
+  "id": "w82",
+  "text": "rumah",
+  "start": 40.96,
+  "end": 41.16
+ },
+ {
+  "id": "w83",
+  "text": "sakit,",
+  "start": 41.16,
+  "end": 41.7
+ },
+ {
+  "id": "w84",
+  "text": "dan",
+  "start": 41.8,
+  "end": 41.94
+ },
+ {
+  "id": "w85",
+  "text": "Jasa",
+  "start": 41.94,
+  "end": 42.26
+ },
+ {
+  "id": "w86",
+  "text": "Raharja.",
+  "start": 42.26,
+  "end": 43.04
+ },
+ {
+  "id": "w87",
+  "text": "Tanyakan",
+  "start": 43.51,
+  "end": 43.85
+ },
+ {
+  "id": "w88",
+  "text": "dokumen",
+  "start": 43.85,
+  "end": 44.25
+ },
+ {
+  "id": "w89",
+  "text": "yang",
+  "start": 44.25,
+  "end": 44.43
+ },
+ {
+  "id": "w90",
+  "text": "dibutuhkan",
+  "start": 44.43,
+  "end": 45.03
+ },
+ {
+  "id": "w91",
+  "text": "untuk",
+  "start": 45.03,
+  "end": 45.29
+ },
+ {
+  "id": "w92",
+  "text": "kasus",
+  "start": 45.29,
+  "end": 45.69
+ },
+ {
+  "id": "w93",
+  "text": "Anda.",
+  "start": 45.69,
+  "end": 46.09
+ },
+ {
+  "id": "w94",
+  "text": "Bagaimana",
+  "start": 46.69,
+  "end": 47.01
+ },
+ {
+  "id": "w95",
+  "text": "dengan",
+  "start": 47.01,
+  "end": 47.31
+ },
+ {
+  "id": "w96",
+  "text": "bukti?",
+  "start": 47.31,
+  "end": 48.03
+ },
+ {
+  "id": "w97",
+  "text": "Kalau",
+  "start": 48.67,
+  "end": 48.89
+ },
+ {
+  "id": "w98",
+  "text": "aman,",
+  "start": 48.89,
+  "end": 49.29
+ },
+ {
+  "id": "w99",
+  "text": "dokumentasikan",
+  "start": 49.63,
+  "end": 50.25
+ },
+ {
+  "id": "w100",
+  "text": "lokasi,",
+  "start": 50.25,
+  "end": 50.89
+ },
+ {
+  "id": "w101",
+  "text": "kendaraan,",
+  "start": 50.99,
+  "end": 51.61
+ },
+ {
+  "id": "w102",
+  "text": "dan",
+  "start": 51.67,
+  "end": 51.87
+ },
+ {
+  "id": "w103",
+  "text": "saksi.",
+  "start": 51.87,
+  "end": 52.31
+ },
+ {
+  "id": "w104",
+  "text": "Jangan",
+  "start": 52.92,
+  "end": 53.16
+ },
+ {
+  "id": "w105",
+  "text": "mengubah",
+  "start": 53.16,
+  "end": 53.78
+ },
+ {
+  "id": "w106",
+  "text": "atau",
+  "start": 53.78,
+  "end": 54.0
+ },
+ {
+  "id": "w107",
+  "text": "menghapus",
+  "start": 54.0,
+  "end": 54.54
+ },
+ {
+  "id": "w108",
+  "text": "rekaman.",
+  "start": 54.54,
+  "end": 55.12
+ },
+ {
+  "id": "w109",
+  "text": "Contohnya",
+  "start": 55.74,
+  "end": 56.28
+ },
+ {
+  "id": "w110",
+  "text": "action",
+  "start": 56.28,
+  "end": 56.7
+ },
+ {
+  "id": "w111",
+  "text": "cam",
+  "start": 56.7,
+  "end": 56.94
+ },
+ {
+  "id": "w112",
+  "text": "di",
+  "start": 56.94,
+  "end": 57.1
+ },
+ {
+  "id": "w113",
+  "text": "listing",
+  "start": 57.1,
+  "end": 57.38
+ },
+ {
+  "id": "w114",
+  "text": "ini.",
+  "start": 57.38,
+  "end": 57.76
+ },
+ {
+  "id": "w115",
+  "text": "Link-nya",
+  "start": 57.77,
+  "end": 58.71
+ },
+ {
+  "id": "w116",
+  "text": "ada",
+  "start": 58.71,
+  "end": 58.97
+ },
+ {
+  "id": "w117",
+  "text": "di",
+  "start": 58.97,
+  "end": 59.13
+ },
+ {
+  "id": "w118",
+  "text": "keterangan",
+  "start": 59.13,
+  "end": 59.49
+ },
+ {
+  "id": "w119",
+  "text": "video.",
+  "start": 59.49,
+  "end": 60.01
+ },
+ {
+  "id": "w120",
+  "text": "Kamera",
+  "start": 60.6,
+  "end": 60.9
+ },
+ {
+  "id": "w121",
+  "text": "seperti",
+  "start": 60.9,
+  "end": 61.28
+ },
+ {
+  "id": "w122",
+  "text": "ini",
+  "start": 61.28,
+  "end": 61.62
+ },
+ {
+  "id": "w123",
+  "text": "membantu",
+  "start": 61.62,
+  "end": 62.14
+ },
+ {
+  "id": "w124",
+  "text": "merekam,",
+  "start": 62.14,
+  "end": 62.76
+ },
+ {
+  "id": "w125",
+  "text": "bukan",
+  "start": 63.02,
+  "end": 63.22
+ },
+ {
+  "id": "w126",
+  "text": "jaminan",
+  "start": 63.22,
+  "end": 63.74
+ },
+ {
+  "id": "w127",
+  "text": "penyelesaian",
+  "start": 63.74,
+  "end": 64.34
+ },
+ {
+  "id": "w128",
+  "text": "hukum.",
+  "start": 64.34,
+  "end": 64.86
+ },
+ {
+  "id": "w129",
+  "text": "Terakhir,",
+  "start": 65.24,
+  "end": 65.84
+ },
+ {
+  "id": "w130",
+  "text": "jangan",
+  "start": 66.0,
+  "end": 66.22
+ },
+ {
+  "id": "w131",
+  "text": "menunda.",
+  "start": 66.22,
+  "end": 66.7
+ },
+ {
+  "id": "w132",
+  "text": "Batas",
+  "start": 67.38,
+  "end": 67.7
+ },
+ {
+  "id": "w133",
+  "text": "waktu",
+  "start": 67.7,
+  "end": 68.08
+ },
+ {
+  "id": "w134",
+  "text": "dan",
+  "start": 68.08,
+  "end": 68.36
+ },
+ {
+  "id": "w135",
+  "text": "prosedur",
+  "start": 68.36,
+  "end": 68.88
+ },
+ {
+  "id": "w136",
+  "text": "bisa",
+  "start": 68.88,
+  "end": 69.14
+ },
+ {
+  "id": "w137",
+  "text": "berbeda,",
+  "start": 69.14,
+  "end": 69.94
+ },
+ {
+  "id": "w138",
+  "text": "jadi",
+  "start": 70.1,
+  "end": 70.24
+ },
+ {
+  "id": "w139",
+  "text": "konfirmasi",
+  "start": 70.24,
+  "end": 70.92
+ },
+ {
+  "id": "w140",
+  "text": "ke",
+  "start": 70.92,
+  "end": 71.1
+ },
+ {
+  "id": "w141",
+  "text": "pihak",
+  "start": 71.1,
+  "end": 71.36
+ },
+ {
+  "id": "w142",
+  "text": "resmi",
+  "start": 71.36,
+  "end": 71.82
+ },
+ {
+  "id": "w143",
+  "text": "secepatnya.",
+  "start": 71.82,
+  "end": 72.6
+ },
+ {
+  "id": "w144",
+  "text": "Semoga",
+  "start": 73.22,
+  "end": 73.48
+ },
+ {
+  "id": "w145",
+  "text": "selalu",
+  "start": 73.48,
+  "end": 73.86
+ },
+ {
+  "id": "w146",
+  "text": "selamat",
+  "start": 73.86,
+  "end": 74.26
+ },
+ {
+  "id": "w147",
+  "text": "di",
+  "start": 74.26,
+  "end": 74.48
+ },
+ {
+  "id": "w148",
+  "text": "jalan.",
+  "start": 74.48,
+  "end": 74.76
+ }
+]
