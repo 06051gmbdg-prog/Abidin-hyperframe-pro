@@ -3,15 +3,21 @@ name: kie-tts-test
 on:
   workflow_dispatch:
     inputs:
-      voice:
-        description: "ElevenLabs voice id or name"
-        default: zmqLb9Ysr8fUvDD7hXK8
       text:
         description: "Test sentence"
         default: "Data Anda bocor? Perusahaan wajib memberi tahu Anda. Ini hak Anda menurut Undang-Undang Pelindungan Data Pribadi."
 jobs:
   t:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        v:
+          - { n: george, id: JBFqnCBsd6RMkjVDRZzb }
+          - { n: bill,   id: pqHfZKP75CvOlQylNhV4 }
+          - { n: daniel, id: onwK4e9ZLuTAKqWW03F9 }
+          - { n: callum, id: N2lVS1w4EtoT3dr4eOWO }
+          - { n: will,   id: bIHbv24MWmeRgasZH58o }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,7 +27,7 @@ jobs:
         env:
           KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
           TXT: ${{ inputs.text }}
-          VOICE: ${{ inputs.voice }}
+          VOICE: ${{ matrix.v.id }}
         run: |
           printf '%s' "$TXT" > /tmp/t.txt
           node plugins/hyperframe-pro/scripts/kie.mjs tts --text-file /tmp/t.txt --voice "$VOICE" --out /tmp/test.mp3 --stability 0.4 --style 0.4 2>&1 | tail -8
@@ -29,5 +35,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: voice-test
+          name: voice-${{ matrix.v.n }}
           path: /tmp/test.mp3
