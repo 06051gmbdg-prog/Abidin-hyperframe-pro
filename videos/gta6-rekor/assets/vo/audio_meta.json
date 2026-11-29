@@ -1,0 +1,940 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Satu hari. Tiga koma tujuh sembilan miliar dolar. Sekitar enam puluh sembilan triliun rupiah. Itu klaim Take-Two untuk hari pertama GTA enam. GTA enam resmi rilis sembilan belas November dua ribu dua puluh enam, untuk PS5 dan Xbox Series X dan S. Sebelum rilis saja, Take-Two bilang tiga puluh dua koma lima juta kopi sudah terjual. Rekor untuk semua platform. Skor Metacritic-nya, kata mereka, sembilan puluh sembilan. Di PlayStation, Sony melaporkan lebih dari tiga puluh sembilan juta pemain per dua puluh dua November. Peluncuran terbesar dalam sejarah PlayStation. Enam ratus delapan puluh tiga juta jam sudah dimainkan. Rata-rata tujuh belas jam per pemain. Satu hal lagi: edisi fisiknya tidak berisi disc. Kotaknya hanya berisi kode unduhan. Mau main di PS5? Ini salah satu contoh konsolnya di Shopee. Link ada di keterangan video. Cek harga dan kecocokannya dulu ya. Rekor sebesar ini diumumkan oleh penerbit dan Sony sendiri, jadi lihat dulu siapa yang menyebut angkanya.",
+   "wav": "vo.wav",
+   "duration": 69.799,
+   "speechStart": 0,
+   "speechEnd": 69.41,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Satu",
+     "start": 0,
+     "end": 0.36
+    },
+    {
+     "id": "w1",
+     "text": "hari.",
+     "start": 0.36,
+     "end": 0.72
+    },
+    {
+     "id": "w2",
+     "text": "Tiga",
+     "start": 1.12,
+     "end": 1.318
+    },
+    {
+     "id": "w3",
+     "text": "koma",
+     "start": 1.318,
+     "end": 1.516
+    },
+    {
+     "id": "w4",
+     "text": "tujuh",
+     "start": 1.516,
+     "end": 1.764
+    },
+    {
+     "id": "w5",
+     "text": "sembilan",
+     "start": 1.764,
+     "end": 2.16
+    },
+    {
+     "id": "w6",
+     "text": "miliar",
+     "start": 2.16,
+     "end": 2.66
+    },
+    {
+     "id": "w7",
+     "text": "dolar.",
+     "start": 2.66,
+     "end": 3.38
+    },
+    {
+     "id": "w8",
+     "text": "Sekitar",
+     "start": 3.66,
+     "end": 4.18
+    },
+    {
+     "id": "w9",
+     "text": "enam",
+     "start": 4.18,
+     "end": 4.359
+    },
+    {
+     "id": "w10",
+     "text": "puluh",
+     "start": 4.359,
+     "end": 4.582
+    },
+    {
+     "id": "w11",
+     "text": "sembilan",
+     "start": 4.582,
+     "end": 4.94
+    },
+    {
+     "id": "w12",
+     "text": "triliun",
+     "start": 4.94,
+     "end": 5.84
+    },
+    {
+     "id": "w13",
+     "text": "rupiah.",
+     "start": 5.84,
+     "end": 6.72
+    },
+    {
+     "id": "w14",
+     "text": "Itu",
+     "start": 6.88,
+     "end": 7.2
+    },
+    {
+     "id": "w15",
+     "text": "klaim",
+     "start": 7.2,
+     "end": 7.48
+    },
+    {
+     "id": "w16",
+     "text": "Take-Two",
+     "start": 7.48,
+     "end": 7.98
+    },
+    {
+     "id": "w17",
+     "text": "untuk",
+     "start": 7.98,
+     "end": 8.36
+    },
+    {
+     "id": "w18",
+     "text": "hari",
+     "start": 8.36,
+     "end": 8.62
+    },
+    {
+     "id": "w19",
+     "text": "pertama",
+     "start": 8.62,
+     "end": 9.06
+    },
+    {
+     "id": "w20",
+     "text": "GTA",
+     "start": 9.06,
+     "end": 9.48
+    },
+    {
+     "id": "w21",
+     "text": "enam.",
+     "start": 9.48,
+     "end": 10.16
+    },
+    {
+     "id": "w22",
+     "text": "GTA",
+     "start": 10.56,
+     "end": 10.82
+    },
+    {
+     "id": "w23",
+     "text": "enam",
+     "start": 10.82,
+     "end": 11.24
+    },
+    {
+     "id": "w24",
+     "text": "resmi",
+     "start": 11.24,
+     "end": 11.64
+    },
+    {
+     "id": "w25",
+     "text": "rilis",
+     "start": 11.64,
+     "end": 12.2
+    },
+    {
+     "id": "w26",
+     "text": "sembilan",
+     "start": 12.48,
+     "end": 12.763
+    },
+    {
+     "id": "w27",
+     "text": "belas",
+     "start": 12.763,
+     "end": 12.94
+    },
+    {
+     "id": "w28",
+     "text": "November",
+     "start": 12.94,
+     "end": 13.62
+    },
+    {
+     "id": "w29",
+     "text": "dua",
+     "start": 13.96,
+     "end": 14.153
+    },
+    {
+     "id": "w30",
+     "text": "ribu",
+     "start": 14.153,
+     "end": 14.409
+    },
+    {
+     "id": "w31",
+     "text": "dua",
+     "start": 14.409,
+     "end": 14.602
+    },
+    {
+     "id": "w32",
+     "text": "puluh",
+     "start": 14.602,
+     "end": 14.923
+    },
+    {
+     "id": "w33",
+     "text": "enam,",
+     "start": 14.923,
+     "end": 15.18
+    },
+    {
+     "id": "w34",
+     "text": "untuk",
+     "start": 15.95,
+     "end": 16.09
+    },
+    {
+     "id": "w35",
+     "text": "PS5",
+     "start": 16.09,
+     "end": 16.75
+    },
+    {
+     "id": "w36",
+     "text": "dan",
+     "start": 16.75,
+     "end": 17.17
+    },
+    {
+     "id": "w37",
+     "text": "Xbox",
+     "start": 17.17,
+     "end": 17.69
+    },
+    {
+     "id": "w38",
+     "text": "Series",
+     "start": 17.69,
+     "end": 18.07
+    },
+    {
+     "id": "w39",
+     "text": "X",
+     "start": 18.07,
+     "end": 18.45
+    },
+    {
+     "id": "w40",
+     "text": "dan",
+     "start": 18.45,
+     "end": 18.75
+    },
+    {
+     "id": "w41",
+     "text": "S.",
+     "start": 18.75,
+     "end": 19.25
+    },
+    {
+     "id": "w42",
+     "text": "Sebelum",
+     "start": 19.78,
+     "end": 20.14
+    },
+    {
+     "id": "w43",
+     "text": "rilis",
+     "start": 20.14,
+     "end": 20.46
+    },
+    {
+     "id": "w44",
+     "text": "saja,",
+     "start": 20.46,
+     "end": 20.82
+    },
+    {
+     "id": "w45",
+     "text": "Take-Two",
+     "start": 21.1,
+     "end": 21.42
+    },
+    {
+     "id": "w46",
+     "text": "bilang",
+     "start": 21.42,
+     "end": 21.78
+    },
+    {
+     "id": "w47",
+     "text": "tiga",
+     "start": 21.78,
+     "end": 22.136
+    },
+    {
+     "id": "w48",
+     "text": "puluh",
+     "start": 22.136,
+     "end": 22.581
+    },
+    {
+     "id": "w49",
+     "text": "dua",
+     "start": 22.581,
+     "end": 22.848
+    },
+    {
+     "id": "w50",
+     "text": "koma",
+     "start": 22.848,
+     "end": 23.204
+    },
+    {
+     "id": "w51",
+     "text": "lima",
+     "start": 23.204,
+     "end": 23.56
+    },
+    {
+     "id": "w52",
+     "text": "juta",
+     "start": 23.56,
+     "end": 23.82
+    },
+    {
+     "id": "w53",
+     "text": "kopi",
+     "start": 23.82,
+     "end": 24.22
+    },
+    {
+     "id": "w54",
+     "text": "sudah",
+     "start": 24.22,
+     "end": 24.46
+    },
+    {
+     "id": "w55",
+     "text": "terjual.",
+     "start": 24.46,
+     "end": 25.3
+    },
+    {
+     "id": "w56",
+     "text": "Rekor",
+     "start": 25.94,
+     "end": 26.24
+    },
+    {
+     "id": "w57",
+     "text": "untuk",
+     "start": 26.24,
+     "end": 26.58
+    },
+    {
+     "id": "w58",
+     "text": "semua",
+     "start": 26.58,
+     "end": 26.8
+    },
+    {
+     "id": "w59",
+     "text": "platform.",
+     "start": 26.8,
+     "end": 27.32
+    },
+    {
+     "id": "w60",
+     "text": "Skor",
+     "start": 27.32,
+     "end": 27.98
+    },
+    {
+     "id": "w61",
+     "text": "Metacritic-nya,",
+     "start": 27.98,
+     "end": 28.96
+    },
+    {
+     "id": "w62",
+     "text": "kata",
+     "start": 28.98,
+     "end": 29.28
+    },
+    {
+     "id": "w63",
+     "text": "mereka,",
+     "start": 29.28,
+     "end": 29.74
+    },
+    {
+     "id": "w64",
+     "text": "sembilan",
+     "start": 30.16,
+     "end": 30.427
+    },
+    {
+     "id": "w65",
+     "text": "puluh",
+     "start": 30.427,
+     "end": 30.593
+    },
+    {
+     "id": "w66",
+     "text": "sembilan.",
+     "start": 30.593,
+     "end": 30.86
+    },
+    {
+     "id": "w67",
+     "text": "Di",
+     "start": 31.76,
+     "end": 31.94
+    },
+    {
+     "id": "w68",
+     "text": "PlayStation,",
+     "start": 31.94,
+     "end": 32.52
+    },
+    {
+     "id": "w69",
+     "text": "Sony",
+     "start": 32.82,
+     "end": 33.06
+    },
+    {
+     "id": "w70",
+     "text": "melaporkan",
+     "start": 33.06,
+     "end": 33.66
+    },
+    {
+     "id": "w71",
+     "text": "lebih",
+     "start": 33.66,
+     "end": 33.9
+    },
+    {
+     "id": "w72",
+     "text": "dari",
+     "start": 33.9,
+     "end": 34.24
+    },
+    {
+     "id": "w73",
+     "text": "tiga",
+     "start": 34.24,
+     "end": 34.362
+    },
+    {
+     "id": "w74",
+     "text": "puluh",
+     "start": 34.362,
+     "end": 34.515
+    },
+    {
+     "id": "w75",
+     "text": "sembilan",
+     "start": 34.515,
+     "end": 34.76
+    },
+    {
+     "id": "w76",
+     "text": "juta",
+     "start": 34.76,
+     "end": 35.42
+    },
+    {
+     "id": "w77",
+     "text": "pemain",
+     "start": 35.42,
+     "end": 35.88
+    },
+    {
+     "id": "w78",
+     "text": "per",
+     "start": 35.88,
+     "end": 36.3
+    },
+    {
+     "id": "w79",
+     "text": "dua",
+     "start": 36.3,
+     "end": 36.453
+    },
+    {
+     "id": "w80",
+     "text": "puluh",
+     "start": 36.453,
+     "end": 36.707
+    },
+    {
+     "id": "w81",
+     "text": "dua",
+     "start": 36.707,
+     "end": 36.86
+    },
+    {
+     "id": "w82",
+     "text": "November.",
+     "start": 36.86,
+     "end": 37.48
+    },
+    {
+     "id": "w83",
+     "text": "Peluncuran",
+     "start": 38.16,
+     "end": 38.66
+    },
+    {
+     "id": "w84",
+     "text": "terbesar",
+     "start": 38.66,
+     "end": 39.2
+    },
+    {
+     "id": "w85",
+     "text": "dalam",
+     "start": 39.2,
+     "end": 39.46
+    },
+    {
+     "id": "w86",
+     "text": "sejarah",
+     "start": 39.46,
+     "end": 39.84
+    },
+    {
+     "id": "w87",
+     "text": "PlayStation.",
+     "start": 39.84,
+     "end": 40.44
+    },
+    {
+     "id": "w88",
+     "text": "Enam",
+     "start": 42.05,
+     "end": 42.165
+    },
+    {
+     "id": "w89",
+     "text": "ratus",
+     "start": 42.165,
+     "end": 42.309
+    },
+    {
+     "id": "w90",
+     "text": "delapan",
+     "start": 42.309,
+     "end": 42.511
+    },
+    {
+     "id": "w91",
+     "text": "puluh",
+     "start": 42.511,
+     "end": 42.655
+    },
+    {
+     "id": "w92",
+     "text": "tiga",
+     "start": 42.655,
+     "end": 42.77
+    },
+    {
+     "id": "w93",
+     "text": "juta",
+     "start": 42.77,
+     "end": 43.27
+    },
+    {
+     "id": "w94",
+     "text": "jam",
+     "start": 43.27,
+     "end": 43.55
+    },
+    {
+     "id": "w95",
+     "text": "sudah",
+     "start": 43.55,
+     "end": 43.83
+    },
+    {
+     "id": "w96",
+     "text": "dimainkan.",
+     "start": 43.83,
+     "end": 44.79
+    },
+    {
+     "id": "w97",
+     "text": "Rata-rata",
+     "start": 45.03,
+     "end": 45.466
+    },
+    {
+     "id": "w98",
+     "text": "tujuh",
+     "start": 45.466,
+     "end": 45.738
+    },
+    {
+     "id": "w99",
+     "text": "belas",
+     "start": 45.738,
+     "end": 46.01
+    },
+    {
+     "id": "w100",
+     "text": "jam",
+     "start": 46.01,
+     "end": 46.37
+    },
+    {
+     "id": "w101",
+     "text": "per",
+     "start": 46.37,
+     "end": 46.51
+    },
+    {
+     "id": "w102",
+     "text": "pemain.",
+     "start": 46.51,
+     "end": 47.07
+    },
+    {
+     "id": "w103",
+     "text": "Satu",
+     "start": 47.64,
+     "end": 47.9
+    },
+    {
+     "id": "w104",
+     "text": "hal",
+     "start": 47.9,
+     "end": 48.06
+    },
+    {
+     "id": "w105",
+     "text": "lagi:",
+     "start": 48.06,
+     "end": 48.48
+    },
+    {
+     "id": "w106",
+     "text": "edisi",
+     "start": 48.82,
+     "end": 49.14
+    },
+    {
+     "id": "w107",
+     "text": "fisiknya",
+     "start": 49.14,
+     "end": 49.68
+    },
+    {
+     "id": "w108",
+     "text": "tidak",
+     "start": 49.68,
+     "end": 49.92
+    },
+    {
+     "id": "w109",
+     "text": "berisi",
+     "start": 49.92,
+     "end": 50.28
+    },
+    {
+     "id": "w110",
+     "text": "disc.",
+     "start": 50.28,
+     "end": 50.62
+    },
+    {
+     "id": "w111",
+     "text": "Kotaknya",
+     "start": 51.42,
+     "end": 51.9
+    },
+    {
+     "id": "w112",
+     "text": "hanya",
+     "start": 51.9,
+     "end": 52.1
+    },
+    {
+     "id": "w113",
+     "text": "berisi",
+     "start": 52.1,
+     "end": 52.44
+    },
+    {
+     "id": "w114",
+     "text": "kode",
+     "start": 52.44,
+     "end": 52.68
+    },
+    {
+     "id": "w115",
+     "text": "unduhan.",
+     "start": 52.68,
+     "end": 53.3
+    },
+    {
+     "id": "w116",
+     "text": "Mau",
+     "start": 54.04,
+     "end": 54.22
+    },
+    {
+     "id": "w117",
+     "text": "main",
+     "start": 54.22,
+     "end": 54.46
+    },
+    {
+     "id": "w118",
+     "text": "di",
+     "start": 54.46,
+     "end": 54.66
+    },
+    {
+     "id": "w119",
+     "text": "PS5?",
+     "start": 54.66,
+     "end": 55.4
+    },
+    {
+     "id": "w120",
+     "text": "Ini",
+     "start": 55.6,
+     "end": 55.8
+    },
+    {
+     "id": "w121",
+     "text": "salah",
+     "start": 55.8,
+     "end": 56.04
+    },
+    {
+     "id": "w122",
+     "text": "satu",
+     "start": 56.04,
+     "end": 56.3
+    },
+    {
+     "id": "w123",
+     "text": "contoh",
+     "start": 56.3,
+     "end": 56.66
+    },
+    {
+     "id": "w124",
+     "text": "konsolnya",
+     "start": 56.66,
+     "end": 57.16
+    },
+    {
+     "id": "w125",
+     "text": "di",
+     "start": 57.16,
+     "end": 57.34
+    },
+    {
+     "id": "w126",
+     "text": "Shopee.",
+     "start": 57.34,
+     "end": 57.98
+    },
+    {
+     "id": "w127",
+     "text": "Link",
+     "start": 58.34,
+     "end": 58.72
+    },
+    {
+     "id": "w128",
+     "text": "ada",
+     "start": 58.72,
+     "end": 59.04
+    },
+    {
+     "id": "w129",
+     "text": "di",
+     "start": 59.04,
+     "end": 59.26
+    },
+    {
+     "id": "w130",
+     "text": "keterangan",
+     "start": 59.26,
+     "end": 59.66
+    },
+    {
+     "id": "w131",
+     "text": "video.",
+     "start": 59.66,
+     "end": 60.18
+    },
+    {
+     "id": "w132",
+     "text": "Cek",
+     "start": 60.91,
+     "end": 61.11
+    },
+    {
+     "id": "w133",
+     "text": "harga",
+     "start": 61.11,
+     "end": 61.65
+    },
+    {
+     "id": "w134",
+     "text": "dan",
+     "start": 61.65,
+     "end": 61.85
+    },
+    {
+     "id": "w135",
+     "text": "kecocokannya",
+     "start": 61.85,
+     "end": 62.45
+    },
+    {
+     "id": "w136",
+     "text": "dulu",
+     "start": 62.45,
+     "end": 62.73
+    },
+    {
+     "id": "w137",
+     "text": "ya.",
+     "start": 62.73,
+     "end": 62.91
+    },
+    {
+     "id": "w138",
+     "text": "Rekor",
+     "start": 63.81,
+     "end": 64.07
+    },
+    {
+     "id": "w139",
+     "text": "sebesar",
+     "start": 64.07,
+     "end": 64.53
+    },
+    {
+     "id": "w140",
+     "text": "ini",
+     "start": 64.53,
+     "end": 64.73
+    },
+    {
+     "id": "w141",
+     "text": "diumumkan",
+     "start": 64.73,
+     "end": 65.35
+    },
+    {
+     "id": "w142",
+     "text": "oleh",
+     "start": 65.35,
+     "end": 65.55
+    },
+    {
+     "id": "w143",
+     "text": "penerbit",
+     "start": 65.55,
+     "end": 66.01
+    },
+    {
+     "id": "w144",
+     "text": "dan",
+     "start": 66.01,
+     "end": 66.23
+    },
+    {
+     "id": "w145",
+     "text": "Sony",
+     "start": 66.23,
+     "end": 66.49
+    },
+    {
+     "id": "w146",
+     "text": "sendiri,",
+     "start": 66.49,
+     "end": 66.97
+    },
+    {
+     "id": "w147",
+     "text": "jadi",
+     "start": 67.39,
+     "end": 67.53
+    },
+    {
+     "id": "w148",
+     "text": "lihat",
+     "start": 67.53,
+     "end": 67.79
+    },
+    {
+     "id": "w149",
+     "text": "dulu",
+     "start": 67.79,
+     "end": 68.05
+    },
+    {
+     "id": "w150",
+     "text": "siapa",
+     "start": 68.05,
+     "end": 68.35
+    },
+    {
+     "id": "w151",
+     "text": "yang",
+     "start": 68.35,
+     "end": 68.55
+    },
+    {
+     "id": "w152",
+     "text": "menyebut",
+     "start": 68.55,
+     "end": 68.91
+    },
+    {
+     "id": "w153",
+     "text": "angkanya.",
+     "start": 68.91,
+     "end": 69.41
+    }
+   ]
+  }
+ ]
+}
