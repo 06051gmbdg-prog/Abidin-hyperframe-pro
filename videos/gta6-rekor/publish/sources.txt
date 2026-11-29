@@ -5,3 +5,10 @@ Edisi fisik code-in-box tanpa disc (klarifikasi Rockstar 4 Nov): Medcom, 17 Nov 
 Pembanding independen: Sensor Tower memperkirakan ±USD 1,84 miliar sampai hari rilis (tidak dipakai di video, angka beda metode): https://www.fox5dc.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record
 presenter-studio.png - foto presenter milik pengguna (diam, tanpa lip-sync). Semua grafik dibuat dengan kode; tanpa gambar AI, tanpa logo atau karya Rockstar.
 ps5-slim.png - foto produk dari listing Shopee yang diberikan pengguna (PS5 Slim), dipakai tanpa teks klaim, tanpa harga, tanpa tampilan aplikasi. Link afiliasi hanya di caption: https://s.shopee.co.id/9zzfiTiaNp
+
+Aset buatan AI (bukan rekaman nyata):
+p1.mp4, p2.mp4 - klip presenter AI (lip-sync Kling Avatar via kie.ai dari foto presenter milik sendiri), bukan kejadian nyata
+kotak.mp4 - video ilustrasi buatan AI (image-to-video Hailuo dari gambar AI sendiri), bukan rekaman nyata
+bg-hari-pertama.png, bg-rilis.png, bg-kopi.png, bg-skor.png, bg-pemain.png, bg-jam.png, bg-kotak.png, kotak-box.png - gambar ilustrasi buatan AI (gpt-image), bukan foto nyata
+ps5-slim.png - foto listing PS5 Slim di Shopee (dari pengguna), dipakai sebagai contoh produk tanpa mengulang klaim penjual
+Narasi: ElevenLabs via kie.ai (suara AI). Visual lain digambar dengan kode.
