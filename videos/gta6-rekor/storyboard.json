@@ -1,0 +1,138 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": false,
+  "keys": [
+    "klaim",
+    "rekor",
+    "sembilan",
+    "terbesar",
+    "disc",
+    "kode",
+    "siapa"
+  ],
+  "scenes": [
+    {
+      "type": "presenter",
+      "at": null,
+      "img": "presenter-studio.png",
+      "clip": "p1.mp4",
+      "head": "GTA 6<br>PECAH REKOR?"
+    },
+    {
+      "type": "stat",
+      "at": "Sekitar",
+      "pillLabel": "REKOR",
+      "value": "3,79 M",
+      "caption": "DOLAR · HARI PERTAMA",
+      "sub": "≈ Rp69 triliun · klaim Take-Two",
+      "size": 280,
+      "bgImg": "bg-hari-pertama.png"
+    },
+    {
+      "type": "word",
+      "at": "resmi",
+      "pillLabel": "RILIS",
+      "words": [
+        "19 NOV",
+        "2026"
+      ],
+      "sub": "PS5 · Xbox Series X|S",
+      "size": 230,
+      "bgImg": "bg-rilis.png"
+    },
+    {
+      "type": "stat",
+      "at": "Sebelum",
+      "pillLabel": "PRA-RILIS",
+      "value": "32,5 JT",
+      "caption": "KOPI TERJUAL SEBELUM RILIS",
+      "sub": "kata Take-Two · rekor semua platform",
+      "size": 240,
+      "bgImg": "bg-kopi.png"
+    },
+    {
+      "type": "word",
+      "at": "Skor",
+      "pillLabel": "ULASAN",
+      "words": [
+        "METACRITIC",
+        "99"
+      ],
+      "sub": "kata Take-Two",
+      "size": 140,
+      "bgImg": "bg-skor.png"
+    },
+    {
+      "type": "stat",
+      "at": "PlayStation",
+      "pillLabel": "SONY",
+      "value": "39 JT",
+      "caption": "PEMAIN DI PS5 · PER 22 NOV",
+      "sub": "peluncuran terbesar PlayStation, kata Sony",
+      "size": 300,
+      "bgImg": "bg-pemain.png"
+    },
+    {
+      "type": "stat",
+      "at": "Enam",
+      "pillLabel": "SONY",
+      "value": "683 JT",
+      "caption": "JAM SUDAH DIMAINKAN",
+      "sub": "rata-rata 17 jam per pemain",
+      "size": 260,
+      "bgImg": "bg-jam.png"
+    },
+    {
+      "type": "photo",
+      "at": "Satu",
+      "img": "kotak-box.png",
+      "clip": "kotak.mp4",
+      "head": "EDISI FISIK<br>TANPA DISC"
+    },
+    {
+      "type": "ui",
+      "at": "Kotaknya",
+      "pillLabel": "EDISI FISIK",
+      "title": "KOTAK TANPA DISC",
+      "top": 640,
+      "cardH": 260,
+      "cards": [
+        {
+          "g": "nodisc",
+          "t": "Tidak ada disc"
+        },
+        {
+          "g": "dl",
+          "t": "Isi: kode unduhan"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "hanya"
+        },
+        {
+          "at": "kode"
+        }
+      ],
+      "bgImg": "bg-kotak.png"
+    },
+    {
+      "type": "product",
+      "at": "Mau",
+      "pillLabel": "CONTOH PRODUK",
+      "img": "ps5-slim.png",
+      "name": "PS5 Slim",
+      "lines": [
+        "Versi Disc & Digital"
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "Rekor",
+      "img": "presenter-studio.png",
+      "head": "SIAPA YANG<br>MENYEBUT<br>ANGKANYA?",
+      "clip": "p2.mp4"
+    }
+  ],
+  "perScene": true
+}

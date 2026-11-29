@@ -1,0 +1,21 @@
+{
+  "slug": "gta6-rekor",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Satu hari. Tiga koma tujuh sembilan miliar dolar. Sekitar enam puluh sembilan triliun rupiah. Itu klaim Take-Two untuk hari pertama GTA enam. GTA enam resmi rilis sembilan belas November dua ribu dua puluh enam, untuk PS5 dan Xbox Series X dan S. Sebelum rilis saja, Take-Two bilang tiga puluh dua koma lima juta kopi sudah terjual. Rekor untuk semua platform. Skor Metacritic-nya, kata mereka, sembilan puluh sembilan. Di PlayStation, Sony melaporkan lebih dari tiga puluh sembilan juta pemain per dua puluh dua November. Peluncuran terbesar dalam sejarah PlayStation. Enam ratus delapan puluh tiga juta jam sudah dimainkan. Rata-rata tujuh belas jam per pemain. Satu hal lagi: edisi fisiknya tidak berisi disc. Kotaknya hanya berisi kode unduhan. Mau main di PS5? Ini salah satu contoh konsolnya di Shopee. Link ada di keterangan video. Cek harga dan kecocokannya dulu ya. Rekor sebesar ini diumumkan oleh penerbit dan Sony sendiri, jadi lihat dulu siapa yang menyebut angkanya."
+    }
+  ]
+}
