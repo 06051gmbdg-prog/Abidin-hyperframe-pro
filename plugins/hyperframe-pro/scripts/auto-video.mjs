@@ -31,19 +31,24 @@ if (cmd !== "create") { console.error("usage: auto-video.mjs create|prep"); proc
 
 // ---------- create ----------
 const CFG = readJson(path.join(ROOT, "queue/buffer.config.json"));
-const PRODUCT = readJson(path.join(ROOT, "queue/products.json"));
 const HIST = readJson(path.join(ROOT, "queue/history.json"), []);
+// Katalog produk afiliasi: queue/products.json boleh berupa {link,name} (lama) atau {"items":[{name,link}]}.
+// Pilih produk yang paling lama tidak dipakai; katalog kosong = video tanpa link afiliasi (caption tidak menyebut produk).
+const RAW = readJson(path.join(ROOT, "queue/products.json"), {});
+const CATALOG = (Array.isArray(RAW.items) ? RAW.items : RAW.link ? [RAW] : []).filter((p) => /^https:\/\/s\.shopee\.co\.id\//.test(p.link || ""));
+const lastUsed = (p) => HIST.map((h, i) => (h.product === p.link ? i : -1)).reduce((a, b) => Math.max(a, b), -1);
+const PRODUCT = [...CATALOG].sort((a, b) => lastUsed(a) - lastUsed(b))[0] || { link: null, name: null };
 const BACKLOG = fs.existsSync(path.join(ROOT, "ideas/backlog.md")) ? fs.readFileSync(path.join(ROOT, "ideas/backlog.md"), "utf8") : "";
 const wibDate = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10).replace(/-/g, "");
 const N = opt("n") || "1";
 
-async function claude(prompt, maxTokens = 3000) {
+async function claude(prompt, maxTokens = 3000, tools) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) throw new Error("ANTHROPIC_API_KEY belum diisi (GitHub secret)");
   const r = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
     headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-    body: JSON.stringify({ model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5", max_tokens: maxTokens, messages: [{ role: "user", content: prompt }] }),
+    body: JSON.stringify({ model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5", max_tokens: maxTokens, messages: [{ role: "user", content: prompt }], ...(tools ? { tools } : {}) }),
   });
   const j = await r.json();
   if (!r.ok) throw new Error(`Anthropic API ${r.status}: ${JSON.stringify(j).slice(0, 400)}`);
@@ -56,6 +61,15 @@ const parseJson = (t) => {
 };
 
 const productLine = PRODUCT.name ? `Produk afiliasi yang akan ditempel: ${PRODUCT.name}. Topik HARUS relevan dengan produk ini.` : "Produk afiliasi belum diketahui namanya, jadi pilih topik otomotif umum dan JANGAN menyebut atau menjelaskan produk tertentu.";
+// Riset topik: Claude + web search mencari isu/pertanyaan yang sedang ramai dicari. Gagal = lanjut tanpa riset.
+async function research() {
+  if (process.env.AUTO_RESEARCH === "0") return "";
+  try {
+    const t = await claude(`Riset web untuk video edukasi pendek otomotif Indonesia (motor/mobil). ${PRODUCT.name ? `Fokus yang berkaitan dengan: ${PRODUCT.name}.` : ""} Cari 5 pertanyaan atau isu yang sedang ramai dicari/dibahas pengendara Indonesia minggu ini (keselamatan, perawatan, aturan lalu lintas). Balas daftar 5 baris, tiap baris: topik - alasan singkat ramai - sumber (nama situs). Tanpa pembuka.`, 3000, [{ type: "web_search_20250305", name: "web_search", max_uses: 4 }]);
+    return t.trim().slice(0, 2500);
+  } catch (e) { console.error("riset dilewati:", e.message); return ""; }
+}
+const RESEARCH = await research();
 const used = HIST.map((h) => `- ${h.topic}`).join("\n") || "(belum ada)";
 
 function prompt(feedback) {
@@ -65,6 +79,7 @@ ${productLine}
 Topik yang SUDAH dipakai (jangan ulangi atau mirip):
 ${used}
 
+${RESEARCH ? `Hasil riset web hari ini (prioritaskan jika cocok dan fakta-nya mapan; jangan tulis angka/klaim yang hanya ada di berita):\n${RESEARCH}\n` : ""}
 Ide cadangan (boleh dipilih atau buat yang setara):
 ${BACKLOG}
 
@@ -198,10 +213,11 @@ const VOICE_ID = process.env.AUTO_VOICE_ID || "JBFqnCBsd6RMkjVDRZzb";
 writeJson(path.join(dir, "script.json"), { ...base, slug, voiceId: VOICE_ID, voiceSettings: { ...base.voiceSettings, stability: 0.4, similarity_boost: 0.75, style: 0.4, speed: 1.0 }, scenes: [{ id: "vo", text: narr.text }] });
 writeJson(path.join(dir, "storyboard.json"), { presenterImage: "presenter-studio.png", light: true, darkPresenter: true, perScene: true, keys: [], scenes });
 
-const caption = `${plan.caption.trim()}\n\n🛒 Produk terkait: ${PRODUCT.link}\n(Cek harga, spesifikasi, dan ulasan pembeli di listing. Pastikan cocok dengan kendaraan Anda.)\n\n⚠️ Info edukasi umum. Untuk komponen keselamatan, periksakan ke bengkel.`;
+const shop = PRODUCT.link ? `\n\n🛒 Produk terkait: ${PRODUCT.link}\n(Mengandung link afiliasi. Cek harga, spesifikasi, dan ulasan pembeli di listing. Pastikan cocok dengan kendaraan Anda.)` : "";
+const caption = `${plan.caption.trim()}${shop}\n\n⚠️ Info edukasi umum. Untuk komponen keselamatan, periksakan ke bengkel.`;
 writeJson(path.join(dir, "publish/post.json"), { title: `${plan.title.replace(/\s*#shorts\s*$/i, "")} #Shorts`.slice(0, 100), caption, hashtags: [...plan.hashtags.map((h) => h.replace(/^#/, "")), "abidinai"] });
-fs.writeFileSync(path.join(dir, "publish/affiliate.txt"), `Link produk: ${PRODUCT.link}\nKonten mengandung link afiliasi. Harga dan kecocokan cek langsung di Shopee.\nVideo dibuat dengan bantuan AI (naskah, suara, presenter).\n`);
-writeJson(path.join(ROOT, "queue/history.json"), [...HIST, { date: wibDate, slug, topic: plan.topic, pixabay: pixIds }]);
+fs.writeFileSync(path.join(dir, "publish/affiliate.txt"), (PRODUCT.link ? `Link produk: ${PRODUCT.link}\nKonten mengandung link afiliasi. Harga dan kecocokan cek langsung di Shopee.\n` : "Tanpa produk afiliasi.\n") + "Video dibuat dengan bantuan AI (naskah, suara, presenter).\n");
+writeJson(path.join(ROOT, "queue/history.json"), [...HIST, { date: wibDate, slug, topic: plan.topic, product: PRODUCT.link, pixabay: pixIds }]);
 const Q = readJson(path.join(ROOT, "queue/queue.json"), []);
 Q.push({ slug, status: "building", topic: plan.topic });
 writeJson(path.join(ROOT, "queue/queue.json"), Q);

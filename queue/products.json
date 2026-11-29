@@ -1,6 +1,7 @@
 {
-  "link": "https://s.shopee.co.id/60SRQ00J5E",
-  "name": null,
-  "image": null,
-  "note": "Isi 'name' (nama produk di link) agar topik video dicocokkan dengan produk. Kosong = topik otomotif umum dan caption hanya menyebut 'produk terkait'. 'image' = nama file gambar listing di queue/ (opsional, untuk kartu produk)."
+  "note": "Katalog link afiliasi Shopee (hanya https://s.shopee.co.id/...). Generator memakai produk yang paling lama tidak dipakai; 'name' dipakai agar topik relevan. Katalog kosong = video tanpa link. Tambah produk baru: tempel {name, link} di items.",
+  "items": [
+    { "name": "GOBOOX Action Cam (kamera aksi untuk dashcam/helm)", "link": "https://s.shopee.co.id/3g5bEg3RwB" },
+    { "name": null, "link": "https://s.shopee.co.id/60SRQ00J5E" }
+  ]
 }
