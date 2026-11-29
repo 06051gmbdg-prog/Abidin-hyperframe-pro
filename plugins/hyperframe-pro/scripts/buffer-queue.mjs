@@ -54,7 +54,8 @@ const jobs = [
   { name: "YouTube", channelId: CFG.channels.youtube, time: jt(CFG.times.youtube), text: body(post.caption), metadata: { youtube: { title: post.title, categoryId: "26", madeForKids: false, isAiGenerated: true } } },
   { name: "Instagram", channelId: CFG.channels.instagram, time: jt(CFG.times.instagram), text: body(post.caption), metadata: { instagram: { type: "reel", shouldShareToFeed: true, isAiGenerated: true } } },
   { name: "Facebook", channelId: CFG.channels.facebook, time: jt(CFG.times.facebook), text: body(post.caption), metadata: { facebook: { type: "reel" } } },
-];
+]
+  .filter((j) => j.channelId); // channel yang tidak diisi di queue/buffer.config.json dilewati
 
 const dueFor = (t) => { // jam sudah lewat / kurang dari 10 menit lagi -> geser ke 15 menit dari sekarang (WIB)
   const at = new Date(`${date}T${t}:00+07:00`);

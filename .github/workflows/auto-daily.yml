@@ -3,14 +3,13 @@
 # Secrets: ANTHROPIC_API_KEY, PIXABAY_API_KEY, ELEVENLABS_API_KEY (hanya tts=elevenlabs), FAL_KEY (provider=fal) atau KIE_API_KEY (provider=kie), BUFFER_TOKEN
 name: auto-daily
 on:
-  # schedule NONAKTIF sampai footage Pixabay terbukti relevan. Aktifkan lagi dengan memulihkan:
-  # schedule:
-  #   - cron: "30 1 * * *"   # 08:30 WIB
+  schedule:
+    - cron: "30 1 * * *"   # setiap hari 08:30 WIB (GitHub memakai UTC). Matikan: beri tanda # di dua baris ini.
   workflow_dispatch:
     inputs:
       count:
         description: "Jumlah video (1-2)"
-        default: "2"
+        default: "1"
       mode:
         description: "full = produksi + jadwalkan / dry = hanya naskah + footage (tanpa biaya fal, tanpa posting)"
         type: choice
@@ -19,8 +18,8 @@ on:
       provider:
         description: "Penyedia presenter lip-sync: fal atau kie (kie butuh secret KIE_API_KEY)"
         type: choice
-        default: fal
-        options: [fal, kie]
+        default: kie
+        options: [kie, fal]
       tts:
         description: "Penyedia suara: kie (George via kie.ai + Whisper) atau elevenlabs"
         type: choice
@@ -58,7 +57,7 @@ jobs:
           E: ${{ secrets.ELEVENLABS_API_KEY }}
           F: ${{ secrets.FAL_KEY }}
           K: ${{ secrets.KIE_API_KEY }}
-          PROVIDER: ${{ inputs.provider || 'fal' }}
+          PROVIDER: ${{ inputs.provider || 'kie' }}
           TTS: ${{ inputs.tts || 'kie' }}
           B: ${{ secrets.BUFFER_TOKEN }}
           MODE: ${{ inputs.mode || 'full' }}
@@ -80,11 +79,11 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
           KIE_API_KEY: ${{ secrets.KIE_API_KEY }}
-          PROVIDER: ${{ inputs.provider || 'fal' }}
+          PROVIDER: ${{ inputs.provider || 'kie' }}
           TTS_PROVIDER: ${{ inputs.tts || 'kie' }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-          COUNT: ${{ inputs.count || '2' }}
+          COUNT: ${{ inputs.count || '1' }}
           MODE: ${{ inputs.mode || 'full' }}
           RESUME: ${{ inputs.resume || 'no' }}
         run: bash plugins/hyperframe-pro/scripts/auto-daily.sh
