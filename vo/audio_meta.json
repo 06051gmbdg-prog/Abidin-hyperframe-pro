@@ -1,0 +1,820 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Ban mobil Anda kurang angin, tapi tidak terasa? Itu yang sering terjadi. Menurut unggahan Astra Tol Cipali yang mengutip KNKT, delapan puluh persen kecelakaan kendaraan penumpang di jalan bebas hambatan akibat pecah ban. Apa itu TPMS? TPMS memantau tekanan ban. Sensor di dekat pentil mengirim angkanya ke layar di kabin. Ada juga versi tambahan yang bisa dipasang sendiri. Tapi ada batasnya. Peringatan umumnya baru muncul saat tekanan turun sekitar dua puluh persen dari rekomendasi. Menurut Bridgestone, alat ini bukan pengganti cek rutin. Cek manual sebulan sekali, dan sebelum perjalanan jauh. Contoh alatnya? Soarfly T dua belas memakai sensor di tutup pentil dan layar LCD. Cek spesifikasi dan ulasan pembeli, dan pastikan cocok dengan mobil Anda. Terakhir, ingat ini. Alat hanya membantu memantau. Kondisi ban tetap periksakan ke bengkel ban. Semoga selalu selamat di jalan.",
+   "wav": "vo.wav",
+   "duration": 61.533,
+   "speechStart": 0,
+   "speechEnd": 61.18,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Ban",
+     "start": 0,
+     "end": 0.26
+    },
+    {
+     "id": "w1",
+     "text": "mobil",
+     "start": 0.26,
+     "end": 0.54
+    },
+    {
+     "id": "w2",
+     "text": "Anda",
+     "start": 0.54,
+     "end": 0.78
+    },
+    {
+     "id": "w3",
+     "text": "kurang",
+     "start": 0.78,
+     "end": 1.16
+    },
+    {
+     "id": "w4",
+     "text": "angin,",
+     "start": 1.16,
+     "end": 1.5
+    },
+    {
+     "id": "w5",
+     "text": "tapi",
+     "start": 1.62,
+     "end": 1.82
+    },
+    {
+     "id": "w6",
+     "text": "tidak",
+     "start": 1.82,
+     "end": 2.12
+    },
+    {
+     "id": "w7",
+     "text": "terasa?",
+     "start": 2.12,
+     "end": 2.54
+    },
+    {
+     "id": "w8",
+     "text": "Itu",
+     "start": 2.97,
+     "end": 3.19
+    },
+    {
+     "id": "w9",
+     "text": "yang",
+     "start": 3.19,
+     "end": 3.39
+    },
+    {
+     "id": "w10",
+     "text": "sering",
+     "start": 3.39,
+     "end": 3.63
+    },
+    {
+     "id": "w11",
+     "text": "terjadi.",
+     "start": 3.63,
+     "end": 4.19
+    },
+    {
+     "id": "w12",
+     "text": "Menurut",
+     "start": 4.71,
+     "end": 5.09
+    },
+    {
+     "id": "w13",
+     "text": "unggahan",
+     "start": 5.09,
+     "end": 5.57
+    },
+    {
+     "id": "w14",
+     "text": "Astra",
+     "start": 5.57,
+     "end": 6.01
+    },
+    {
+     "id": "w15",
+     "text": "Tol",
+     "start": 6.01,
+     "end": 6.27
+    },
+    {
+     "id": "w16",
+     "text": "Cipali",
+     "start": 6.27,
+     "end": 6.85
+    },
+    {
+     "id": "w17",
+     "text": "yang",
+     "start": 6.85,
+     "end": 7.17
+    },
+    {
+     "id": "w18",
+     "text": "mengutip",
+     "start": 7.17,
+     "end": 7.59
+    },
+    {
+     "id": "w19",
+     "text": "KNKT,",
+     "start": 7.59,
+     "end": 8.57
+    },
+    {
+     "id": "w20",
+     "text": "delapan",
+     "start": 8.79,
+     "end": 9.047
+    },
+    {
+     "id": "w21",
+     "text": "puluh",
+     "start": 9.047,
+     "end": 9.23
+    },
+    {
+     "id": "w22",
+     "text": "persen",
+     "start": 9.23,
+     "end": 9.81
+    },
+    {
+     "id": "w23",
+     "text": "kecelakaan",
+     "start": 9.81,
+     "end": 10.55
+    },
+    {
+     "id": "w24",
+     "text": "kendaraan",
+     "start": 10.55,
+     "end": 11.09
+    },
+    {
+     "id": "w25",
+     "text": "penumpang",
+     "start": 11.09,
+     "end": 11.87
+    },
+    {
+     "id": "w26",
+     "text": "di",
+     "start": 11.87,
+     "end": 12.09
+    },
+    {
+     "id": "w27",
+     "text": "jalan",
+     "start": 12.09,
+     "end": 12.35
+    },
+    {
+     "id": "w28",
+     "text": "bebas",
+     "start": 12.35,
+     "end": 12.65
+    },
+    {
+     "id": "w29",
+     "text": "hambatan",
+     "start": 12.65,
+     "end": 13.31
+    },
+    {
+     "id": "w30",
+     "text": "akibat",
+     "start": 13.31,
+     "end": 13.87
+    },
+    {
+     "id": "w31",
+     "text": "pecah",
+     "start": 13.87,
+     "end": 14.23
+    },
+    {
+     "id": "w32",
+     "text": "ban.",
+     "start": 14.23,
+     "end": 14.49
+    },
+    {
+     "id": "w33",
+     "text": "Apa",
+     "start": 15.36,
+     "end": 15.58
+    },
+    {
+     "id": "w34",
+     "text": "itu",
+     "start": 15.58,
+     "end": 15.84
+    },
+    {
+     "id": "w35",
+     "text": "TPMS?",
+     "start": 15.84,
+     "end": 16.48
+    },
+    {
+     "id": "w36",
+     "text": "TPMS",
+     "start": 16.88,
+     "end": 17.56
+    },
+    {
+     "id": "w37",
+     "text": "memantau",
+     "start": 17.56,
+     "end": 18.1
+    },
+    {
+     "id": "w38",
+     "text": "tekanan",
+     "start": 18.1,
+     "end": 18.62
+    },
+    {
+     "id": "w39",
+     "text": "ban.",
+     "start": 18.62,
+     "end": 18.88
+    },
+    {
+     "id": "w40",
+     "text": "Sensor",
+     "start": 19.6,
+     "end": 20.02
+    },
+    {
+     "id": "w41",
+     "text": "di",
+     "start": 20.02,
+     "end": 20.24
+    },
+    {
+     "id": "w42",
+     "text": "dekat",
+     "start": 20.24,
+     "end": 20.52
+    },
+    {
+     "id": "w43",
+     "text": "pentil",
+     "start": 20.52,
+     "end": 21.08
+    },
+    {
+     "id": "w44",
+     "text": "mengirim",
+     "start": 21.08,
+     "end": 21.46
+    },
+    {
+     "id": "w45",
+     "text": "angkanya",
+     "start": 21.46,
+     "end": 21.98
+    },
+    {
+     "id": "w46",
+     "text": "ke",
+     "start": 21.98,
+     "end": 22.16
+    },
+    {
+     "id": "w47",
+     "text": "layar",
+     "start": 22.16,
+     "end": 22.44
+    },
+    {
+     "id": "w48",
+     "text": "di",
+     "start": 22.44,
+     "end": 22.64
+    },
+    {
+     "id": "w49",
+     "text": "kabin.",
+     "start": 22.64,
+     "end": 23.28
+    },
+    {
+     "id": "w50",
+     "text": "Ada",
+     "start": 23.58,
+     "end": 23.74
+    },
+    {
+     "id": "w51",
+     "text": "juga",
+     "start": 23.74,
+     "end": 24.04
+    },
+    {
+     "id": "w52",
+     "text": "versi",
+     "start": 24.04,
+     "end": 24.38
+    },
+    {
+     "id": "w53",
+     "text": "tambahan",
+     "start": 24.38,
+     "end": 24.94
+    },
+    {
+     "id": "w54",
+     "text": "yang",
+     "start": 24.94,
+     "end": 25.26
+    },
+    {
+     "id": "w55",
+     "text": "bisa",
+     "start": 25.26,
+     "end": 25.52
+    },
+    {
+     "id": "w56",
+     "text": "dipasang",
+     "start": 25.52,
+     "end": 25.96
+    },
+    {
+     "id": "w57",
+     "text": "sendiri.",
+     "start": 25.96,
+     "end": 26.44
+    },
+    {
+     "id": "w58",
+     "text": "Tapi",
+     "start": 26.98,
+     "end": 27.24
+    },
+    {
+     "id": "w59",
+     "text": "ada",
+     "start": 27.24,
+     "end": 27.48
+    },
+    {
+     "id": "w60",
+     "text": "batasnya.",
+     "start": 27.48,
+     "end": 28.1
+    },
+    {
+     "id": "w61",
+     "text": "Peringatan",
+     "start": 28.5,
+     "end": 29.36
+    },
+    {
+     "id": "w62",
+     "text": "umumnya",
+     "start": 29.36,
+     "end": 29.86
+    },
+    {
+     "id": "w63",
+     "text": "baru",
+     "start": 29.86,
+     "end": 30.08
+    },
+    {
+     "id": "w64",
+     "text": "muncul",
+     "start": 30.08,
+     "end": 30.56
+    },
+    {
+     "id": "w65",
+     "text": "saat",
+     "start": 30.56,
+     "end": 30.8
+    },
+    {
+     "id": "w66",
+     "text": "tekanan",
+     "start": 30.8,
+     "end": 31.3
+    },
+    {
+     "id": "w67",
+     "text": "turun",
+     "start": 31.3,
+     "end": 31.62
+    },
+    {
+     "id": "w68",
+     "text": "sekitar",
+     "start": 31.62,
+     "end": 32.08
+    },
+    {
+     "id": "w69",
+     "text": "dua",
+     "start": 32.08,
+     "end": 32.179
+    },
+    {
+     "id": "w70",
+     "text": "puluh",
+     "start": 32.179,
+     "end": 32.343
+    },
+    {
+     "id": "w71",
+     "text": "persen",
+     "start": 32.343,
+     "end": 32.54
+    },
+    {
+     "id": "w72",
+     "text": "dari",
+     "start": 33.06,
+     "end": 33.38
+    },
+    {
+     "id": "w73",
+     "text": "rekomendasi.",
+     "start": 33.38,
+     "end": 34.16
+    },
+    {
+     "id": "w74",
+     "text": "Menurut",
+     "start": 34.75,
+     "end": 35.19
+    },
+    {
+     "id": "w75",
+     "text": "Bridgestone,",
+     "start": 35.19,
+     "end": 35.89
+    },
+    {
+     "id": "w76",
+     "text": "alat",
+     "start": 36.13,
+     "end": 36.33
+    },
+    {
+     "id": "w77",
+     "text": "ini",
+     "start": 36.33,
+     "end": 36.53
+    },
+    {
+     "id": "w78",
+     "text": "bukan",
+     "start": 36.53,
+     "end": 36.79
+    },
+    {
+     "id": "w79",
+     "text": "pengganti",
+     "start": 36.79,
+     "end": 37.43
+    },
+    {
+     "id": "w80",
+     "text": "cek",
+     "start": 37.43,
+     "end": 37.75
+    },
+    {
+     "id": "w81",
+     "text": "rutin.",
+     "start": 37.75,
+     "end": 38.49
+    },
+    {
+     "id": "w82",
+     "text": "Cek",
+     "start": 38.63,
+     "end": 38.89
+    },
+    {
+     "id": "w83",
+     "text": "manual",
+     "start": 38.89,
+     "end": 39.23
+    },
+    {
+     "id": "w84",
+     "text": "sebulan",
+     "start": 39.23,
+     "end": 39.75
+    },
+    {
+     "id": "w85",
+     "text": "sekali,",
+     "start": 39.75,
+     "end": 40.11
+    },
+    {
+     "id": "w86",
+     "text": "dan",
+     "start": 40.11,
+     "end": 40.55
+    },
+    {
+     "id": "w87",
+     "text": "sebelum",
+     "start": 40.55,
+     "end": 40.89
+    },
+    {
+     "id": "w88",
+     "text": "perjalanan",
+     "start": 40.89,
+     "end": 41.43
+    },
+    {
+     "id": "w89",
+     "text": "jauh.",
+     "start": 41.43,
+     "end": 41.95
+    },
+    {
+     "id": "w90",
+     "text": "Contoh",
+     "start": 42.17,
+     "end": 42.51
+    },
+    {
+     "id": "w91",
+     "text": "alatnya?",
+     "start": 42.51,
+     "end": 43.29
+    },
+    {
+     "id": "w92",
+     "text": "Soarfly",
+     "start": 43.61,
+     "end": 44.09
+    },
+    {
+     "id": "w93",
+     "text": "T",
+     "start": 44.09,
+     "end": 44.179
+    },
+    {
+     "id": "w94",
+     "text": "dua",
+     "start": 44.179,
+     "end": 44.446
+    },
+    {
+     "id": "w95",
+     "text": "belas",
+     "start": 44.446,
+     "end": 44.89
+    },
+    {
+     "id": "w96",
+     "text": "memakai",
+     "start": 44.89,
+     "end": 45.31
+    },
+    {
+     "id": "w97",
+     "text": "sensor",
+     "start": 45.31,
+     "end": 45.73
+    },
+    {
+     "id": "w98",
+     "text": "di",
+     "start": 45.73,
+     "end": 45.856
+    },
+    {
+     "id": "w99",
+     "text": "tutup",
+     "start": 45.856,
+     "end": 46.17
+    },
+    {
+     "id": "w100",
+     "text": "pentil",
+     "start": 46.17,
+     "end": 46.71
+    },
+    {
+     "id": "w101",
+     "text": "dan",
+     "start": 46.71,
+     "end": 46.91
+    },
+    {
+     "id": "w102",
+     "text": "layar",
+     "start": 46.91,
+     "end": 47.23
+    },
+    {
+     "id": "w103",
+     "text": "LCD.",
+     "start": 47.23,
+     "end": 47.75
+    },
+    {
+     "id": "w104",
+     "text": "Cek",
+     "start": 48.58,
+     "end": 48.76
+    },
+    {
+     "id": "w105",
+     "text": "spesifikasi",
+     "start": 48.76,
+     "end": 49.54
+    },
+    {
+     "id": "w106",
+     "text": "dan",
+     "start": 49.54,
+     "end": 49.74
+    },
+    {
+     "id": "w107",
+     "text": "ulasan",
+     "start": 49.74,
+     "end": 50.16
+    },
+    {
+     "id": "w108",
+     "text": "pembeli,",
+     "start": 50.16,
+     "end": 50.76
+    },
+    {
+     "id": "w109",
+     "text": "dan",
+     "start": 50.76,
+     "end": 51.02
+    },
+    {
+     "id": "w110",
+     "text": "pastikan",
+     "start": 51.02,
+     "end": 51.5
+    },
+    {
+     "id": "w111",
+     "text": "cocok",
+     "start": 51.5,
+     "end": 51.84
+    },
+    {
+     "id": "w112",
+     "text": "dengan",
+     "start": 51.84,
+     "end": 52.1
+    },
+    {
+     "id": "w113",
+     "text": "mobil",
+     "start": 52.1,
+     "end": 52.38
+    },
+    {
+     "id": "w114",
+     "text": "Anda.",
+     "start": 52.38,
+     "end": 52.74
+    },
+    {
+     "id": "w115",
+     "text": "Terakhir,",
+     "start": 53.48,
+     "end": 53.94
+    },
+    {
+     "id": "w116",
+     "text": "ingat",
+     "start": 53.94,
+     "end": 54.22
+    },
+    {
+     "id": "w117",
+     "text": "ini.",
+     "start": 54.22,
+     "end": 54.56
+    },
+    {
+     "id": "w118",
+     "text": "Alat",
+     "start": 54.84,
+     "end": 55.06
+    },
+    {
+     "id": "w119",
+     "text": "hanya",
+     "start": 55.06,
+     "end": 55.3
+    },
+    {
+     "id": "w120",
+     "text": "membantu",
+     "start": 55.3,
+     "end": 55.72
+    },
+    {
+     "id": "w121",
+     "text": "memantau.",
+     "start": 55.72,
+     "end": 56.62
+    },
+    {
+     "id": "w122",
+     "text": "Kondisi",
+     "start": 56.73,
+     "end": 57.29
+    },
+    {
+     "id": "w123",
+     "text": "ban",
+     "start": 57.29,
+     "end": 57.43
+    },
+    {
+     "id": "w124",
+     "text": "tetap",
+     "start": 57.43,
+     "end": 57.81
+    },
+    {
+     "id": "w125",
+     "text": "periksakan",
+     "start": 57.81,
+     "end": 58.31
+    },
+    {
+     "id": "w126",
+     "text": "ke",
+     "start": 58.31,
+     "end": 58.47
+    },
+    {
+     "id": "w127",
+     "text": "bengkel",
+     "start": 58.47,
+     "end": 58.75
+    },
+    {
+     "id": "w128",
+     "text": "ban.",
+     "start": 58.75,
+     "end": 59.11
+    },
+    {
+     "id": "w129",
+     "text": "Semoga",
+     "start": 59.74,
+     "end": 60.06
+    },
+    {
+     "id": "w130",
+     "text": "selalu",
+     "start": 60.06,
+     "end": 60.36
+    },
+    {
+     "id": "w131",
+     "text": "selamat",
+     "start": 60.36,
+     "end": 60.72
+    },
+    {
+     "id": "w132",
+     "text": "di",
+     "start": 60.72,
+     "end": 60.94
+    },
+    {
+     "id": "w133",
+     "text": "jalan.",
+     "start": 60.94,
+     "end": 61.18
+    }
+   ]
+  }
+ ]
+}
