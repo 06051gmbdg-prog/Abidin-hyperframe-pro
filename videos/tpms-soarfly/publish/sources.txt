@@ -1,0 +1,7 @@
+# Sumber aset video tpms-soarfly
+p1-p5.mp4 - klip presenter AI (lip-sync Kling Avatar dari foto presenter AI buatan sendiri)
+v1-jalan.mp4 - video ilustrasi buatan AI (image-to-video dari gambar AI sendiri), bukan rekaman kejadian nyata
+b1-jalan.png, b2-sensor.png, b3-bengkel.png - gambar ilustrasi buatan AI (gpt-image), bukan foto nyata
+tpms-produk.png - potongan foto listing SOARFLY TPMS T12 di Shopee (dari pengguna), tanpa mengulang klaim listing
+Berita: OtoDriver 16 Jan 2026 (Michelin Indonesia; angka 80% dikutip dari unggahan Astra Tol Cipali/KNKT), detikOto 6 Des 2021 (Bridgestone), OtoDriver 22 Jun 2026 (Michelin Indonesia)
+Narasi: suara AI (George via kie.ai).

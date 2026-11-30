@@ -1,0 +1,21 @@
+{
+  "slug": "tpms-soarfly",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Ban mobil Anda kurang angin, tapi tidak terasa? Itu yang sering terjadi. Menurut unggahan Astra Tol Cipali yang mengutip KNKT, delapan puluh persen kecelakaan kendaraan penumpang di jalan bebas hambatan akibat pecah ban. Apa itu TPMS? TPMS memantau tekanan ban. Sensor di dekat pentil mengirim angkanya ke layar di kabin. Ada juga versi tambahan yang bisa dipasang sendiri. Tapi ada batasnya. Peringatan umumnya baru muncul saat tekanan turun sekitar dua puluh persen dari rekomendasi. Menurut Bridgestone, alat ini bukan pengganti cek rutin. Cek manual sebulan sekali, dan sebelum perjalanan jauh. Contoh alatnya? Soarfly T dua belas memakai sensor di tutup pentil dan layar LCD. Cek spesifikasi dan ulasan pembeli, dan pastikan cocok dengan mobil Anda. Terakhir, ingat ini. Alat hanya membantu memantau. Kondisi ban tetap periksakan ke bengkel ban. Semoga selalu selamat di jalan."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "presenter",
+      "at": null,
+      "clip": "p1.mp4",
+      "head": "BAN KURANG<br>ANGIN?"
+    },
+    {
+      "type": "photo",
+      "at": "itu",
+      "img": "b1-jalan.png",
+      "clip": "v1-jalan.mp4",
+      "desc": "mobil keluarga melaju tenang di jalan tol Indonesia siang hari, pengemudi menatap lurus ke depan (tanpa kecelakaan, tanpa teks)",
+      "head": "KURANG ANGIN<br>TIDAK TERASA"
+    },
+    {
+      "type": "stat",
+      "at": "menurut",
+      "n": "",
+      "pillLabel": "KLAIM KUTIPAN",
+      "value": "80%",
+      "caption": "KECELAKAAN PENUMPANG DI TOL: PECAH BAN",
+      "sub": "Menurut unggahan Astra Tol Cipali yang mengutip KNKT",
+      "size": 260
+    },
+    {
+      "type": "presenter",
+      "at": "apa",
+      "clip": "p2.mp4",
+      "head": "APA ITU TPMS?"
+    },
+    {
+      "type": "ui",
+      "at": "memantau",
+      "n": "",
+      "pillLabel": "CARA KERJA",
+      "topImg": "b2-sensor.png",
+      "desc": "tangan memasang tutup sensor kecil di pentil ban mobil, close-up (tanpa teks)",
+      "top": 800,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "SENSOR DI DEKAT PENTIL"
+        },
+        {
+          "g": "ok",
+          "t": "ANGKA KE LAYAR KABIN"
+        },
+        {
+          "g": "ok",
+          "t": "ADA VERSI PASANG SENDIRI"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "sensor"
+        },
+        {
+          "at": "layar"
+        },
+        {
+          "at": "versi"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "tapi",
+      "clip": "p3.mp4",
+      "head": "ADA BATASNYA"
+    },
+    {
+      "type": "ui",
+      "at": "peringatan",
+      "n": "",
+      "pillLabel": "PERLU DIINGAT",
+      "title": "PERINGATAN DINI, BUKAN JAMINAN",
+      "top": 700,
+      "cardH": 190,
+      "cards": [
+        {
+          "g": "warn2",
+          "t": "PERINGATAN SEKITAR 20% DARI REKOMENDASI"
+        },
+        {
+          "g": "warn2",
+          "t": "BUKAN PENGGANTI CEK RUTIN"
+        },
+        {
+          "g": "ok",
+          "t": "CEK MANUAL SEBULAN SEKALI"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "dua"
+        },
+        {
+          "at": "bukan"
+        },
+        {
+          "at": "sebulan"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "contoh",
+      "clip": "p4.mp4",
+      "head": "CONTOH ALATNYA"
+    },
+    {
+      "type": "product",
+      "at": "soarfly",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "SOARFLY TPMS T12",
+      "lines": [
+        "Sensor di tutup pentil + layar LCD",
+        "Cek spesifikasi dan ulasan pembeli"
+      ],
+      "img": "tpms-produk.png"
+    },
+    {
+      "type": "presenter",
+      "at": "terakhir",
+      "clip": "p5.mp4",
+      "head": "TERAKHIR"
+    },
+    {
+      "type": "photo",
+      "at": "alat",
+      "img": "b3-bengkel.png",
+      "desc": "teknisi di bengkel ban Indonesia memeriksa tekanan ban mobil dengan alat ukur, pemilik mobil mendampingi (tanpa teks)",
+      "head": "PERIKSAKAN KE<br>BENGKEL BAN",
+      "sub": "CEK PRODUK DALAM VIDEO INI"
+    }
+  ]
+}
