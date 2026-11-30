@@ -1,0 +1,902 @@
+[
+ {
+  "id": "w0",
+  "text": "Colokan",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "id": "w1",
+  "text": "rumah",
+  "start": 0.56,
+  "end": 0.82
+ },
+ {
+  "id": "w2",
+  "text": "Anda",
+  "start": 0.82,
+  "end": 1.1
+ },
+ {
+  "id": "w3",
+  "text": "aman?",
+  "start": 1.1,
+  "end": 1.56
+ },
+ {
+  "id": "w4",
+  "text": "Tahu",
+  "start": 2.04,
+  "end": 2.28
+ },
+ {
+  "id": "w5",
+  "text": "penyebab",
+  "start": 2.28,
+  "end": 2.72
+ },
+ {
+  "id": "w6",
+  "text": "kebakaran",
+  "start": 2.72,
+  "end": 3.32
+ },
+ {
+  "id": "w7",
+  "text": "terbanyak",
+  "start": 3.32,
+  "end": 3.82
+ },
+ {
+  "id": "w8",
+  "text": "di",
+  "start": 3.82,
+  "end": 4.02
+ },
+ {
+  "id": "w9",
+  "text": "Jakarta?",
+  "start": 4.02,
+  "end": 4.58
+ },
+ {
+  "id": "w10",
+  "text": "Menurut",
+  "start": 5.51,
+  "end": 5.91
+ },
+ {
+  "id": "w11",
+  "text": "Wakil",
+  "start": 5.91,
+  "end": 6.25
+ },
+ {
+  "id": "w12",
+  "text": "Gubernur",
+  "start": 6.25,
+  "end": 6.77
+ },
+ {
+  "id": "w13",
+  "text": "Rano",
+  "start": 6.77,
+  "end": 7.15
+ },
+ {
+  "id": "w14",
+  "text": "Karno,",
+  "start": 7.15,
+  "end": 7.83
+ },
+ {
+  "id": "w15",
+  "text": "sekitar",
+  "start": 8.03,
+  "end": 8.35
+ },
+ {
+  "id": "w16",
+  "text": "sembilan",
+  "start": 8.35,
+  "end": 8.764
+ },
+ {
+  "id": "w17",
+  "text": "puluh",
+  "start": 8.764,
+  "end": 9.023
+ },
+ {
+  "id": "w18",
+  "text": "lima",
+  "start": 9.023,
+  "end": 9.23
+ },
+ {
+  "id": "w19",
+  "text": "persen",
+  "start": 9.23,
+  "end": 10.07
+ },
+ {
+  "id": "w20",
+  "text": "kebakaran",
+  "start": 10.07,
+  "end": 10.69
+ },
+ {
+  "id": "w21",
+  "text": "di",
+  "start": 10.69,
+  "end": 10.93
+ },
+ {
+  "id": "w22",
+  "text": "Jakarta",
+  "start": 10.93,
+  "end": 11.43
+ },
+ {
+  "id": "w23",
+  "text": "disebabkan",
+  "start": 11.43,
+  "end": 12.09
+ },
+ {
+  "id": "w24",
+  "text": "korsleting",
+  "start": 12.09,
+  "end": 12.73
+ },
+ {
+  "id": "w25",
+  "text": "listrik.",
+  "start": 12.73,
+  "end": 13.29
+ },
+ {
+  "id": "w26",
+  "text": "Pada",
+  "start": 13.8,
+  "end": 14.1
+ },
+ {
+  "id": "w27",
+  "text": "satu",
+  "start": 14.1,
+  "end": 14.44
+ },
+ {
+  "id": "w28",
+  "text": "Juni",
+  "start": 14.44,
+  "end": 14.96
+ },
+ {
+  "id": "w29",
+  "text": "dua",
+  "start": 14.96,
+  "end": 15.168
+ },
+ {
+  "id": "w30",
+  "text": "ribu",
+  "start": 15.168,
+  "end": 15.446
+ },
+ {
+  "id": "w31",
+  "text": "dua",
+  "start": 15.446,
+  "end": 15.655
+ },
+ {
+  "id": "w32",
+  "text": "puluh",
+  "start": 15.655,
+  "end": 16.002
+ },
+ {
+  "id": "w33",
+  "text": "enam,",
+  "start": 16.002,
+  "end": 16.28
+ },
+ {
+  "id": "w34",
+  "text": "kebakaran",
+  "start": 16.74,
+  "end": 17.3
+ },
+ {
+  "id": "w35",
+  "text": "di",
+  "start": 17.3,
+  "end": 17.48
+ },
+ {
+  "id": "w36",
+  "text": "Kemayoran,",
+  "start": 17.48,
+  "end": 18.28
+ },
+ {
+  "id": "w37",
+  "text": "Jakarta",
+  "start": 18.52,
+  "end": 18.96
+ },
+ {
+  "id": "w38",
+  "text": "Pusat,",
+  "start": 18.96,
+  "end": 19.8
+ },
+ {
+  "id": "w39",
+  "text": "mengenai",
+  "start": 19.92,
+  "end": 20.34
+ },
+ {
+  "id": "w40",
+  "text": "sekitar",
+  "start": 20.34,
+  "end": 20.86
+ },
+ {
+  "id": "w41",
+  "text": "dua",
+  "start": 20.86,
+  "end": 20.994
+ },
+ {
+  "id": "w42",
+  "text": "ratus",
+  "start": 20.994,
+  "end": 21.218
+ },
+ {
+  "id": "w43",
+  "text": "lima",
+  "start": 21.218,
+  "end": 21.396
+ },
+ {
+  "id": "w44",
+  "text": "puluh",
+  "start": 21.396,
+  "end": 21.62
+ },
+ {
+  "id": "w45",
+  "text": "bangunan",
+  "start": 21.62,
+  "end": 22.68
+ },
+ {
+  "id": "w46",
+  "text": "dan",
+  "start": 22.68,
+  "end": 22.92
+ },
+ {
+  "id": "w47",
+  "text": "tiga",
+  "start": 22.92,
+  "end": 23.142
+ },
+ {
+  "id": "w48",
+  "text": "ratus",
+  "start": 23.142,
+  "end": 23.42
+ },
+ {
+  "id": "w49",
+  "text": "keluarga.",
+  "start": 23.42,
+  "end": 24.32
+ },
+ {
+  "id": "w50",
+  "text": "Polisi",
+  "start": 24.69,
+  "end": 25.03
+ },
+ {
+  "id": "w51",
+  "text": "menyebut",
+  "start": 25.03,
+  "end": 25.45
+ },
+ {
+  "id": "w52",
+  "text": "dugaan",
+  "start": 25.45,
+  "end": 25.93
+ },
+ {
+  "id": "w53",
+  "text": "penyebabnya",
+  "start": 25.93,
+  "end": 26.53
+ },
+ {
+  "id": "w54",
+  "text": "korsleting",
+  "start": 26.53,
+  "end": 27.15
+ },
+ {
+  "id": "w55",
+  "text": "listrik.",
+  "start": 27.15,
+  "end": 27.69
+ },
+ {
+  "id": "w56",
+  "text": "Apa",
+  "start": 28.18,
+  "end": 28.78
+ },
+ {
+  "id": "w57",
+  "text": "yang",
+  "start": 28.78,
+  "end": 28.96
+ },
+ {
+  "id": "w58",
+  "text": "bisa",
+  "start": 28.96,
+  "end": 29.22
+ },
+ {
+  "id": "w59",
+  "text": "Anda",
+  "start": 29.22,
+  "end": 29.42
+ },
+ {
+  "id": "w60",
+  "text": "lakukan?",
+  "start": 29.42,
+  "end": 30.02
+ },
+ {
+  "id": "w61",
+  "text": "Jangan",
+  "start": 30.4,
+  "end": 30.6
+ },
+ {
+  "id": "w62",
+  "text": "menumpuk",
+  "start": 30.6,
+  "end": 31.1
+ },
+ {
+  "id": "w63",
+  "text": "alat",
+  "start": 31.1,
+  "end": 31.4
+ },
+ {
+  "id": "w64",
+  "text": "berdaya",
+  "start": 31.4,
+  "end": 31.88
+ },
+ {
+  "id": "w65",
+  "text": "besar",
+  "start": 31.88,
+  "end": 32.26
+ },
+ {
+  "id": "w66",
+  "text": "di",
+  "start": 32.26,
+  "end": 32.48
+ },
+ {
+  "id": "w67",
+  "text": "satu",
+  "start": 32.48,
+  "end": 32.78
+ },
+ {
+  "id": "w68",
+  "text": "stopkontak.",
+  "start": 32.78,
+  "end": 33.84
+ },
+ {
+  "id": "w69",
+  "text": "Periksa",
+  "start": 34.08,
+  "end": 34.46
+ },
+ {
+  "id": "w70",
+  "text": "instalasi",
+  "start": 34.46,
+  "end": 35.0
+ },
+ {
+  "id": "w71",
+  "text": "listrik",
+  "start": 35.0,
+  "end": 35.38
+ },
+ {
+  "id": "w72",
+  "text": "secara",
+  "start": 35.38,
+  "end": 35.76
+ },
+ {
+  "id": "w73",
+  "text": "berkala.",
+  "start": 35.76,
+  "end": 36.58
+ },
+ {
+  "id": "w74",
+  "text": "Kenali",
+  "start": 36.86,
+  "end": 37.16
+ },
+ {
+  "id": "w75",
+  "text": "daya",
+  "start": 37.16,
+  "end": 37.46
+ },
+ {
+  "id": "w76",
+  "text": "tiap",
+  "start": 37.46,
+  "end": 37.74
+ },
+ {
+  "id": "w77",
+  "text": "alat.",
+  "start": 37.74,
+  "end": 38.38
+ },
+ {
+  "id": "w78",
+  "text": "Lalu,",
+  "start": 38.93,
+  "end": 39.23
+ },
+ {
+  "id": "w79",
+  "text": "ada",
+  "start": 39.31,
+  "end": 39.51
+ },
+ {
+  "id": "w80",
+  "text": "alat",
+  "start": 39.51,
+  "end": 39.77
+ },
+ {
+  "id": "w81",
+  "text": "bantu?",
+  "start": 39.77,
+  "end": 40.25
+ },
+ {
+  "id": "w82",
+  "text": "Watt",
+  "start": 40.89,
+  "end": 41.086
+ },
+ {
+  "id": "w83",
+  "text": "meter",
+  "start": 41.086,
+  "end": 41.33
+ },
+ {
+  "id": "w84",
+  "text": "stop",
+  "start": 41.33,
+  "end": 41.63
+ },
+ {
+  "id": "w85",
+  "text": "kontak",
+  "start": 41.63,
+  "end": 42.07
+ },
+ {
+  "id": "w86",
+  "text": "dipasang",
+  "start": 42.07,
+  "end": 42.57
+ },
+ {
+  "id": "w87",
+  "text": "di",
+  "start": 42.57,
+  "end": 42.75
+ },
+ {
+  "id": "w88",
+  "text": "antara",
+  "start": 42.75,
+  "end": 43.03
+ },
+ {
+  "id": "w89",
+  "text": "stopkontak",
+  "start": 43.03,
+  "end": 43.71
+ },
+ {
+  "id": "w90",
+  "text": "dan",
+  "start": 43.71,
+  "end": 43.91
+ },
+ {
+  "id": "w91",
+  "text": "alat.",
+  "start": 43.91,
+  "end": 44.55
+ },
+ {
+  "id": "w92",
+  "text": "Menurut",
+  "start": 45.0,
+  "end": 45.36
+ },
+ {
+  "id": "w93",
+  "text": "listing,",
+  "start": 45.36,
+  "end": 45.78
+ },
+ {
+  "id": "w94",
+  "text": "layarnya",
+  "start": 46.08,
+  "end": 46.34
+ },
+ {
+  "id": "w95",
+  "text": "menampilkan",
+  "start": 46.34,
+  "end": 47.0
+ },
+ {
+  "id": "w96",
+  "text": "daya,",
+  "start": 47.0,
+  "end": 47.56
+ },
+ {
+  "id": "w97",
+  "text": "kilowatt",
+  "start": 47.76,
+  "end": 48.12
+ },
+ {
+  "id": "w98",
+  "text": "jam,",
+  "start": 48.12,
+  "end": 48.36
+ },
+ {
+  "id": "w99",
+  "text": "volt,",
+  "start": 48.58,
+  "end": 48.88
+ },
+ {
+  "id": "w100",
+  "text": "dan",
+  "start": 49.08,
+  "end": 49.22
+ },
+ {
+  "id": "w101",
+  "text": "ampere.",
+  "start": 49.22,
+  "end": 49.9
+ },
+ {
+  "id": "w102",
+  "text": "Caranya,",
+  "start": 50.3,
+  "end": 50.78
+ },
+ {
+  "id": "w103",
+  "text": "pasang",
+  "start": 51.04,
+  "end": 51.24
+ },
+ {
+  "id": "w104",
+  "text": "di",
+  "start": 51.24,
+  "end": 51.42
+ },
+ {
+  "id": "w105",
+  "text": "stopkontak,",
+  "start": 51.42,
+  "end": 52.2
+ },
+ {
+  "id": "w106",
+  "text": "tancapkan",
+  "start": 52.36,
+  "end": 52.9
+ },
+ {
+  "id": "w107",
+  "text": "alat,",
+  "start": 52.9,
+  "end": 53.46
+ },
+ {
+  "id": "w108",
+  "text": "lalu",
+  "start": 53.58,
+  "end": 53.8
+ },
+ {
+  "id": "w109",
+  "text": "baca",
+  "start": 53.8,
+  "end": 54.06
+ },
+ {
+  "id": "w110",
+  "text": "angka",
+  "start": 54.06,
+  "end": 54.36
+ },
+ {
+  "id": "w111",
+  "text": "dayanya.",
+  "start": 54.36,
+  "end": 54.84
+ },
+ {
+  "id": "w112",
+  "text": "Contohnya",
+  "start": 55.26,
+  "end": 55.8
+ },
+ {
+  "id": "w113",
+  "text": "stop",
+  "start": 55.8,
+  "end": 56.06
+ },
+ {
+  "id": "w114",
+  "text": "kontak",
+  "start": 56.06,
+  "end": 56.444
+ },
+ {
+  "id": "w115",
+  "text": "watt",
+  "start": 56.444,
+  "end": 56.7
+ },
+ {
+  "id": "w116",
+  "text": "meter",
+  "start": 56.7,
+  "end": 57.02
+ },
+ {
+  "id": "w117",
+  "text": "ini.",
+  "start": 57.02,
+  "end": 57.38
+ },
+ {
+  "id": "w118",
+  "text": "Cek",
+  "start": 57.65,
+  "end": 58.27
+ },
+ {
+  "id": "w119",
+  "text": "spesifikasi,",
+  "start": 58.27,
+  "end": 59.15
+ },
+ {
+  "id": "w120",
+  "text": "kecocokan",
+  "start": 59.43,
+  "end": 59.91
+ },
+ {
+  "id": "w121",
+  "text": "colokan,",
+  "start": 59.91,
+  "end": 60.51
+ },
+ {
+  "id": "w122",
+  "text": "dan",
+  "start": 60.63,
+  "end": 60.75
+ },
+ {
+  "id": "w123",
+  "text": "ulasan",
+  "start": 60.75,
+  "end": 61.21
+ },
+ {
+  "id": "w124",
+  "text": "pembeli.",
+  "start": 61.21,
+  "end": 61.87
+ },
+ {
+  "id": "w125",
+  "text": "Ingat",
+  "start": 62.07,
+  "end": 62.33
+ },
+ {
+  "id": "w126",
+  "text": "ini,",
+  "start": 62.33,
+  "end": 62.71
+ },
+ {
+  "id": "w127",
+  "text": "ya.",
+  "start": 63.03,
+  "end": 63.23
+ },
+ {
+  "id": "w128",
+  "text": "Alat",
+  "start": 64.14,
+  "end": 64.36
+ },
+ {
+  "id": "w129",
+  "text": "ukur",
+  "start": 64.36,
+  "end": 64.7
+ },
+ {
+  "id": "w130",
+  "text": "hanya",
+  "start": 64.7,
+  "end": 64.94
+ },
+ {
+  "id": "w131",
+  "text": "membantu",
+  "start": 64.94,
+  "end": 65.4
+ },
+ {
+  "id": "w132",
+  "text": "memantau,",
+  "start": 65.4,
+  "end": 66.14
+ },
+ {
+  "id": "w133",
+  "text": "bukan",
+  "start": 66.2,
+  "end": 66.44
+ },
+ {
+  "id": "w134",
+  "text": "pengaman.",
+  "start": 66.44,
+  "end": 66.96
+ },
+ {
+  "id": "w135",
+  "text": "Instalasi",
+  "start": 67.78,
+  "end": 68.32
+ },
+ {
+  "id": "w136",
+  "text": "listrik",
+  "start": 68.32,
+  "end": 68.72
+ },
+ {
+  "id": "w137",
+  "text": "periksakan",
+  "start": 68.72,
+  "end": 69.34
+ },
+ {
+  "id": "w138",
+  "text": "ke",
+  "start": 69.34,
+  "end": 69.52
+ },
+ {
+  "id": "w139",
+  "text": "teknisi",
+  "start": 69.52,
+  "end": 69.94
+ },
+ {
+  "id": "w140",
+  "text": "listrik",
+  "start": 69.94,
+  "end": 70.44
+ },
+ {
+  "id": "w141",
+  "text": "atau",
+  "start": 70.44,
+  "end": 70.7
+ },
+ {
+  "id": "w142",
+  "text": "PLN.",
+  "start": 70.7,
+  "end": 71.56
+ },
+ {
+  "id": "w143",
+  "text": "Simpan",
+  "start": 72.04,
+  "end": 72.4
+ },
+ {
+  "id": "w144",
+  "text": "dan",
+  "start": 72.4,
+  "end": 72.6
+ },
+ {
+  "id": "w145",
+  "text": "bagikan",
+  "start": 72.6,
+  "end": 73.0
+ },
+ {
+  "id": "w146",
+  "text": "ke",
+  "start": 73.0,
+  "end": 73.24
+ },
+ {
+  "id": "w147",
+  "text": "keluarga",
+  "start": 73.24,
+  "end": 73.64
+ },
+ {
+  "id": "w148",
+  "text": "di",
+  "start": 73.64,
+  "end": 73.76
+ },
+ {
+  "id": "w149",
+  "text": "rumah.",
+  "start": 73.76,
+  "end": 74.02
+ }
+]
