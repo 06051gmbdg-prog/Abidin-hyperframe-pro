@@ -1,0 +1,12 @@
+p1.mp4 - klip presenter AI (lip-sync Kling Avatar dari foto presenter AI buatan sendiri), bukan kejadian nyata
+p2.mp4 - klip presenter AI (lip-sync Kling Avatar dari foto presenter AI buatan sendiri), bukan kejadian nyata
+p3.mp4 - klip presenter AI (lip-sync Kling Avatar dari foto presenter AI buatan sendiri), bukan kejadian nyata
+p4.mp4 - klip presenter AI (lip-sync Kling Avatar dari foto presenter AI buatan sendiri), bukan kejadian nyata
+v1-colokan.mp4 - video ilustrasi buatan AI (image-to-video dari gambar AI sendiri), bukan rekaman kejadian nyata
+v2-kemayoran.mp4 - video ilustrasi buatan AI (image-to-video dari gambar AI sendiri), bukan rekaman kejadian nyata
+v3-dapur.mp4 - video ilustrasi buatan AI (image-to-video dari gambar AI sendiri), bukan rekaman kejadian nyata
+v4-teknisi.mp4 - video ilustrasi buatan AI (image-to-video dari gambar AI sendiri), bukan rekaman kejadian nyata
+b1-colokan.png, b2-kemayoran.png, b3-dapur.png, b4-teknisi.png - gambar ilustrasi buatan AI (gpt-image), bukan foto nyata; b2 bukan foto lokasi kejadian
+wattmeter-produk.png - potongan foto listing stop kontak watt meter di Shopee (dari pengguna), tanpa harga dan klaim penjual
+Berita: detikProperti 2 Jun 2026 (kebakaran Kemayoran, 1 Jun 2026), Katadata 3 Jun 2026 (Wagub DKI Rano Karno, 95% korsleting)
+Narasi: suara AI (George via kie.ai).

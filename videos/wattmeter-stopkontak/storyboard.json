@@ -1,0 +1,156 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-colokan.png",
+      "clip": "v1-colokan.mp4",
+      "desc": "stopkontak tambahan penuh colokan dan kabel kusut di lantai rumah, cahaya hangat (tanpa api, tanpa teks)",
+      "head": "COLOKAN RUMAH<br>ANDA AMAN?"
+    },
+    {
+      "type": "presenter",
+      "at": "tahu",
+      "clip": "p1.mp4",
+      "head": "PENYEBAB<br>KEBAKARAN?"
+    },
+    {
+      "type": "stat",
+      "at": "menurut",
+      "n": "",
+      "pillLabel": "KLAIM KUTIPAN",
+      "value": "95%",
+      "caption": "PENYEBAB: KORSLETING",
+      "sub": "Kebakaran di Jakarta. Menurut Wagub DKI Rano Karno, Juni 2026",
+      "size": 150
+    },
+    {
+      "type": "photo",
+      "at": "pada",
+      "img": "b2-kemayoran.png",
+      "clip": "v2-kemayoran.mp4",
+      "desc": "permukiman padat Jakarta menjelang senja dari atap, kabel listrik menjuntai (tanpa api, tanpa orang, tanpa teks)",
+      "head": "KEMAYORAN,<br>1 JUNI 2026",
+      "sub": "Dugaan penyebab menurut polisi: korsleting listrik"
+    },
+    {
+      "type": "presenter",
+      "at": "apa",
+      "clip": "p2.mp4",
+      "head": "YANG BISA<br>ANDA LAKUKAN?"
+    },
+    {
+      "type": "ui",
+      "at": "jangan",
+      "n": "",
+      "pillLabel": "PERLU DIINGAT",
+      "title": "AMANKAN STOPKONTAK",
+      "top": 700,
+      "cardH": 190,
+      "cards": [
+        {
+          "g": "warn2",
+          "t": "JANGAN TUMPUK ALAT DAYA BESAR"
+        },
+        {
+          "g": "ok",
+          "t": "PERIKSA INSTALASI BERKALA"
+        },
+        {
+          "g": "ok",
+          "t": "KENALI DAYA TIAP ALAT"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "menumpuk"
+        },
+        {
+          "at": "periksa"
+        },
+        {
+          "at": "kenali"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "lalu",
+      "clip": "p3.mp4",
+      "head": "ADA ALAT BANTU?"
+    },
+    {
+      "type": "photo",
+      "at": "watt",
+      "img": "b3-dapur.png",
+      "clip": "v3-dapur.mp4",
+      "desc": "stopkontak dinding dengan teko listrik tertancap di dapur, siang hari (tanpa teks)",
+      "head": "WATT METER<br>STOP KONTAK"
+    },
+    {
+      "type": "ui",
+      "at": "caranya",
+      "n": "",
+      "pillLabel": "CARA PAKAI",
+      "title": "TIGA LANGKAH",
+      "top": 700,
+      "cardH": 190,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "PASANG DI STOPKONTAK"
+        },
+        {
+          "g": "ok",
+          "t": "TANCAPKAN ALAT"
+        },
+        {
+          "g": "ok",
+          "t": "BACA ANGKA DAYA"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "pasang"
+        },
+        {
+          "at": "tancapkan"
+        },
+        {
+          "at": "baca"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "at": "contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "STOP KONTAK WATT METER",
+      "lines": [
+        "Pengukur daya, kWh, volt, ampere (menurut listing)",
+        "Cek kecocokan colokan dan ulasan pembeli"
+      ],
+      "img": "wattmeter-produk.png"
+    },
+    {
+      "type": "presenter",
+      "at": "ingat",
+      "clip": "p4.mp4",
+      "head": "INGAT INI"
+    },
+    {
+      "type": "photo",
+      "at": "alat",
+      "img": "b4-teknisi.png",
+      "clip": "v4-teknisi.mp4",
+      "desc": "teknisi listrik memeriksa kotak panel listrik rumah dengan senter, pemilik rumah mendampingi (tanpa teks)",
+      "head": "PERIKSAKAN KE<br>TEKNISI LISTRIK",
+      "sub": "CEK PRODUK DALAM VIDEO INI"
+    }
+  ]
+}

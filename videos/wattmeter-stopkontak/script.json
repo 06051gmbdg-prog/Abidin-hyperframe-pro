@@ -1,0 +1,21 @@
+{
+  "slug": "wattmeter-stopkontak",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Colokan rumah Anda aman? Tahu penyebab kebakaran terbanyak di Jakarta? Menurut Wakil Gubernur Rano Karno, sekitar sembilan puluh lima persen kebakaran di Jakarta disebabkan korsleting listrik. Pada satu Juni dua ribu dua puluh enam, kebakaran di Kemayoran, Jakarta Pusat, mengenai sekitar dua ratus lima puluh bangunan dan tiga ratus keluarga. Polisi menyebut dugaan penyebabnya korsleting listrik. Apa yang bisa Anda lakukan? Jangan menumpuk alat berdaya besar di satu stopkontak. Periksa instalasi listrik secara berkala. Kenali daya tiap alat. Lalu, ada alat bantu? Watt meter stop kontak dipasang di antara stopkontak dan alat. Menurut listing, layarnya menampilkan daya, kilowatt jam, volt, dan ampere. Caranya, pasang di stopkontak, tancapkan alat, lalu baca angka dayanya. Contohnya stop kontak watt meter ini. Cek spesifikasi, kecocokan colokan, dan ulasan pembeli. Ingat ini, ya. Alat ukur hanya membantu memantau, bukan pengaman. Instalasi listrik periksakan ke teknisi listrik atau PLN. Simpan dan bagikan ke keluarga di rumah."
+    }
+  ]
+}
