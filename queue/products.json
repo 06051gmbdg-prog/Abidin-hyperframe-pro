@@ -1,7 +1,19 @@
 {
   "note": "Katalog link afiliasi Shopee (hanya https://s.shopee.co.id/...). Generator memakai produk yang paling lama tidak dipakai; 'name' dipakai agar topik relevan. Katalog kosong = video tanpa link. Tambah produk baru: tempel {name, link} di items.",
   "items": [
-    { "name": "GOBOOX Action Cam (kamera aksi untuk dashcam/helm)", "link": "https://s.shopee.co.id/3g5bEg3RwB" },
-    { "name": null, "link": "https://s.shopee.co.id/60SRQ00J5E" }
+    {
+      "name": "GOBOOX Action Cam (kamera aksi untuk dashcam/helm)",
+      "link": "https://s.shopee.co.id/3g5bEg3RwB"
+    },
+    {
+      "name": null,
+      "link": "https://s.shopee.co.id/60SRQ00J5E"
+    },
+    {
+      "name": "Temukan Celengan Brankas / Loker Kayu Sudah Di Lengkapi Dengan Kunci Pengaman seharga  Dapatkan sekarang juga di Shopee! ?share_channel_code=2",
+      "link": "https://s.shopee.co.id/qlVCJ3qxX",
+      "added": "2026-12-01",
+      "image": "queue/product-images/qlVCJ3qxX.jpg"
+    }
   ]
 }
