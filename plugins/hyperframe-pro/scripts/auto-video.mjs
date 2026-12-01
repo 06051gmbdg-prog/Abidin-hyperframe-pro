@@ -84,7 +84,7 @@ Ide cadangan (boleh dipilih atau buat yang setara):
 ${BACKLOG}
 
 Pilih SATU topik baru yang evergreen dan berguna. Balas HANYA JSON valid dengan skema:
-{"topic":"...","slug":"kebab-ascii-maks-30","title":"judul YouTube Shorts maks 80 karakter tanpa hashtag",
+{"topic":"...","slug":"kebab-ascii-maks-30","title":"judul YouTube Shorts maks 80 karakter tanpa hashtag","kata":"1 kata kunci topik (maks 12 huruf, mis. REM, ACCU, OLI) untuk scene teks sorot kuning",
 "sections":[{"question":"kalimat pembuka presenter 3-8 kata, diakhiri tanda tanya","body":"1-2 kalimat penjelasan, total 18-30 kata","head":"JUDUL LAYAR 2-4 KATA HURUF BESAR","sub":"opsional maks 6 kata atau kosong","query":"kata kunci pencarian video stok Pixabay, bahasa Inggris, 2-3 kata, visual umum (mis. motorcycle road, car engine, mechanic hands, rainy road)"}],
 "closing":"satu kalimat penutup, pendek",
 "caption":"2-4 baris caption: hook, poin utama, lalu satu pertanyaan ke penonton untuk komentar. Tanpa harga, tanpa link, tanpa hashtag.",
@@ -133,6 +133,7 @@ function buildNarration(plan) {
 function validate(plan) {
   if (!Array.isArray(plan.sections) || plan.sections.length !== 4) throw new Error("sections harus 4 item");
   for (const s of plan.sections) for (const k of ["question", "body", "head", "query"]) if (!s[k] || typeof s[k] !== "string") throw new Error(`field ${k} kosong`);
+  if (!plan.kata || typeof plan.kata !== "string" || plan.kata.length > 14) plan.kata = (plan.sections[2].head || "TIPS").split(" ")[0].slice(0, 12);
   if (!plan.closing || !plan.caption || !plan.title || !Array.isArray(plan.hashtags)) throw new Error("closing/caption/title/hashtags kurang");
   plan.slug = String(plan.slug || plan.topic).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30);
   const n = buildNarration(plan);
@@ -194,6 +195,10 @@ const pixIds = [];
 const scenes = [];
 for (const g of narr.segs) {
   const s = plan.sections[g.i];
+  if (g.kind === "presenter" && g.i === 2) { // scene teks sorot kuning (referensi pengguna): kata kunci mengikuti topik; pengganti klip presenter ke-3
+    scenes.push({ type: "kinetic", at: g.at, word: plan.kata, lines: [s.question, s.body], img: `b${g.i + 1}.png` });
+    continue;
+  }
   if (g.kind === "presenter") { scenes.push({ type: "presenter", at: g.at, clip: `p${g.i + 1}.mp4`, head: br(s.question.replace(/\?$/, "?").toUpperCase()) }); sources.push(process.env.PRODUCTION === "free" ? `p${g.i + 1}.mp4 - (mode gratis) foto presenter diam dengan zoom, tanpa klip` : `p${g.i + 1}.mp4 - klip presenter AI (lip-sync dari foto presenter milik pengguna), bukan kejadian nyata`); continue; }
   const clip = `v${g.i + 1}.mp4`;
   if (!flag("no-pixabay")) {
