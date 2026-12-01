@@ -1,0 +1,21 @@
+{
+  "slug": "pinjol-ojk",
+  "mode": "explainer",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Pukul sepuluh malam, HP Rina berbunyi lagi. Isinya ancaman: bayar sekarang, waktu habis! Teror pesan penagih pinjol tak berhenti. Diteror penagih pinjol? Tenang, penagihan itu ada aturannya. Menurut OJK, pinjol berizin hanya boleh menagih pukul delapan pagi sampai delapan malam. Ancaman, kata kasar bernada SARA, dan pesan spam bertubi-tubi dilarang. Menyebar urusan utang ke kontak darurat juga tidak boleh. Tagihan hanya untuk peminjam. Merasa diteror? Simpan buktinya, seperti tangkapan layar dan rekaman. Laporkan ke OJK Kontak seratus lima puluh tujuh, lewat telepon, WhatsApp, atau situs resmi. Cerita Rina ini fiktif, hanya ilustrasi. Simpan dan bagikan ke teman yang butuh."
+    }
+  ]
+}

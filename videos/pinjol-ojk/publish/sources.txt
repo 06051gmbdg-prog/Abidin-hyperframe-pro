@@ -1,0 +1,14 @@
+# Sumber aset video pinjol-ojk
+v1-rina.mp4 - klip AI milik pengguna (ilustrasi cerita fiktif, bukan kejadian nyata)
+b1-rina.png - bingkai dari v1-rina.mp4
+p1.mp4 - klip presenter AI (lip-sync dari foto presenter), bukan kejadian nyata
+p2.mp4 - klip presenter AI (lip-sync dari foto presenter), bukan kejadian nyata
+p3.mp4 - klip presenter AI (lip-sync dari foto presenter), bukan kejadian nyata
+v3-jam.mp4 - klip AI kie.ai (Hailuo), ilustrasi umum
+b3-jam.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+t4-pesan.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+t5-kontak.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+t7-lapor.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+b9-lega.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+Aturan: SEOJK 19/SEOJK.06/2023 (jam penagihan 08.00-20.00, larangan ancaman/SARA/spam, kontak darurat); dikutip dari Detik dan Bisnis.com, Nov 2023-Jan 2024.
+Kontak OJK 157: telepon 157, WhatsApp 081 157 157 157, kontak157.ojk.go.id (info publik OJK).

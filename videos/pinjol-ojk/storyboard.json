@@ -1,0 +1,150 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-rina.png",
+      "clip": "v1-rina.mp4",
+      "desc": "perempuan menangis menatap HP di malam hari",
+      "head": "DITEROR PENAGIH<br>PINJOL?"
+    },
+    {
+      "type": "presenter",
+      "at": "tenang",
+      "clip": "p1.mp4",
+      "head": "ADA<br>ATURANNYA"
+    },
+    {
+      "type": "photo",
+      "at": "menurut",
+      "img": "b3-jam.png",
+      "clip": "v3-jam.mp4",
+      "desc": "jam dinding menunjukkan pukul delapan malam di samping HP, ruang tamu",
+      "head": "JAM TAGIH<br>08.00–20.00",
+      "sub": "Menurut aturan OJK untuk pinjol berizin"
+    },
+    {
+      "type": "ui",
+      "at": "ancaman",
+      "n": "",
+      "pillLabel": "DILARANG",
+      "title": "TAGIH TIDAK BOLEH",
+      "topImg": "t4-pesan.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "no",
+          "t": "ANCAMAN"
+        },
+        {
+          "g": "no",
+          "t": "KATA KASAR / SARA"
+        },
+        {
+          "g": "no",
+          "t": "SPAM PESAN"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "ancaman"
+        },
+        {
+          "at": "kasar"
+        },
+        {
+          "at": "spam"
+        }
+      ]
+    },
+    {
+      "type": "ui",
+      "at": "menyebar",
+      "n": "",
+      "pillLabel": "DILARANG",
+      "title": "DATA & KONTAK",
+      "topImg": "t5-kontak.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "no",
+          "t": "SEBAR KE KONTAK DARURAT"
+        },
+        {
+          "g": "ok",
+          "t": "TAGIHAN KE PEMINJAM SAJA"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "kontak"
+        },
+        {
+          "at": "peminjam"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "merasa",
+      "clip": "p2.mp4",
+      "head": "SIMPAN<br>BUKTINYA"
+    },
+    {
+      "type": "ui",
+      "at": "laporkan",
+      "n": "",
+      "pillLabel": "LAPOR",
+      "title": "OJK KONTAK 157",
+      "topImg": "t7-lapor.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "TELEPON 157"
+        },
+        {
+          "g": "ok",
+          "t": "WA 081 157 157 157"
+        },
+        {
+          "g": "ok",
+          "t": "kontak157.ojk.go.id"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "telepon"
+        },
+        {
+          "at": "whatsapp"
+        },
+        {
+          "at": "situs"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "cerita",
+      "clip": "p3.mp4",
+      "head": "CERITA<br>ILUSTRASI"
+    },
+    {
+      "type": "photo",
+      "at": "simpan",
+      "img": "b9-lega.png",
+      "desc": "perempuan tersenyum lega memegang HP di pagi hari",
+      "head": "SIMPAN &<br>BAGIKAN",
+      "sub": "Cerita Rina fiktif, hanya ilustrasi"
+    }
+  ]
+}
