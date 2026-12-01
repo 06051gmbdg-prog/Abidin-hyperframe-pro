@@ -194,7 +194,7 @@ const pixIds = [];
 const scenes = [];
 for (const g of narr.segs) {
   const s = plan.sections[g.i];
-  if (g.kind === "presenter") { scenes.push({ type: "presenter", at: g.at, clip: `p${g.i + 1}.mp4`, head: br(s.question.replace(/\?$/, "?").toUpperCase()) }); sources.push(`p${g.i + 1}.mp4 - klip presenter AI (lip-sync dari foto presenter milik pengguna), bukan kejadian nyata`); continue; }
+  if (g.kind === "presenter") { scenes.push({ type: "presenter", at: g.at, clip: `p${g.i + 1}.mp4`, head: br(s.question.replace(/\?$/, "?").toUpperCase()) }); sources.push(process.env.PRODUCTION === "free" ? `p${g.i + 1}.mp4 - (mode gratis) foto presenter diam dengan zoom, tanpa klip` : `p${g.i + 1}.mp4 - klip presenter AI (lip-sync dari foto presenter milik pengguna), bukan kejadian nyata`); continue; }
   const clip = `v${g.i + 1}.mp4`;
   if (!flag("no-pixabay")) {
     let hit = null;

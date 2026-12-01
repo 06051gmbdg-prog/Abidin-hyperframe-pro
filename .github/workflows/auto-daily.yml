@@ -26,6 +26,11 @@ on:
         type: choice
         default: kie
         options: [kie, elevenlabs]
+      production:
+        description: "auto = pakai kie bila saldo cukup, otherwise gratis / kie / free (tanpa kie: suara Edge, presenter foto diam, motion HyperFrames)"
+        type: choice
+        default: auto
+        options: [auto, kie, free]
       resume:
         description: "yes = lanjutkan setelah ada video gagal (kegagalan lama diakui)"
         type: choice
@@ -48,9 +53,8 @@ jobs:
         with:
           node-version: 22
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Install Whisper (tts=kie)
-        if: ${{ inputs.tts != 'elevenlabs' }}
-        run: pip install --quiet faster-whisper
+      - name: Install Whisper + Edge TTS
+        run: pip install --quiet faster-whisper edge-tts
       - name: Cek secrets
         env:
           A: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -60,6 +64,7 @@ jobs:
           K: ${{ secrets.KIE_API_KEY }}
           PROVIDER: ${{ inputs.provider || 'kie' }}
           TTS: ${{ inputs.tts || 'kie' }}
+          PRODUCTION: ${{ inputs.production || 'auto' }}
           B: ${{ secrets.BUFFER_TOKEN }}
           MODE: ${{ inputs.mode || 'full' }}
         run: |
@@ -68,8 +73,10 @@ jobs:
           [ -n "$P" ] || miss="$miss PIXABAY_API_KEY"
           if [ "$MODE" = full ]; then
             if [ "$TTS" = elevenlabs ]; then [ -n "$E" ] || miss="$miss ELEVENLABS_API_KEY"; fi
-            if [ "$PROVIDER" = kie ] || [ "$TTS" != elevenlabs ]; then [ -n "$K" ] || miss="$miss KIE_API_KEY"; fi
-            if [ "$PROVIDER" != kie ]; then [ -n "$F" ] || miss="$miss FAL_KEY"; fi
+            if [ "$PRODUCTION" = kie ]; then
+              if [ "$PROVIDER" = kie ] || [ "$TTS" != elevenlabs ]; then [ -n "$K" ] || miss="$miss KIE_API_KEY"; fi
+              if [ "$PROVIDER" != kie ]; then [ -n "$F" ] || miss="$miss FAL_KEY"; fi
+            fi
             [ -n "$B" ] || miss="$miss BUFFER_TOKEN"
           fi
           if [ -n "$miss" ]; then echo "::error::Secret belum diisi:$miss (Settings > Secrets and variables > Actions)"; exit 1; fi
@@ -87,4 +94,5 @@ jobs:
           COUNT: ${{ inputs.count || '1' }}
           MODE: ${{ inputs.mode || 'full' }}
           RESUME: ${{ inputs.resume || 'no' }}
+          PRODUCTION: ${{ inputs.production || 'auto' }}
         run: bash plugins/hyperframe-pro/scripts/auto-daily.sh

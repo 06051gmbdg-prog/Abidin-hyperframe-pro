@@ -5,6 +5,17 @@ set -uo pipefail
 S=plugins/hyperframe-pro/scripts
 SLOTS=("12:00" "16:00")
 COUNT=${COUNT:-2}; MODE=${MODE:-full}
+# Produksi: kie (berbayar: presenter lip-sync) atau free (gratis: suara Edge TTS, presenter foto diam + zoom, footage Pixabay, kartu motion HyperFrames).
+# PRODUCTION=auto (default) memeriksa saldo kie; jika kurang dari KIE_MIN_CREDITS (default 450 ~ $2.25) atau kie tak terjangkau, otomatis free.
+PRODUCTION=${PRODUCTION:-auto}; KIE_MIN_CREDITS=${KIE_MIN_CREDITS:-450}
+if [ "$PRODUCTION" = auto ]; then
+  cr=$(node $S/kie.mjs credit 2>/dev/null | sed -n 's/^kie credits: \([0-9.]*\).*/\1/p')
+  if [ -n "$cr" ] && awk "BEGIN{exit !($cr >= $KIE_MIN_CREDITS)}"; then PRODUCTION=kie; echo "Saldo kie $cr kredit -> produksi kie."
+  else PRODUCTION=free; echo "::warning::Saldo kie ${cr:-tidak terbaca} (< $KIE_MIN_CREDITS) -> produksi GRATIS (tanpa kie)."; fi
+fi
+export PRODUCTION
+if [ "$PRODUCTION" = free ]; then export TTS_PROVIDER=edge; fi
+echo "Mode produksi: $PRODUCTION (suara: ${TTS_PROVIDER:-elevenlabs})"
 git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
 set_status() { node -e 'const fs=require("fs");const q=JSON.parse(fs.readFileSync("queue/queue.json"));const i=q.find(x=>x.slug===process.argv[1]);if(i){i.status=process.argv[2];if(process.argv[3])i.error=process.argv[3];}fs.writeFileSync("queue/queue.json",JSON.stringify(q,null,2)+"\n")' "$1" "$2" "${3:-}"; }
@@ -24,7 +35,7 @@ make_one() {
   if [ "$MODE" = dry ]; then set_status "$slug" draft "mode dry"; commit_meta "$slug"; return 0; fi
   fail() { echo "::error::$slug: $1"; set_status "$slug" failed "$1"; commit_meta "$slug"; return 1; }
   node $S/tts.mjs "$D/script.json" "$D/assets/vo" || { fail "suara (${TTS_PROVIDER:-elevenlabs}) gagal"; return 1; }
-  node $S/presenter-clips.mjs "$D" || { fail "presenter lip-sync (${PROVIDER:-fal}/Kling) gagal, cek saldo ${PROVIDER:-fal}"; return 1; }
+  if [ "$PRODUCTION" = free ]; then echo "free: lewati presenter lip-sync (pakai foto presenter + zoom)"; else node $S/presenter-clips.mjs "$D" || { fail "presenter lip-sync (${PROVIDER:-fal}/Kling) gagal, cek saldo ${PROVIDER:-fal}"; return 1; }; fi
   node "$D/build.mjs" "$D" || { fail "build pertama gagal"; return 1; }
   node $S/auto-video.mjs prep "$D" || { fail "penyesuaian klip Pixabay gagal"; return 1; }
   node "$D/build.mjs" "$D" || { fail "build kedua gagal"; return 1; }

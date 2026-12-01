@@ -17,7 +17,8 @@ if (!key) {
   const envf = path.join(os.homedir(), ".config/hyperframe-pro/.env");
   if (fs.existsSync(envf)) { const m = fs.readFileSync(envf, "utf8").match(/^ELEVENLABS_API_KEY=(\S+)/m); if (m) key = m[1]; }
 }
-const KIE = (process.env.TTS_PROVIDER || "elevenlabs").toLowerCase() === "kie"; // TTS_PROVIDER=kie: voice from kie.ai + Whisper alignment (see align-words.py)
+const EDGE = (process.env.TTS_PROVIDER || "").toLowerCase() === "edge"; // gratis: Microsoft Edge TTS (pip install edge-tts) + Whisper alignment
+const KIE = EDGE || (process.env.TTS_PROVIDER || "elevenlabs").toLowerCase() === "kie"; // TTS_PROVIDER=kie: voice from kie.ai + Whisper alignment (see align-words.py)
 if (!key && !KIE) throw new Error("ELEVENLABS_API_KEY missing (env or ~/.config/hyperframe-pro/.env)");
 const cfg = JSON.parse(fs.readFileSync(scriptPath, "utf8"));
 const voiceId = voiceArg || cfg.voiceId || (() => { throw new Error("no voiceId: set `voiceId` in your script.json or pass one as the 3rd arg"); })();
@@ -43,10 +44,11 @@ for (let i = 0; i < cfg.scenes.length; i++) {
   if ((FORCE || !fs.existsSync(wordsPath)) && KIE) {
     const txt = path.join(outDir, `${sc.id}.txt`); fs.writeFileSync(txt, sc.text);
     const here = path.dirname(new URL(import.meta.url).pathname), vs = cfg.voiceSettings || {};
-    if (FORCE || !fs.existsSync(mp3)) execFileSync("node", [path.join(here, "kie.mjs"), "tts", "--text-file", txt, "--voice", voiceId, "--out", mp3, "--speed", String(vs.speed ?? 1), "--stability", String(vs.stability ?? 0.5), "--similarity", String(vs.similarity_boost ?? 0.8), "--style", String(vs.style ?? 0.25)], { stdio: "inherit", env: process.env });
+    if ((FORCE || !fs.existsSync(mp3)) && EDGE) execFileSync("edge-tts", ["--voice", process.env.EDGE_VOICE || "id-ID-ArdiNeural", "--rate", process.env.EDGE_RATE || "+5%", "--file", txt, "--write-media", mp3], { stdio: "inherit" });
+    else if (FORCE || !fs.existsSync(mp3)) execFileSync("node", [path.join(here, "kie.mjs"), "tts", "--text-file", txt, "--voice", voiceId, "--out", mp3, "--speed", String(vs.speed ?? 1), "--stability", String(vs.stability ?? 0.5), "--similarity", String(vs.similarity_boost ?? 0.8), "--style", String(vs.style ?? 0.25)], { stdio: "inherit", env: process.env });
     execFileSync("python3", [path.join(here, "align-words.py"), mp3, txt, wordsPath], { stdio: "inherit" });
     fs.rmSync(txt);
-    console.log(`tts ok (kie) ${sc.id}`);
+    console.log(`tts ok (${EDGE ? "edge-gratis" : "kie"}) ${sc.id}`);
   } else if (FORCE || !fs.existsSync(wordsPath)) {
     const body = {
       text: sc.text, model_id: meta.modelId, language_code: cfg.language || "id", seed: cfg.seed ?? 42,
