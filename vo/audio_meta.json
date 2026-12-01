@@ -1,0 +1,610 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Pukul sepuluh malam, HP Rina berbunyi lagi. Isinya ancaman: bayar sekarang, waktu habis! Teror pesan penagih pinjol tak berhenti. Diteror penagih pinjol? Tenang, penagihan itu ada aturannya. Menurut OJK, pinjol berizin hanya boleh menagih pukul delapan pagi sampai delapan malam. Ancaman, kata kasar bernada SARA, dan pesan spam bertubi-tubi dilarang. Menyebar urusan utang ke kontak darurat juga tidak boleh. Tagihan hanya untuk peminjam. Merasa diteror? Simpan buktinya, seperti tangkapan layar dan rekaman. Laporkan ke OJK Kontak seratus lima puluh tujuh, lewat telepon, WhatsApp, atau situs resmi. Cerita Rina ini fiktif, hanya ilustrasi. Simpan dan bagikan ke teman yang butuh.",
+   "wav": "vo.wav",
+   "duration": 49.83,
+   "speechStart": 0,
+   "speechEnd": 49.58,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Pukul",
+     "start": 0,
+     "end": 0.42
+    },
+    {
+     "id": "w1",
+     "text": "sepuluh",
+     "start": 0.42,
+     "end": 0.74
+    },
+    {
+     "id": "w2",
+     "text": "malam,",
+     "start": 0.74,
+     "end": 1.34
+    },
+    {
+     "id": "w3",
+     "text": "HP",
+     "start": 1.6,
+     "end": 1.7
+    },
+    {
+     "id": "w4",
+     "text": "Rina",
+     "start": 1.7,
+     "end": 1.98
+    },
+    {
+     "id": "w5",
+     "text": "berbunyi",
+     "start": 1.98,
+     "end": 2.44
+    },
+    {
+     "id": "w6",
+     "text": "lagi.",
+     "start": 2.44,
+     "end": 2.84
+    },
+    {
+     "id": "w7",
+     "text": "Isinya",
+     "start": 3.29,
+     "end": 3.67
+    },
+    {
+     "id": "w8",
+     "text": "ancaman:",
+     "start": 3.67,
+     "end": 4.23
+    },
+    {
+     "id": "w9",
+     "text": "bayar",
+     "start": 4.95,
+     "end": 5.35
+    },
+    {
+     "id": "w10",
+     "text": "sekarang,",
+     "start": 5.35,
+     "end": 5.91
+    },
+    {
+     "id": "w11",
+     "text": "waktu",
+     "start": 6.07,
+     "end": 6.33
+    },
+    {
+     "id": "w12",
+     "text": "habis!",
+     "start": 6.33,
+     "end": 7.07
+    },
+    {
+     "id": "w13",
+     "text": "Teror",
+     "start": 7.51,
+     "end": 7.79
+    },
+    {
+     "id": "w14",
+     "text": "pesan",
+     "start": 7.79,
+     "end": 8.19
+    },
+    {
+     "id": "w15",
+     "text": "penagih",
+     "start": 8.19,
+     "end": 8.69
+    },
+    {
+     "id": "w16",
+     "text": "pinjol",
+     "start": 8.69,
+     "end": 9.05
+    },
+    {
+     "id": "w17",
+     "text": "tak",
+     "start": 9.05,
+     "end": 9.25
+    },
+    {
+     "id": "w18",
+     "text": "berhenti.",
+     "start": 9.25,
+     "end": 9.75
+    },
+    {
+     "id": "w19",
+     "text": "Diteror",
+     "start": 10.56,
+     "end": 11.02
+    },
+    {
+     "id": "w20",
+     "text": "penagih",
+     "start": 11.02,
+     "end": 11.48
+    },
+    {
+     "id": "w21",
+     "text": "pinjol?",
+     "start": 11.48,
+     "end": 12.18
+    },
+    {
+     "id": "w22",
+     "text": "Tenang,",
+     "start": 12.86,
+     "end": 13.08
+    },
+    {
+     "id": "w23",
+     "text": "penagihan",
+     "start": 13.08,
+     "end": 13.66
+    },
+    {
+     "id": "w24",
+     "text": "itu",
+     "start": 13.66,
+     "end": 13.86
+    },
+    {
+     "id": "w25",
+     "text": "ada",
+     "start": 13.86,
+     "end": 14.1
+    },
+    {
+     "id": "w26",
+     "text": "aturannya.",
+     "start": 14.1,
+     "end": 14.66
+    },
+    {
+     "id": "w27",
+     "text": "Menurut",
+     "start": 15.19,
+     "end": 15.55
+    },
+    {
+     "id": "w28",
+     "text": "OJK,",
+     "start": 15.55,
+     "end": 16.17
+    },
+    {
+     "id": "w29",
+     "text": "pinjol",
+     "start": 16.37,
+     "end": 16.71
+    },
+    {
+     "id": "w30",
+     "text": "berizin",
+     "start": 16.71,
+     "end": 17.15
+    },
+    {
+     "id": "w31",
+     "text": "hanya",
+     "start": 17.15,
+     "end": 17.43
+    },
+    {
+     "id": "w32",
+     "text": "boleh",
+     "start": 17.43,
+     "end": 17.67
+    },
+    {
+     "id": "w33",
+     "text": "menagih",
+     "start": 17.67,
+     "end": 18.17
+    },
+    {
+     "id": "w34",
+     "text": "pukul",
+     "start": 18.17,
+     "end": 18.45
+    },
+    {
+     "id": "w35",
+     "text": "delapan",
+     "start": 18.45,
+     "end": 18.81
+    },
+    {
+     "id": "w36",
+     "text": "pagi",
+     "start": 18.81,
+     "end": 19.45
+    },
+    {
+     "id": "w37",
+     "text": "sampai",
+     "start": 19.45,
+     "end": 19.77
+    },
+    {
+     "id": "w38",
+     "text": "delapan",
+     "start": 19.77,
+     "end": 20.13
+    },
+    {
+     "id": "w39",
+     "text": "malam.",
+     "start": 20.13,
+     "end": 20.79
+    },
+    {
+     "id": "w40",
+     "text": "Ancaman,",
+     "start": 21.06,
+     "end": 21.7
+    },
+    {
+     "id": "w41",
+     "text": "kata",
+     "start": 21.94,
+     "end": 22.14
+    },
+    {
+     "id": "w42",
+     "text": "kasar",
+     "start": 22.14,
+     "end": 22.5
+    },
+    {
+     "id": "w43",
+     "text": "bernada",
+     "start": 22.5,
+     "end": 22.94
+    },
+    {
+     "id": "w44",
+     "text": "SARA,",
+     "start": 22.94,
+     "end": 23.32
+    },
+    {
+     "id": "w45",
+     "text": "dan",
+     "start": 23.32,
+     "end": 23.96
+    },
+    {
+     "id": "w46",
+     "text": "pesan",
+     "start": 23.96,
+     "end": 24.32
+    },
+    {
+     "id": "w47",
+     "text": "spam",
+     "start": 24.32,
+     "end": 24.6
+    },
+    {
+     "id": "w48",
+     "text": "bertubi-tubi",
+     "start": 24.6,
+     "end": 25.32
+    },
+    {
+     "id": "w49",
+     "text": "dilarang.",
+     "start": 25.32,
+     "end": 26.06
+    },
+    {
+     "id": "w50",
+     "text": "Menyebar",
+     "start": 26.59,
+     "end": 26.95
+    },
+    {
+     "id": "w51",
+     "text": "urusan",
+     "start": 26.95,
+     "end": 27.39
+    },
+    {
+     "id": "w52",
+     "text": "utang",
+     "start": 27.39,
+     "end": 27.79
+    },
+    {
+     "id": "w53",
+     "text": "ke",
+     "start": 27.79,
+     "end": 27.95
+    },
+    {
+     "id": "w54",
+     "text": "kontak",
+     "start": 27.95,
+     "end": 28.31
+    },
+    {
+     "id": "w55",
+     "text": "darurat",
+     "start": 28.31,
+     "end": 28.73
+    },
+    {
+     "id": "w56",
+     "text": "juga",
+     "start": 28.73,
+     "end": 28.95
+    },
+    {
+     "id": "w57",
+     "text": "tidak",
+     "start": 28.95,
+     "end": 29.27
+    },
+    {
+     "id": "w58",
+     "text": "boleh.",
+     "start": 29.27,
+     "end": 29.57
+    },
+    {
+     "id": "w59",
+     "text": "Tagihan",
+     "start": 30,
+     "end": 30.82
+    },
+    {
+     "id": "w60",
+     "text": "hanya",
+     "start": 30.82,
+     "end": 31.04
+    },
+    {
+     "id": "w61",
+     "text": "untuk",
+     "start": 31.04,
+     "end": 31.3
+    },
+    {
+     "id": "w62",
+     "text": "peminjam.",
+     "start": 31.3,
+     "end": 32.06
+    },
+    {
+     "id": "w63",
+     "text": "Merasa",
+     "start": 32.56,
+     "end": 32.84
+    },
+    {
+     "id": "w64",
+     "text": "diteror?",
+     "start": 32.84,
+     "end": 33.56
+    },
+    {
+     "id": "w65",
+     "text": "Simpan",
+     "start": 33.87,
+     "end": 34.21
+    },
+    {
+     "id": "w66",
+     "text": "buktinya,",
+     "start": 34.21,
+     "end": 34.81
+    },
+    {
+     "id": "w67",
+     "text": "seperti",
+     "start": 35.15,
+     "end": 35.35
+    },
+    {
+     "id": "w68",
+     "text": "tangkapan",
+     "start": 35.35,
+     "end": 35.89
+    },
+    {
+     "id": "w69",
+     "text": "layar",
+     "start": 35.89,
+     "end": 36.29
+    },
+    {
+     "id": "w70",
+     "text": "dan",
+     "start": 36.29,
+     "end": 36.49
+    },
+    {
+     "id": "w71",
+     "text": "rekaman.",
+     "start": 36.49,
+     "end": 37.05
+    },
+    {
+     "id": "w72",
+     "text": "Laporkan",
+     "start": 37.54,
+     "end": 38.04
+    },
+    {
+     "id": "w73",
+     "text": "ke",
+     "start": 38.04,
+     "end": 38.24
+    },
+    {
+     "id": "w74",
+     "text": "OJK",
+     "start": 38.24,
+     "end": 38.7
+    },
+    {
+     "id": "w75",
+     "text": "Kontak",
+     "start": 38.7,
+     "end": 39.144
+    },
+    {
+     "id": "w76",
+     "text": "seratus",
+     "start": 39.144,
+     "end": 39.663
+    },
+    {
+     "id": "w77",
+     "text": "lima",
+     "start": 39.663,
+     "end": 39.959
+    },
+    {
+     "id": "w78",
+     "text": "puluh",
+     "start": 39.959,
+     "end": 40.33
+    },
+    {
+     "id": "w79",
+     "text": "tujuh,",
+     "start": 40.33,
+     "end": 40.7
+    },
+    {
+     "id": "w80",
+     "text": "lewat",
+     "start": 40.74,
+     "end": 41.18
+    },
+    {
+     "id": "w81",
+     "text": "telepon,",
+     "start": 41.18,
+     "end": 41.8
+    },
+    {
+     "id": "w82",
+     "text": "WhatsApp,",
+     "start": 41.92,
+     "end": 42.34
+    },
+    {
+     "id": "w83",
+     "text": "atau",
+     "start": 42.72,
+     "end": 42.86
+    },
+    {
+     "id": "w84",
+     "text": "situs",
+     "start": 42.86,
+     "end": 43.24
+    },
+    {
+     "id": "w85",
+     "text": "resmi.",
+     "start": 43.24,
+     "end": 43.86
+    },
+    {
+     "id": "w86",
+     "text": "Cerita",
+     "start": 44.42,
+     "end": 44.72
+    },
+    {
+     "id": "w87",
+     "text": "Rina",
+     "start": 44.72,
+     "end": 44.92
+    },
+    {
+     "id": "w88",
+     "text": "ini",
+     "start": 44.92,
+     "end": 45.18
+    },
+    {
+     "id": "w89",
+     "text": "fiktif,",
+     "start": 45.18,
+     "end": 45.7
+    },
+    {
+     "id": "w90",
+     "text": "hanya",
+     "start": 45.88,
+     "end": 46.02
+    },
+    {
+     "id": "w91",
+     "text": "ilustrasi.",
+     "start": 46.02,
+     "end": 46.98
+    },
+    {
+     "id": "w92",
+     "text": "Simpan",
+     "start": 47.46,
+     "end": 47.9
+    },
+    {
+     "id": "w93",
+     "text": "dan",
+     "start": 47.9,
+     "end": 48.14
+    },
+    {
+     "id": "w94",
+     "text": "bagikan",
+     "start": 48.14,
+     "end": 48.52
+    },
+    {
+     "id": "w95",
+     "text": "ke",
+     "start": 48.52,
+     "end": 48.72
+    },
+    {
+     "id": "w96",
+     "text": "teman",
+     "start": 48.72,
+     "end": 49
+    },
+    {
+     "id": "w97",
+     "text": "yang",
+     "start": 49,
+     "end": 49.16
+    },
+    {
+     "id": "w98",
+     "text": "butuh.",
+     "start": 49.16,
+     "end": 49.58
+    }
+   ]
+  }
+ ]
+}
