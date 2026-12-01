@@ -1,0 +1,36 @@
+# Menerima link afiliasi Shopee dari bot Telegram ke queue/products.json. Gratis, tidak membuat video.
+# Secrets: TELEGRAM_BOT_TOKEN (dari @BotFather), TELEGRAM_CHAT_ID (jalankan action=whoami untuk melihatnya).
+name: telegram-intake
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "whoami = tampilkan chat id / pull = simpan link baru dari Telegram"
+        type: choice
+        default: pull
+        options: [pull, whoami]
+permissions:
+  contents: write
+concurrency: telegram-intake
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node plugins/hyperframe-pro/scripts/telegram-intake.mjs "${{ inputs.action || 'pull' }}"
+      - name: Commit katalog
+        if: ${{ (inputs.action || 'pull') == 'pull' }}
+        run: |
+          git config user.name "abidin-bot"; git config user.email "bot@users.noreply.github.com"
+          git add queue
+          git diff --cached --quiet && { echo "tidak ada perubahan"; exit 0; }
+          git commit -m "Katalog produk dari Telegram"
+          git pull --rebase -q origin main
+          git push origin HEAD:main
