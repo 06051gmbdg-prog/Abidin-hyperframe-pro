@@ -107,7 +107,8 @@ S.forEach((sc, i) => {
   } else if (sc.type === "ui") {
     const okg = sc.topImg && fs.existsSync(path.join(proj, "assets/img", sc.topImg));
     const top = sc.topImg ? (okg ? `<img id="${id}g" class="uimg" src="assets/img/${esc(sc.topImg)}">` : `<div id="${id}g" class="uimg ph2">GAMBAR AI<br>${esc(sc.desc || sc.topImg)}</div>`) : `<div class="ttl">${esc(sc.title)}</div>`;
-    inner = `${bg}<div class="pill"><span>${esc(sc.pillLabel || "TIPS")} ${sc.n ?? ""}</span></div>${top}${sc.cards.map((c, k) => `<div id="${id}u${k}" class="wg" style="top:${(sc.top || 640) + k * ((sc.cardH || 290) + 30)}px;height:${sc.cardH || 290}px">${GLYPH[c.g] || ""}<span>${esc(c.t)}</span></div>`).join("")}`;
+    const bgU = sc.topImg ? `<div class="photo" style="background-image:url('assets/img/${esc(sc.topImg)}');filter:brightness(0.38) blur(10px);transform:scale(1.15)"></div>` : bg;
+    inner = `${bgU}<div class="pill"><span>${esc(sc.pillLabel || "TIPS")} ${sc.n ?? ""}</span></div>${top}${sc.cards.map((c, k) => `<div id="${id}u${k}" class="wg" style="top:${(sc.top || 640) + k * ((sc.cardH || 290) + 30)}px;height:${sc.cardH || 290}px">${GLYPH[c.g] || ""}<span>${esc(c.t)}</span></div>`).join("")}`;
   } else if (sc.type === "drum") {
     const C = [360, 300], arc = (r, a1, a2) => { const p = (a) => [C[0] + r * Math.cos(a * Math.PI / 180), C[1] + r * Math.sin(a * Math.PI / 180)].map((v) => +v.toFixed(1)); const [x1, y1] = p(a1), [x2, y2] = p(a2); return `M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}`; };
     const spr = (y) => `<path d="M293 ${y}l15 -14 15 28 15 -28 15 28 15 -28 15 28 15 -28 15 28 15 -14" fill="none" stroke="#9db6cf" stroke-width="6" stroke-linejoin="round"/>`;
