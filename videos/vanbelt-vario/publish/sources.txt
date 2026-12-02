@@ -1,0 +1,7 @@
+# Sumber aset video vanbelt-vario
+b1-mogok.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+b4-belt.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+t5-cvt.png - gambar AI kie.ai (gpt-image-2), ilustrasi
+vanbelt-produk.png - foto produk dari listing Shopee (dikirim pengguna via Telegram)
+Presenter: foto presenter diam, suara Microsoft Edge TTS (ilustrasi AI).
+Umur pakai V-belt 20.000-24.000 km, pemeriksaan CVT tiap 8.000 km, tanda aus (decit, getar, tarikan): Detik Oto "Kapan Van Belt Motor Matic Harus Diganti?" https://oto.detik.com/tips-and-tricks-motor/d-8725591/kapan-van-belt-motor-matic-harus-diganti

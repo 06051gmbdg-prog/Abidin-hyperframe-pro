@@ -1,0 +1,99 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-mogok.png",
+      "desc": "skuter matic mogok di pinggir jalan",
+      "head": "BELT PUTUS,<br>MOTOR BERHENTI"
+    },
+    {
+      "type": "presenter",
+      "at": "banyak",
+      "clip": "p1.mp4",
+      "head": "SADAR<br>TERLAMBAT"
+    },
+    {
+      "type": "kinetic",
+      "at": "padahal",
+      "word": "V-BELT",
+      "lines": [
+        "Gas ditarik, mesin menyala, tapi motor tidak maju",
+        "V-belt punya umur pakai"
+      ],
+      "img": "b4-belt.png"
+    },
+    {
+      "type": "photo",
+      "at": "umumnya",
+      "img": "b4-belt.png",
+      "desc": "tangan mekanik memegang V-belt aus",
+      "head": "20.000–24.000 KM",
+      "sub": "Umur pakai V-belt matic (Detik Oto)"
+    },
+    {
+      "type": "ui",
+      "at": "tandanya",
+      "n": "",
+      "pillLabel": "TANDA AUS",
+      "title": "CEK CVT-MU",
+      "topImg": "t5-cvt.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "sound",
+          "t": "BUNYI DECIT DARI CVT"
+        },
+        {
+          "g": "warn2",
+          "t": "GETAR SAAT MULAI JALAN"
+        },
+        {
+          "g": "lever",
+          "t": "TARIKAN TERASA BEDA"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "bunyi"
+        },
+        {
+          "at": "getaran"
+        },
+        {
+          "at": "tarikan"
+        }
+      ]
+    },
+    {
+      "type": "presenter",
+      "at": "jangan",
+      "clip": "p2.mp4",
+      "head": "CEK CVT<br>TIAP 8.000 KM"
+    },
+    {
+      "type": "product",
+      "at": "kalau",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "V-BELT MICHELIN VARIO",
+      "lines": [
+        "Untuk Vario 125 / 150 LED / 160 LED (menurut listing)",
+        "Cocokkan tipe motor sebelum membeli"
+      ],
+      "img": "vanbelt-produk.png"
+    },
+    {
+      "type": "photo",
+      "at": "cek",
+      "img": "b4-belt.png",
+      "desc": "tangan mekanik memegang V-belt",
+      "head": "CEK PRODUK<br>DALAM VIDEO INI"
+    }
+  ]
+}

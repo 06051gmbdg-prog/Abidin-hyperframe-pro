@@ -1,0 +1,21 @@
+{
+  "slug": "vanbelt-vario",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Gas ditarik, mesin menyala, tapi motor tidak maju. Bisa jadi V-belt matic putus. Banyak yang baru sadar saat sudah mogok di jalan. Padahal V-belt punya umur pakai. Umumnya diganti sekitar dua puluh sampai dua puluh empat ribu kilometer, lebih cepat kalau dipakai harian atau membawa beban berat. Tandanya: bunyi decit dari area CVT, getaran saat mulai jalan, dan tarikan terasa beda. Jangan tunggu putus. Cek CVT tiap delapan ribu kilometer. Kalau perlu ganti, V-belt Michelin untuk Vario seratus dua puluh lima, seratus lima puluh, dan seratus enam puluh ada di link. Cocokkan tipe motormu dulu. Cek produk dalam video ini."
+    }
+  ]
+}
