@@ -16,7 +16,8 @@
       "type": "presenter",
       "at": "banyak",
       "clip": "p1.mp4",
-      "head": "SADAR<br>TERLAMBAT"
+      "head": "SADAR<br>TERLAMBAT",
+      "img": "presenter-studio.png"
     },
     {
       "type": "kinetic",
@@ -75,7 +76,8 @@
       "type": "presenter",
       "at": "jangan",
       "clip": "p2.mp4",
-      "head": "CEK CVT<br>TIAP 8.000 KM"
+      "head": "CEK CVT<br>TIAP 8.000 KM",
+      "img": "presenter-studio.png"
     },
     {
       "type": "product",
