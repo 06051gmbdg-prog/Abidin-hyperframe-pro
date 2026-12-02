@@ -13,11 +13,11 @@
       "head": "BELT PUTUS,<br>MOTOR BERHENTI"
     },
     {
-      "type": "presenter",
+      "type": "photo",
       "at": "banyak",
-      "clip": "p1.mp4",
-      "head": "SADAR<br>TERLAMBAT",
-      "img": "presenter-studio.png"
+      "img": "b1-mogok.png",
+      "desc": "skuter mogok di pinggir jalan",
+      "head": "SADAR<br>TERLAMBAT"
     },
     {
       "type": "kinetic",
@@ -73,11 +73,11 @@
       ]
     },
     {
-      "type": "presenter",
+      "type": "photo",
       "at": "jangan",
-      "clip": "p2.mp4",
-      "head": "CEK CVT<br>TIAP 8.000 KM",
-      "img": "presenter-studio.png"
+      "img": "t5-cvt.png",
+      "desc": "mekanik memeriksa CVT",
+      "head": "CEK CVT<br>TIAP 8.000 KM"
     },
     {
       "type": "product",
