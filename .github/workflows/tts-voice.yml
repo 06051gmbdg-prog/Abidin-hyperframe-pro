@@ -9,7 +9,7 @@ on:
       tts:
         description: "elevenlabs or kie"
         type: choice
-        options: [kie, elevenlabs]
+        options: [kie, elevenlabs, edge]
         default: kie
 permissions:
   contents: write
@@ -23,9 +23,9 @@ jobs:
         with:
           node-version: 22
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Install Whisper (kie only)
-        if: ${{ inputs.tts == 'kie' }}
-        run: pip install --quiet faster-whisper numpy
+      - name: Install Whisper (kie/edge)
+        if: ${{ inputs.tts != 'elevenlabs' }}
+        run: pip install --quiet faster-whisper numpy edge-tts
       - name: Voice-over
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

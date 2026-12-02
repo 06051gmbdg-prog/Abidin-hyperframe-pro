@@ -26,6 +26,7 @@ const VO = meta.scenes[0];
 const W = 1080, H = 1920;
 const NAVY = "#1F2A44", BLUE2 = "#FFFFFF", ORG = "#FF8A1F", YEL = "#FFD84D", WHITE = "#FFFFFF", ACC = "#E8590C", TEAL = "#0FA3A3", CREAM = "#FFF3DC", PEACH = "#FFE3B8";
 const GLYPH = {
+  no: `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#D7263D"/><path d="M33 33l34 34M67 33L33 67" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>`,
   tread: `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="#2B2F3A" stroke-width="14"/><path d="M50 12v14M50 74v14M12 50h14M74 50h14M23 23l10 10M67 67l10 10M77 23L67 33M33 67L23 77" stroke="${ACC}" stroke-width="5" stroke-linecap="round"/></svg>`,
   fuel: `<svg viewBox="0 0 100 100"><rect x="18" y="14" width="42" height="72" rx="6" fill="${TEAL}"/><rect x="26" y="22" width="26" height="18" rx="3" fill="#fff"/><path d="M60 34h10c6 0 8 4 8 9v28" fill="none" stroke="${NAVY}" stroke-width="6" stroke-linecap="round"/></svg>`,
   grip: `<svg viewBox="0 0 100 100"><path d="M20 80C30 60 30 40 24 20M44 82C54 62 54 42 48 22M68 80C78 60 78 40 72 20" fill="none" stroke="${NAVY}" stroke-width="9" stroke-linecap="round"/><path d="M80 84l10-14" stroke="${ACC}" stroke-width="7" stroke-linecap="round"/></svg>`,
@@ -110,7 +111,8 @@ S.forEach((sc, i) => {
   } else if (sc.type === "ui") {
     const okg = sc.topImg && fs.existsSync(path.join(proj, "assets/img", sc.topImg));
     const top = sc.topImg ? (okg ? `<img id="${id}g" class="uimg" src="assets/img/${esc(sc.topImg)}">` : `<div id="${id}g" class="uimg ph2">GAMBAR AI<br>${esc(sc.desc || sc.topImg)}</div>`) : `<div class="ttl">${esc(sc.title)}</div>`;
-    inner = `${bg}<div class="pill"><span>${esc(sc.pillLabel || "TIPS")} ${sc.n ?? ""}</span></div>${top}${sc.cards.map((c, k) => `<div id="${id}u${k}" class="wg" style="top:${(sc.top || 640) + k * ((sc.cardH || 290) + 30)}px;height:${sc.cardH || 290}px">${GLYPH[c.g] || ""}<span>${esc(c.t)}</span></div>`).join("")}`;
+    const bgU = sc.topImg ? `<div class="photo" style="background-image:url('assets/img/${esc(sc.topImg)}');filter:brightness(0.38) blur(10px);transform:scale(1.15)"></div>` : bg;
+    inner = `${bgU}<div class="pill"><span>${esc(sc.pillLabel || "TIPS")} ${sc.n ?? ""}</span></div>${top}${sc.cards.map((c, k) => `<div id="${id}u${k}" class="wg" style="top:${(sc.top || 640) + k * ((sc.cardH || 290) + 30)}px;height:${sc.cardH || 290}px">${GLYPH[c.g] || ""}<span>${esc(c.t)}</span></div>`).join("")}`;
   } else if (sc.type === "drum") {
     const C = [360, 300], arc = (r, a1, a2) => { const p = (a) => [C[0] + r * Math.cos(a * Math.PI / 180), C[1] + r * Math.sin(a * Math.PI / 180)].map((v) => +v.toFixed(1)); const [x1, y1] = p(a1), [x2, y2] = p(a2); return `M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}`; };
     const spr = (y) => `<path d="M293 ${y}l15 -14 15 28 15 -28 15 28 15 -28 15 28 15 -28 15 28 15 -14" fill="none" stroke="#9db6cf" stroke-width="6" stroke-linejoin="round"/>`;
@@ -258,7 +260,7 @@ body{font-family:Inter,system-ui,sans-serif;color:${NAVY};-webkit-font-smoothing
 .tl1{color:#E5484D}
 .tl2{color:${TEAL}}
 .psub{position:absolute;left:50px;right:50px;top:1360px;text-align:center;font-size:46px;font-weight:800;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,0.7);z-index:4}
-.uimg{position:absolute;left:90px;top:370px;width:900px;height:400px;object-fit:cover;border-radius:36px;border:4px solid ${ORG};z-index:3}
+.uimg{position:absolute;left:90px;top:370px;width:900px;height:560px;object-fit:cover;border-radius:36px;border:4px solid ${ORG};z-index:3}
 .ph2{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(160deg,#FFE3B8,#FFD08A);color:#B8741A;font-size:38px;font-weight:900;line-height:1.3;padding:0 40px}
 .dl1{position:absolute;left:50px;right:50px;top:1380px;text-align:center;font-size:56px;font-weight:900;color:${NAVY};opacity:0;z-index:3}
 .dl2{position:absolute;left:50px;right:50px;top:1460px;text-align:center;font-size:62px;font-weight:900;color:${YEL};opacity:0;z-index:3}
