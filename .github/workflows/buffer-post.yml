@@ -1,0 +1,41 @@
+# Kirim video render ke channel Buffer lain (TikTok / YouTube / Facebook / Instagram) dari akun Buffer yang tokennya ada di secret BUFFER_C_TOKEN.
+name: buffer-post
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Folder video, mis. vanbelt-vario (render harus sudah ada di branch renders-<video>)"
+        required: true
+      service:
+        description: "Platform tujuan"
+        type: choice
+        options: [tiktok, youtube, facebook, instagram]
+        default: tiktok
+      channel:
+        description: "Sebagian nama channel (kosong = channel pertama platform itu)"
+        default: ""
+      when:
+        description: "queue | now | waktu ISO dengan zona, mis. 2026-12-04T19:00:00+07:00"
+        default: queue
+      live:
+        description: "Kirim sungguhan? (false = hanya uji coba)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kirim
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_C_TOKEN }}
+        run: |
+          [ -n "$BUFFER_TOKEN" ] || { echo "::error::Secret BUFFER_C_TOKEN belum diisi (Settings > Secrets and variables > Actions)"; exit 1; }
+          EXTRA=""; [ "${{ inputs.live }}" = "true" ] && EXTRA="--live"
+          node plugins/hyperframe-pro/scripts/buffer-post.mjs --video "${{ inputs.video }}" --service "${{ inputs.service }}" --channel "${{ inputs.channel }}" --when "${{ inputs.when }}" $EXTRA
