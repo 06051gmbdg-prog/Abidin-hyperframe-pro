@@ -17,6 +17,9 @@ on:
       when:
         description: "queue | now | waktu ISO dengan zona, mis. 2026-12-04T19:00:00+07:00"
         default: queue
+      v:
+        description: "Versi video (angka ?v= di link; naikkan bila video dirender ulang)"
+        default: "1"
       live:
         description: "Kirim sungguhan? (false = hanya uji coba)"
         type: boolean
@@ -38,4 +41,4 @@ jobs:
         run: |
           [ -n "$BUFFER_TOKEN" ] || { echo "::error::Secret BUFFER_C_TOKEN belum diisi (Settings > Secrets and variables > Actions)"; exit 1; }
           EXTRA=""; [ "${{ inputs.live }}" = "true" ] && EXTRA="--live"
-          node plugins/hyperframe-pro/scripts/buffer-post.mjs --video "${{ inputs.video }}" --service "${{ inputs.service }}" --channel "${{ inputs.channel }}" --when "${{ inputs.when }}" $EXTRA
+          node plugins/hyperframe-pro/scripts/buffer-post.mjs --video "${{ inputs.video }}" --service "${{ inputs.service }}" --channel "${{ inputs.channel }}" --when "${{ inputs.when }}" --v "${{ inputs.v }}" $EXTRA
