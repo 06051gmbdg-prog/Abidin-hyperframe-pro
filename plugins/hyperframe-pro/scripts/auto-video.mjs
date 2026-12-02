@@ -168,7 +168,7 @@ fs.mkdirSync(path.join(dir, "assets/presenter"), { recursive: true });
 fs.mkdirSync(path.join(dir, "assets/img"), { recursive: true });
 fs.mkdirSync(path.join(dir, "publish"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "templates/auto/build.mjs"), path.join(dir, "build.mjs"));
-fs.copyFileSync(path.join(ROOT, "videos/_presenter/presenter-studio.png"), path.join(dir, "assets/presenter/presenter-studio.png"));
+if (process.env.PRODUCTION !== "free") fs.copyFileSync(path.join(ROOT, "videos/_presenter/presenter-studio.png"), path.join(dir, "assets/presenter/presenter-studio.png"));
 
 // ---------- Pixabay ----------
 const sources = [`# Sumber aset video ${slug} (dibuat otomatis)`];
@@ -197,6 +197,10 @@ for (const g of narr.segs) {
   const s = plan.sections[g.i];
   if (g.kind === "presenter" && g.i === 2) { // scene teks sorot kuning (referensi pengguna): kata kunci mengikuti topik; pengganti klip presenter ke-3
     scenes.push({ type: "kinetic", at: g.at, word: plan.kata, lines: [s.question, s.body], img: `b${g.i + 1}.png` });
+    continue;
+  }
+  if (g.kind === "presenter" && process.env.PRODUCTION === "free") { // mode gratis: tanpa foto/klip presenter, pakai footage seksi yang sama
+    scenes.push({ type: "photo", at: g.at, img: `b${g.i + 1}.png`, clip: `v${g.i + 1}.mp4`, desc: s.query, head: br(s.question.replace(/\?$/, "?").toUpperCase()) });
     continue;
   }
   if (g.kind === "presenter") { scenes.push({ type: "presenter", at: g.at, clip: `p${g.i + 1}.mp4`, head: br(s.question.replace(/\?$/, "?").toUpperCase()) }); sources.push(process.env.PRODUCTION === "free" ? `p${g.i + 1}.mp4 - (mode gratis) foto presenter diam dengan zoom, tanpa klip` : `p${g.i + 1}.mp4 - klip presenter AI (lip-sync dari foto presenter milik pengguna), bukan kejadian nyata`); continue; }
