@@ -1,0 +1,616 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Gas ditarik, mesin menyala, tapi motor tidak maju. Bisa jadi V-belt matic putus. Banyak yang baru sadar saat sudah mogok di jalan. Padahal V-belt punya umur pakai. Umumnya diganti sekitar dua puluh sampai dua puluh empat ribu kilometer, lebih cepat kalau dipakai harian atau membawa beban berat. Tandanya: bunyi decit dari area CVT, getaran saat mulai jalan, dan tarikan terasa beda. Jangan tunggu putus. Cek CVT tiap delapan ribu kilometer. Kalau perlu ganti, V-belt Michelin untuk Vario seratus dua puluh lima, seratus lima puluh, dan seratus enam puluh ada di link. Cocokkan tipe motormu dulu. Cek produk dalam video ini.",
+   "wav": "vo.wav",
+   "duration": 42.312,
+   "speechStart": 0.06,
+   "speechEnd": 41.45,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Gas",
+     "start": 0.06,
+     "end": 0.42
+    },
+    {
+     "id": "w1",
+     "text": "ditarik,",
+     "start": 0.42,
+     "end": 1.1
+    },
+    {
+     "id": "w2",
+     "text": "mesin",
+     "start": 1.22,
+     "end": 1.42
+    },
+    {
+     "id": "w3",
+     "text": "menyala,",
+     "start": 1.42,
+     "end": 1.96
+    },
+    {
+     "id": "w4",
+     "text": "tapi",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "id": "w5",
+     "text": "motor",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "id": "w6",
+     "text": "tidak",
+     "start": 2.72,
+     "end": 2.96
+    },
+    {
+     "id": "w7",
+     "text": "maju.",
+     "start": 2.96,
+     "end": 3.58
+    },
+    {
+     "id": "w8",
+     "text": "Bisa",
+     "start": 4.32,
+     "end": 4.6
+    },
+    {
+     "id": "w9",
+     "text": "jadi",
+     "start": 4.6,
+     "end": 4.82
+    },
+    {
+     "id": "w10",
+     "text": "V-belt",
+     "start": 4.82,
+     "end": 5.16
+    },
+    {
+     "id": "w11",
+     "text": "matic",
+     "start": 5.16,
+     "end": 5.42
+    },
+    {
+     "id": "w12",
+     "text": "putus.",
+     "start": 5.42,
+     "end": 6.16
+    },
+    {
+     "id": "w13",
+     "text": "Banyak",
+     "start": 6.84,
+     "end": 7.06
+    },
+    {
+     "id": "w14",
+     "text": "yang",
+     "start": 7.06,
+     "end": 7.22
+    },
+    {
+     "id": "w15",
+     "text": "baru",
+     "start": 7.22,
+     "end": 7.36
+    },
+    {
+     "id": "w16",
+     "text": "sadar",
+     "start": 7.36,
+     "end": 7.72
+    },
+    {
+     "id": "w17",
+     "text": "saat",
+     "start": 7.72,
+     "end": 7.92
+    },
+    {
+     "id": "w18",
+     "text": "sudah",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "id": "w19",
+     "text": "mogok",
+     "start": 8.16,
+     "end": 8.44
+    },
+    {
+     "id": "w20",
+     "text": "di",
+     "start": 8.44,
+     "end": 8.64
+    },
+    {
+     "id": "w21",
+     "text": "jalan.",
+     "start": 8.64,
+     "end": 9.18
+    },
+    {
+     "id": "w22",
+     "text": "Padahal",
+     "start": 9.98,
+     "end": 10.24
+    },
+    {
+     "id": "w23",
+     "text": "V-belt",
+     "start": 10.24,
+     "end": 10.62
+    },
+    {
+     "id": "w24",
+     "text": "punya",
+     "start": 10.62,
+     "end": 10.88
+    },
+    {
+     "id": "w25",
+     "text": "umur",
+     "start": 10.88,
+     "end": 11.14
+    },
+    {
+     "id": "w26",
+     "text": "pakai.",
+     "start": 11.14,
+     "end": 11.52
+    },
+    {
+     "id": "w27",
+     "text": "Umumnya",
+     "start": 12.46,
+     "end": 12.82
+    },
+    {
+     "id": "w28",
+     "text": "diganti",
+     "start": 12.82,
+     "end": 13.14
+    },
+    {
+     "id": "w29",
+     "text": "sekitar",
+     "start": 13.14,
+     "end": 13.48
+    },
+    {
+     "id": "w30",
+     "text": "dua",
+     "start": 13.48,
+     "end": 13.628
+    },
+    {
+     "id": "w31",
+     "text": "puluh",
+     "start": 13.628,
+     "end": 13.876
+    },
+    {
+     "id": "w32",
+     "text": "sampai",
+     "start": 13.876,
+     "end": 14.173
+    },
+    {
+     "id": "w33",
+     "text": "dua",
+     "start": 14.173,
+     "end": 14.322
+    },
+    {
+     "id": "w34",
+     "text": "puluh",
+     "start": 14.322,
+     "end": 14.569
+    },
+    {
+     "id": "w35",
+     "text": "empat",
+     "start": 14.569,
+     "end": 14.817
+    },
+    {
+     "id": "w36",
+     "text": "ribu",
+     "start": 14.817,
+     "end": 15.015
+    },
+    {
+     "id": "w37",
+     "text": "kilometer,",
+     "start": 15.015,
+     "end": 15.46
+    },
+    {
+     "id": "w38",
+     "text": "lebih",
+     "start": 15.86,
+     "end": 16.08
+    },
+    {
+     "id": "w39",
+     "text": "cepat",
+     "start": 16.08,
+     "end": 16.32
+    },
+    {
+     "id": "w40",
+     "text": "kalau",
+     "start": 16.32,
+     "end": 16.5
+    },
+    {
+     "id": "w41",
+     "text": "dipakai",
+     "start": 16.5,
+     "end": 16.76
+    },
+    {
+     "id": "w42",
+     "text": "harian",
+     "start": 16.76,
+     "end": 17.2
+    },
+    {
+     "id": "w43",
+     "text": "atau",
+     "start": 17.2,
+     "end": 17.4
+    },
+    {
+     "id": "w44",
+     "text": "membawa",
+     "start": 17.4,
+     "end": 17.74
+    },
+    {
+     "id": "w45",
+     "text": "beban",
+     "start": 17.74,
+     "end": 17.98
+    },
+    {
+     "id": "w46",
+     "text": "berat.",
+     "start": 17.98,
+     "end": 18.48
+    },
+    {
+     "id": "w47",
+     "text": "Tandanya:",
+     "start": 19.17,
+     "end": 19.69
+    },
+    {
+     "id": "w48",
+     "text": "bunyi",
+     "start": 20.11,
+     "end": 20.35
+    },
+    {
+     "id": "w49",
+     "text": "decit",
+     "start": 20.35,
+     "end": 20.59
+    },
+    {
+     "id": "w50",
+     "text": "dari",
+     "start": 20.59,
+     "end": 20.79
+    },
+    {
+     "id": "w51",
+     "text": "area",
+     "start": 20.79,
+     "end": 20.99
+    },
+    {
+     "id": "w52",
+     "text": "CVT,",
+     "start": 20.99,
+     "end": 21.71
+    },
+    {
+     "id": "w53",
+     "text": "getaran",
+     "start": 21.91,
+     "end": 22.21
+    },
+    {
+     "id": "w54",
+     "text": "saat",
+     "start": 22.21,
+     "end": 22.41
+    },
+    {
+     "id": "w55",
+     "text": "mulai",
+     "start": 22.41,
+     "end": 22.65
+    },
+    {
+     "id": "w56",
+     "text": "jalan,",
+     "start": 22.65,
+     "end": 23.23
+    },
+    {
+     "id": "w57",
+     "text": "dan",
+     "start": 23.47,
+     "end": 23.61
+    },
+    {
+     "id": "w58",
+     "text": "tarikan",
+     "start": 23.61,
+     "end": 23.89
+    },
+    {
+     "id": "w59",
+     "text": "terasa",
+     "start": 23.89,
+     "end": 24.19
+    },
+    {
+     "id": "w60",
+     "text": "beda.",
+     "start": 24.19,
+     "end": 24.73
+    },
+    {
+     "id": "w61",
+     "text": "Jangan",
+     "start": 25.57,
+     "end": 25.87
+    },
+    {
+     "id": "w62",
+     "text": "tunggu",
+     "start": 25.87,
+     "end": 26.13
+    },
+    {
+     "id": "w63",
+     "text": "putus.",
+     "start": 26.13,
+     "end": 26.81
+    },
+    {
+     "id": "w64",
+     "text": "Cek",
+     "start": 27.52,
+     "end": 27.66
+    },
+    {
+     "id": "w65",
+     "text": "CVT",
+     "start": 27.66,
+     "end": 28.12
+    },
+    {
+     "id": "w66",
+     "text": "tiap",
+     "start": 28.12,
+     "end": 28.36
+    },
+    {
+     "id": "w67",
+     "text": "delapan",
+     "start": 28.36,
+     "end": 28.731
+    },
+    {
+     "id": "w68",
+     "text": "ribu",
+     "start": 28.731,
+     "end": 28.943
+    },
+    {
+     "id": "w69",
+     "text": "kilometer.",
+     "start": 28.943,
+     "end": 29.42
+    },
+    {
+     "id": "w70",
+     "text": "Kalau",
+     "start": 29.94,
+     "end": 30.54
+    },
+    {
+     "id": "w71",
+     "text": "perlu",
+     "start": 30.54,
+     "end": 30.74
+    },
+    {
+     "id": "w72",
+     "text": "ganti,",
+     "start": 30.74,
+     "end": 31.44
+    },
+    {
+     "id": "w73",
+     "text": "V-belt",
+     "start": 31.68,
+     "end": 31.92
+    },
+    {
+     "id": "w74",
+     "text": "Michelin",
+     "start": 31.92,
+     "end": 32.3
+    },
+    {
+     "id": "w75",
+     "text": "untuk",
+     "start": 32.3,
+     "end": 32.48
+    },
+    {
+     "id": "w76",
+     "text": "Vario",
+     "start": 32.48,
+     "end": 32.72
+    },
+    {
+     "id": "w77",
+     "text": "seratus",
+     "start": 32.72,
+     "end": 33.16
+    },
+    {
+     "id": "w78",
+     "text": "dua",
+     "start": 33.16,
+     "end": 33.349
+    },
+    {
+     "id": "w79",
+     "text": "puluh",
+     "start": 33.349,
+     "end": 33.663
+    },
+    {
+     "id": "w80",
+     "text": "lima,",
+     "start": 33.663,
+     "end": 33.914
+    },
+    {
+     "id": "w81",
+     "text": "seratus",
+     "start": 33.914,
+     "end": 34.354
+    },
+    {
+     "id": "w82",
+     "text": "lima",
+     "start": 34.354,
+     "end": 34.606
+    },
+    {
+     "id": "w83",
+     "text": "puluh,",
+     "start": 34.606,
+     "end": 34.92
+    },
+    {
+     "id": "w84",
+     "text": "dan",
+     "start": 35.52,
+     "end": 35.72
+    },
+    {
+     "id": "w85",
+     "text": "seratus",
+     "start": 35.72,
+     "end": 35.948
+    },
+    {
+     "id": "w86",
+     "text": "enam",
+     "start": 35.948,
+     "end": 36.078
+    },
+    {
+     "id": "w87",
+     "text": "puluh",
+     "start": 36.078,
+     "end": 36.24
+    },
+    {
+     "id": "w88",
+     "text": "ada",
+     "start": 36.24,
+     "end": 36.52
+    },
+    {
+     "id": "w89",
+     "text": "di",
+     "start": 36.52,
+     "end": 36.68
+    },
+    {
+     "id": "w90",
+     "text": "link.",
+     "start": 36.68,
+     "end": 36.92
+    },
+    {
+     "id": "w91",
+     "text": "Cocokkan",
+     "start": 37.83,
+     "end": 38.33
+    },
+    {
+     "id": "w92",
+     "text": "tipe",
+     "start": 38.33,
+     "end": 38.49
+    },
+    {
+     "id": "w93",
+     "text": "motormu",
+     "start": 38.49,
+     "end": 38.89
+    },
+    {
+     "id": "w94",
+     "text": "dulu.",
+     "start": 38.89,
+     "end": 39.23
+    },
+    {
+     "id": "w95",
+     "text": "Cek",
+     "start": 40.07,
+     "end": 40.31
+    },
+    {
+     "id": "w96",
+     "text": "produk",
+     "start": 40.31,
+     "end": 40.59
+    },
+    {
+     "id": "w97",
+     "text": "dalam",
+     "start": 40.59,
+     "end": 40.87
+    },
+    {
+     "id": "w98",
+     "text": "video",
+     "start": 40.87,
+     "end": 41.15
+    },
+    {
+     "id": "w99",
+     "text": "ini.",
+     "start": 41.15,
+     "end": 41.45
+    }
+   ]
+  }
+ ]
+}
