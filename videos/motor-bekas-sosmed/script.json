@@ -1,0 +1,21 @@
+{
+  "slug": "motor-bekas-sosmed",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Motor bekas murah di media sosial? Hati-hati. Polisi baru saja membongkar penipuan yang menjerat pembeli di Marketplace Facebook. Modusnya disebut segitiga. Penipu memasang ulang iklan milik orang lain. Pembeli bahkan bisa bertemu pemilik asli dan melihat unitnya. Tapi uangnya diarahkan ke rekening penipu. Satu korban kehilangan seratus empat puluh sembilan juta rupiah. Cek tiga hal. Nama di BPKB dan STNK harus sama dengan nama pemilik rekening. Nomor rangka dan mesin harus cocok dengan fisik. Dan cek status blokir ke Samsat. Jangan transfer atas arahan perantara. Bayar langsung ke pemilik sah. Simpan video ini sebelum kamu beli motor bekas."
+    }
+  ]
+}

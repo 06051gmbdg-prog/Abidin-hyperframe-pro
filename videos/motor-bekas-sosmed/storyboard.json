@@ -1,0 +1,91 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-iklan.png",
+      "desc": "pria menatap HP di dekat motor bekas",
+      "head": "MOTOR BEKAS<br>MURAH DI SOSMED?"
+    },
+    {
+      "type": "kinetic",
+      "at": "modusnya",
+      "word": "SEGITIGA",
+      "lines": [
+        "Iklan milik orang lain dipasang ulang",
+        "Uang diarahkan ke rekening penipu"
+      ],
+      "img": "b1-iklan.png"
+    },
+    {
+      "type": "photo",
+      "at": "pembeli",
+      "img": "b3-transfer.png",
+      "desc": "tangan memegang ponsel layar transfer buram",
+      "head": "UANG KE<br>REKENING PENIPU",
+      "sub": "Menurut Polda Jatim"
+    },
+    {
+      "type": "photo",
+      "at": "satu",
+      "img": "b1-iklan.png",
+      "desc": "pria menatap HP di dekat motor bekas",
+      "head": "Rp149 JUTA",
+      "sub": "Kerugian satu korban di Surabaya (Polda Jatim, 2026)"
+    },
+    {
+      "type": "ui",
+      "at": "cek",
+      "n": "",
+      "pillLabel": "CEK DULU",
+      "title": "3 HAL WAJIB",
+      "topImg": "t5-dokumen.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "NAMA BPKB = NAMA REKENING"
+        },
+        {
+          "g": "ok",
+          "t": "NO. RANGKA & MESIN COCOK"
+        },
+        {
+          "g": "ok",
+          "t": "CEK BLOKIR DI SAMSAT"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "nama"
+        },
+        {
+          "at": "nomor"
+        },
+        {
+          "at": "blokir"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "jangan",
+      "img": "b6-rangka.png",
+      "desc": "tangan menunjuk nomor rangka motor",
+      "head": "JANGAN TRANSFER<br>ATAS ARAHAN<br>PERANTARA"
+    },
+    {
+      "type": "photo",
+      "at": "simpan",
+      "img": "b1-iklan.png",
+      "desc": "pria menatap HP di dekat motor bekas",
+      "head": "SIMPAN SEBELUM<br>BELI MOTOR BEKAS"
+    }
+  ]
+}
