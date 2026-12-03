@@ -46,6 +46,7 @@ let chosen = null;
 for (const o of orgs) {
   const chs = await tool("list_channels", { organizationId: o.id });
   const list = Array.isArray(chs) ? chs : chs.channels || chs.data || [];
+  for (const x of list) console.log(`DAFTAR | org=${o.name} | ${x.service} | ${x.displayName || x.name} | ${x.isDisconnected ? "TERPUTUS" : "aktif"}`);
   const c = list.find((x) => x.service === service && !x.isDisconnected && (!chName || (x.name || "").toLowerCase().includes(chName.toLowerCase()) || (x.displayName || "").toLowerCase().includes(chName.toLowerCase())));
   if (c) { chosen = { org: o, ch: c }; break; }
 }
