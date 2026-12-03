@@ -1,0 +1,590 @@
+[
+ {
+  "id": "w0",
+  "text": "Motor",
+  "start": 0.06,
+  "end": 0.5
+ },
+ {
+  "id": "w1",
+  "text": "bekas",
+  "start": 0.5,
+  "end": 0.78
+ },
+ {
+  "id": "w2",
+  "text": "murah",
+  "start": 0.78,
+  "end": 1.02
+ },
+ {
+  "id": "w3",
+  "text": "di",
+  "start": 1.02,
+  "end": 1.16
+ },
+ {
+  "id": "w4",
+  "text": "media",
+  "start": 1.16,
+  "end": 1.38
+ },
+ {
+  "id": "w5",
+  "text": "sosial?",
+  "start": 1.38,
+  "end": 2.14
+ },
+ {
+  "id": "w6",
+  "text": "Hati-hati.",
+  "start": 2.89,
+  "end": 3.57
+ },
+ {
+  "id": "w7",
+  "text": "Polisi",
+  "start": 4.47,
+  "end": 4.73
+ },
+ {
+  "id": "w8",
+  "text": "baru",
+  "start": 4.73,
+  "end": 4.91
+ },
+ {
+  "id": "w9",
+  "text": "saja",
+  "start": 4.91,
+  "end": 5.21
+ },
+ {
+  "id": "w10",
+  "text": "membongkar",
+  "start": 5.21,
+  "end": 5.55
+ },
+ {
+  "id": "w11",
+  "text": "penipuan",
+  "start": 5.55,
+  "end": 5.97
+ },
+ {
+  "id": "w12",
+  "text": "yang",
+  "start": 5.97,
+  "end": 6.13
+ },
+ {
+  "id": "w13",
+  "text": "menjerat",
+  "start": 6.13,
+  "end": 6.41
+ },
+ {
+  "id": "w14",
+  "text": "pembeli",
+  "start": 6.41,
+  "end": 6.75
+ },
+ {
+  "id": "w15",
+  "text": "di",
+  "start": 6.75,
+  "end": 6.91
+ },
+ {
+  "id": "w16",
+  "text": "Marketplace",
+  "start": 6.91,
+  "end": 7.33
+ },
+ {
+  "id": "w17",
+  "text": "Facebook.",
+  "start": 7.33,
+  "end": 7.79
+ },
+ {
+  "id": "w18",
+  "text": "Modusnya",
+  "start": 8.84,
+  "end": 9.26
+ },
+ {
+  "id": "w19",
+  "text": "disebut",
+  "start": 9.26,
+  "end": 9.58
+ },
+ {
+  "id": "w20",
+  "text": "segitiga.",
+  "start": 9.58,
+  "end": 10.16
+ },
+ {
+  "id": "w21",
+  "text": "Penipu",
+  "start": 11.11,
+  "end": 11.45
+ },
+ {
+  "id": "w22",
+  "text": "memasang",
+  "start": 11.45,
+  "end": 11.77
+ },
+ {
+  "id": "w23",
+  "text": "ulang",
+  "start": 11.77,
+  "end": 12.01
+ },
+ {
+  "id": "w24",
+  "text": "iklan",
+  "start": 12.01,
+  "end": 12.27
+ },
+ {
+  "id": "w25",
+  "text": "milik",
+  "start": 12.27,
+  "end": 12.51
+ },
+ {
+  "id": "w26",
+  "text": "orang",
+  "start": 12.51,
+  "end": 12.73
+ },
+ {
+  "id": "w27",
+  "text": "lain.",
+  "start": 12.73,
+  "end": 13.07
+ },
+ {
+  "id": "w28",
+  "text": "Pembeli",
+  "start": 14.0,
+  "end": 14.28
+ },
+ {
+  "id": "w29",
+  "text": "bahkan",
+  "start": 14.28,
+  "end": 14.56
+ },
+ {
+  "id": "w30",
+  "text": "bisa",
+  "start": 14.56,
+  "end": 14.78
+ },
+ {
+  "id": "w31",
+  "text": "bertemu",
+  "start": 14.78,
+  "end": 15.08
+ },
+ {
+  "id": "w32",
+  "text": "pemilik",
+  "start": 15.08,
+  "end": 15.38
+ },
+ {
+  "id": "w33",
+  "text": "asli",
+  "start": 15.38,
+  "end": 15.76
+ },
+ {
+  "id": "w34",
+  "text": "dan",
+  "start": 15.76,
+  "end": 15.92
+ },
+ {
+  "id": "w35",
+  "text": "melihat",
+  "start": 15.92,
+  "end": 16.18
+ },
+ {
+  "id": "w36",
+  "text": "unitnya.",
+  "start": 16.18,
+  "end": 16.7
+ },
+ {
+  "id": "w37",
+  "text": "Tapi",
+  "start": 17.62,
+  "end": 17.84
+ },
+ {
+  "id": "w38",
+  "text": "uangnya",
+  "start": 17.84,
+  "end": 18.22
+ },
+ {
+  "id": "w39",
+  "text": "diarahkan",
+  "start": 18.22,
+  "end": 18.72
+ },
+ {
+  "id": "w40",
+  "text": "ke",
+  "start": 18.72,
+  "end": 18.84
+ },
+ {
+  "id": "w41",
+  "text": "rekening",
+  "start": 18.84,
+  "end": 19.06
+ },
+ {
+  "id": "w42",
+  "text": "penipu.",
+  "start": 19.06,
+  "end": 19.76
+ },
+ {
+  "id": "w43",
+  "text": "Satu",
+  "start": 20.51,
+  "end": 20.77
+ },
+ {
+  "id": "w44",
+  "text": "korban",
+  "start": 20.77,
+  "end": 21.09
+ },
+ {
+  "id": "w45",
+  "text": "kehilangan",
+  "start": 21.09,
+  "end": 21.59
+ },
+ {
+  "id": "w46",
+  "text": "seratus",
+  "start": 21.59,
+  "end": 21.887
+ },
+ {
+  "id": "w47",
+  "text": "empat",
+  "start": 21.887,
+  "end": 22.099
+ },
+ {
+  "id": "w48",
+  "text": "puluh",
+  "start": 22.099,
+  "end": 22.311
+ },
+ {
+  "id": "w49",
+  "text": "sembilan",
+  "start": 22.311,
+  "end": 22.65
+ },
+ {
+  "id": "w50",
+  "text": "juta",
+  "start": 22.65,
+  "end": 22.87
+ },
+ {
+  "id": "w51",
+  "text": "rupiah.",
+  "start": 22.87,
+  "end": 24.18
+ },
+ {
+  "id": "w52",
+  "text": "Cek",
+  "start": 24.18,
+  "end": 24.44
+ },
+ {
+  "id": "w53",
+  "text": "tiga",
+  "start": 24.44,
+  "end": 24.76
+ },
+ {
+  "id": "w54",
+  "text": "hal.",
+  "start": 24.76,
+  "end": 25.16
+ },
+ {
+  "id": "w55",
+  "text": "Nama",
+  "start": 26.02,
+  "end": 26.18
+ },
+ {
+  "id": "w56",
+  "text": "di",
+  "start": 26.18,
+  "end": 26.36
+ },
+ {
+  "id": "w57",
+  "text": "BPKB",
+  "start": 26.36,
+  "end": 26.8
+ },
+ {
+  "id": "w58",
+  "text": "dan",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "id": "w59",
+  "text": "STNK",
+  "start": 26.96,
+  "end": 27.58
+ },
+ {
+  "id": "w60",
+  "text": "harus",
+  "start": 27.58,
+  "end": 27.76
+ },
+ {
+  "id": "w61",
+  "text": "sama",
+  "start": 27.76,
+  "end": 28.02
+ },
+ {
+  "id": "w62",
+  "text": "dengan",
+  "start": 28.02,
+  "end": 28.3
+ },
+ {
+  "id": "w63",
+  "text": "nama",
+  "start": 28.3,
+  "end": 28.44
+ },
+ {
+  "id": "w64",
+  "text": "pemilik",
+  "start": 28.44,
+  "end": 28.74
+ },
+ {
+  "id": "w65",
+  "text": "rekening.",
+  "start": 28.74,
+  "end": 29.42
+ },
+ {
+  "id": "w66",
+  "text": "Nomor",
+  "start": 30.2,
+  "end": 30.42
+ },
+ {
+  "id": "w67",
+  "text": "rangka",
+  "start": 30.42,
+  "end": 30.66
+ },
+ {
+  "id": "w68",
+  "text": "dan",
+  "start": 30.66,
+  "end": 30.82
+ },
+ {
+  "id": "w69",
+  "text": "mesin",
+  "start": 30.82,
+  "end": 31.1
+ },
+ {
+  "id": "w70",
+  "text": "harus",
+  "start": 31.1,
+  "end": 31.32
+ },
+ {
+  "id": "w71",
+  "text": "cocok",
+  "start": 31.32,
+  "end": 31.66
+ },
+ {
+  "id": "w72",
+  "text": "dengan",
+  "start": 31.66,
+  "end": 31.92
+ },
+ {
+  "id": "w73",
+  "text": "fisik.",
+  "start": 31.92,
+  "end": 32.52
+ },
+ {
+  "id": "w74",
+  "text": "Dan",
+  "start": 33.28,
+  "end": 33.46
+ },
+ {
+  "id": "w75",
+  "text": "cek",
+  "start": 33.46,
+  "end": 33.62
+ },
+ {
+  "id": "w76",
+  "text": "status",
+  "start": 33.62,
+  "end": 33.94
+ },
+ {
+  "id": "w77",
+  "text": "blokir",
+  "start": 33.94,
+  "end": 34.28
+ },
+ {
+  "id": "w78",
+  "text": "ke",
+  "start": 34.28,
+  "end": 34.44
+ },
+ {
+  "id": "w79",
+  "text": "Samsat.",
+  "start": 34.44,
+  "end": 35.04
+ },
+ {
+  "id": "w80",
+  "text": "Jangan",
+  "start": 35.66,
+  "end": 36.12
+ },
+ {
+  "id": "w81",
+  "text": "transfer",
+  "start": 36.12,
+  "end": 36.52
+ },
+ {
+  "id": "w82",
+  "text": "atas",
+  "start": 36.52,
+  "end": 36.84
+ },
+ {
+  "id": "w83",
+  "text": "arahan",
+  "start": 36.84,
+  "end": 37.12
+ },
+ {
+  "id": "w84",
+  "text": "perantara.",
+  "start": 37.12,
+  "end": 37.9
+ },
+ {
+  "id": "w85",
+  "text": "Bayar",
+  "start": 38.62,
+  "end": 38.92
+ },
+ {
+  "id": "w86",
+  "text": "langsung",
+  "start": 38.92,
+  "end": 39.26
+ },
+ {
+  "id": "w87",
+  "text": "ke",
+  "start": 39.26,
+  "end": 39.38
+ },
+ {
+  "id": "w88",
+  "text": "pemilik",
+  "start": 39.38,
+  "end": 39.68
+ },
+ {
+  "id": "w89",
+  "text": "sah.",
+  "start": 39.68,
+  "end": 39.96
+ },
+ {
+  "id": "w90",
+  "text": "Simpan",
+  "start": 40.92,
+  "end": 41.2
+ },
+ {
+  "id": "w91",
+  "text": "video",
+  "start": 41.2,
+  "end": 41.48
+ },
+ {
+  "id": "w92",
+  "text": "ini",
+  "start": 41.48,
+  "end": 41.76
+ },
+ {
+  "id": "w93",
+  "text": "sebelum",
+  "start": 41.76,
+  "end": 42.1
+ },
+ {
+  "id": "w94",
+  "text": "kamu",
+  "start": 42.1,
+  "end": 42.26
+ },
+ {
+  "id": "w95",
+  "text": "beli",
+  "start": 42.26,
+  "end": 42.42
+ },
+ {
+  "id": "w96",
+  "text": "motor",
+  "start": 42.42,
+  "end": 42.62
+ },
+ {
+  "id": "w97",
+  "text": "bekas.",
+  "start": 42.62,
+  "end": 43.04
+ }
+]
