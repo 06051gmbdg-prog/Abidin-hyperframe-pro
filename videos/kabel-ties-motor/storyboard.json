@@ -17,10 +17,17 @@
       "at": "bergesekan",
       "word": "KORSLET",
       "lines": [
-        "Kabel bergesekan dengan rangka",
-        "Terkelupas, tembaga terbuka"
+        "Kabel yang terus bergesekan dengan rangka bisa terkelupas",
+        "Tembaga terbuka lalu korsleting dan lampu mati sendiri"
       ],
-      "img": "b3-gesek.png"
+      "img": "b1-kabel.png"
+    },
+    {
+      "type": "photo",
+      "at": "korsleting",
+      "img": "b3-gesek.png",
+      "desc": "kabel terkelupas, tembaga terbuka",
+      "head": "TEMBAGA TERBUKA<br>BISA KORSLET"
     },
     {
       "type": "photo",
