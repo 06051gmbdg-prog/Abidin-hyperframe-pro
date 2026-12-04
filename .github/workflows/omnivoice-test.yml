@@ -1,0 +1,37 @@
+# Tes suara OmniVoice (mesin VoiceStudio) bahasa Indonesia di runner CPU. Hasil: tests/voice/omnivoice-*.wav + waktu di log.
+name: omnivoice-test
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        default: "Kabel motor menjuntai? Itu bahaya diam-diam. Kabel yang terus bergesekan dengan rangka bisa terkelupas, tembaganya terbuka, lalu korsleting."
+      instruct:
+        description: "Voice design (kosongkan = suara otomatis), contoh: male, low pitch"
+        default: "male, moderate pitch"
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          pip install --quiet torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet omnivoice soundfile
+      - name: Generate
+        run: |
+          mkdir -p tests/voice
+          s=$(date +%s)
+          omnivoice-infer --model k2-fsa/OmniVoice --language id --text "${{ inputs.text }}" ${{ inputs.instruct != '' && format('--instruct "{0}"', inputs.instruct) || '' }} --output tests/voice/omnivoice-id.wav 2>&1 | tail -15
+          echo "ELAPSED $(( $(date +%s) - s )) s"
+          python -c "import soundfile as sf;i=sf.info('tests/voice/omnivoice-id.wav');print('audio sec',i.duration)"
+      - name: Commit
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tests/voice && git commit -m "omnivoice test" || exit 0
+          git pull --rebase origin main && git push
