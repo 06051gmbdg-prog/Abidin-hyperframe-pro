@@ -1,0 +1,21 @@
+{
+  "slug": "kabel-ties-motor",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Kabel motor menjuntai? Itu bahaya diam-diam. Kabel yang terus bergesekan dengan rangka bisa terkelupas, tembaganya terbuka, lalu korsleting. Penyebab lain: kabel tertekuk berulang dekat stang, atau digigit tikus. Cegahnya murah. Satu, ikat kabel dengan rapi memakai kabel ties. Dua, beri pelindung di titik yang rawan gesek. Tiga, sisakan kelonggaran di area yang bergerak, jangan ditarik kencang. Kalau lampu sering mati sendiri, curigai kabel. Contohnya kabel ties nylon isi empat ratus. Cek kabel motormu sekarang, sebelum korslet."
+    }
+  ]
+}

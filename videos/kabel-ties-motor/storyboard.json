@@ -1,0 +1,94 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-kabel.png",
+      "desc": "kabel motor berantakan menjuntai",
+      "head": "KABEL MOTOR<br>MENJUNTAI?"
+    },
+    {
+      "type": "kinetic",
+      "at": "bergesekan",
+      "word": "KORSLET",
+      "lines": [
+        "Kabel bergesekan dengan rangka",
+        "Terkelupas, tembaga terbuka"
+      ],
+      "img": "b3-gesek.png"
+    },
+    {
+      "type": "photo",
+      "at": "tertekuk",
+      "img": "b1-kabel.png",
+      "desc": "kabel motor berantakan",
+      "head": "TERTEKUK, PANAS,<br>DIGIGIT TIKUS",
+      "sub": "Penyebab kerusakan kabel motor"
+    },
+    {
+      "type": "ui",
+      "at": "cegahnya",
+      "n": "",
+      "pillLabel": "CEGAH KORSLET",
+      "title": "3 LANGKAH MURAH",
+      "topImg": "t4-ikat.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "IKAT KABEL DENGAN RAPI"
+        },
+        {
+          "g": "ok",
+          "t": "LINDUNGI TITIK GESEK"
+        },
+        {
+          "g": "ok",
+          "t": "SISAKAN KELONGGARAN"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "ikat"
+        },
+        {
+          "at": "pelindung"
+        },
+        {
+          "at": "kelonggaran"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "kalau",
+      "img": "b3-gesek.png",
+      "desc": "kabel terkelupas",
+      "head": "LAMPU SERING MATI<br>CURIGAI KABEL"
+    },
+    {
+      "type": "product",
+      "at": "contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "KABEL TIES NYLON 400 PCS",
+      "lines": [
+        "Pengikat kabel untuk motor & mobil (menurut listing)",
+        "Cek ukuran & kecocokan di Shopee"
+      ],
+      "img": "kabelties-produk.png"
+    },
+    {
+      "type": "photo",
+      "at": "cek",
+      "img": "t4-ikat.png",
+      "desc": "tangan memasang kabel ties",
+      "head": "CEK KABEL MOTORMU<br>SEKARANG"
+    }
+  ]
+}
