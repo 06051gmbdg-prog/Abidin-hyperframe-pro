@@ -1,0 +1,472 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Kabel motor menjuntai? Itu bahaya diam-diam. Kabel yang terus bergesekan dengan rangka bisa terkelupas, tembaganya terbuka, lalu korsleting. Penyebab lain: kabel tertekuk berulang dekat stang, atau digigit tikus. Cegahnya murah. Satu, ikat kabel dengan rapi memakai kabel ties. Dua, beri pelindung di titik yang rawan gesek. Tiga, sisakan kelonggaran di area yang bergerak, jangan ditarik kencang. Kalau lampu sering mati sendiri, curigai kabel. Contohnya kabel ties nylon isi empat ratus. Cek kabel motormu sekarang, sebelum korslet.",
+   "wav": "vo.wav",
+   "duration": 38.736,
+   "speechStart": 0.02,
+   "speechEnd": 37.82,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Kabel",
+     "start": 0.02,
+     "end": 0.48
+    },
+    {
+     "id": "w1",
+     "text": "motor",
+     "start": 0.48,
+     "end": 0.74
+    },
+    {
+     "id": "w2",
+     "text": "menjuntai?",
+     "start": 0.74,
+     "end": 1.64
+    },
+    {
+     "id": "w3",
+     "text": "Itu",
+     "start": 2.34,
+     "end": 2.58
+    },
+    {
+     "id": "w4",
+     "text": "bahaya",
+     "start": 2.58,
+     "end": 2.98
+    },
+    {
+     "id": "w5",
+     "text": "diam-diam.",
+     "start": 2.98,
+     "end": 3.62
+    },
+    {
+     "id": "w6",
+     "text": "Kabel",
+     "start": 4.51,
+     "end": 4.77
+    },
+    {
+     "id": "w7",
+     "text": "yang",
+     "start": 4.77,
+     "end": 4.93
+    },
+    {
+     "id": "w8",
+     "text": "terus",
+     "start": 4.93,
+     "end": 5.07
+    },
+    {
+     "id": "w9",
+     "text": "bergesekan",
+     "start": 5.07,
+     "end": 5.59
+    },
+    {
+     "id": "w10",
+     "text": "dengan",
+     "start": 5.59,
+     "end": 5.83
+    },
+    {
+     "id": "w11",
+     "text": "rangka",
+     "start": 5.83,
+     "end": 6.07
+    },
+    {
+     "id": "w12",
+     "text": "bisa",
+     "start": 6.07,
+     "end": 6.31
+    },
+    {
+     "id": "w13",
+     "text": "terkelupas,",
+     "start": 6.31,
+     "end": 7.15
+    },
+    {
+     "id": "w14",
+     "text": "tembaganya",
+     "start": 7.29,
+     "end": 7.65
+    },
+    {
+     "id": "w15",
+     "text": "terbuka,",
+     "start": 7.65,
+     "end": 8.23
+    },
+    {
+     "id": "w16",
+     "text": "lalu",
+     "start": 8.59,
+     "end": 8.81
+    },
+    {
+     "id": "w17",
+     "text": "korsleting.",
+     "start": 8.81,
+     "end": 9.47
+    },
+    {
+     "id": "w18",
+     "text": "Penyebab",
+     "start": 10.34,
+     "end": 10.66
+    },
+    {
+     "id": "w19",
+     "text": "lain:",
+     "start": 10.66,
+     "end": 11.02
+    },
+    {
+     "id": "w20",
+     "text": "kabel",
+     "start": 11.38,
+     "end": 11.66
+    },
+    {
+     "id": "w21",
+     "text": "tertekuk",
+     "start": 11.66,
+     "end": 12.02
+    },
+    {
+     "id": "w22",
+     "text": "berulang",
+     "start": 12.02,
+     "end": 12.32
+    },
+    {
+     "id": "w23",
+     "text": "dekat",
+     "start": 12.32,
+     "end": 12.54
+    },
+    {
+     "id": "w24",
+     "text": "stang,",
+     "start": 12.54,
+     "end": 13.06
+    },
+    {
+     "id": "w25",
+     "text": "atau",
+     "start": 13.06,
+     "end": 13.44
+    },
+    {
+     "id": "w26",
+     "text": "digigit",
+     "start": 13.44,
+     "end": 13.86
+    },
+    {
+     "id": "w27",
+     "text": "tikus.",
+     "start": 13.86,
+     "end": 14.6
+    },
+    {
+     "id": "w28",
+     "text": "Cegahnya",
+     "start": 15.28,
+     "end": 15.7
+    },
+    {
+     "id": "w29",
+     "text": "murah.",
+     "start": 15.7,
+     "end": 16.3
+    },
+    {
+     "id": "w30",
+     "text": "Satu,",
+     "start": 17.11,
+     "end": 17.55
+    },
+    {
+     "id": "w31",
+     "text": "ikat",
+     "start": 17.83,
+     "end": 18.09
+    },
+    {
+     "id": "w32",
+     "text": "kabel",
+     "start": 18.09,
+     "end": 18.37
+    },
+    {
+     "id": "w33",
+     "text": "dengan",
+     "start": 18.37,
+     "end": 18.61
+    },
+    {
+     "id": "w34",
+     "text": "rapi",
+     "start": 18.61,
+     "end": 18.87
+    },
+    {
+     "id": "w35",
+     "text": "memakai",
+     "start": 18.87,
+     "end": 19.23
+    },
+    {
+     "id": "w36",
+     "text": "kabel",
+     "start": 19.23,
+     "end": 19.49
+    },
+    {
+     "id": "w37",
+     "text": "ties.",
+     "start": 19.49,
+     "end": 20.547
+    },
+    {
+     "id": "w38",
+     "text": "Dua,",
+     "start": 20.547,
+     "end": 21.34
+    },
+    {
+     "id": "w39",
+     "text": "beri",
+     "start": 21.62,
+     "end": 21.8
+    },
+    {
+     "id": "w40",
+     "text": "pelindung",
+     "start": 21.8,
+     "end": 22.08
+    },
+    {
+     "id": "w41",
+     "text": "di",
+     "start": 22.08,
+     "end": 22.26
+    },
+    {
+     "id": "w42",
+     "text": "titik",
+     "start": 22.26,
+     "end": 22.52
+    },
+    {
+     "id": "w43",
+     "text": "yang",
+     "start": 22.52,
+     "end": 22.68
+    },
+    {
+     "id": "w44",
+     "text": "rawan",
+     "start": 22.68,
+     "end": 22.86
+    },
+    {
+     "id": "w45",
+     "text": "gesek.",
+     "start": 22.86,
+     "end": 23.22
+    },
+    {
+     "id": "w46",
+     "text": "Tiga,",
+     "start": 24.04,
+     "end": 24.64
+    },
+    {
+     "id": "w47",
+     "text": "sisakan",
+     "start": 24.9,
+     "end": 25.26
+    },
+    {
+     "id": "w48",
+     "text": "kelonggaran",
+     "start": 25.26,
+     "end": 25.68
+    },
+    {
+     "id": "w49",
+     "text": "di",
+     "start": 25.68,
+     "end": 25.82
+    },
+    {
+     "id": "w50",
+     "text": "area",
+     "start": 25.82,
+     "end": 26
+    },
+    {
+     "id": "w51",
+     "text": "yang",
+     "start": 26,
+     "end": 26.18
+    },
+    {
+     "id": "w52",
+     "text": "bergerak,",
+     "start": 26.18,
+     "end": 26.74
+    },
+    {
+     "id": "w53",
+     "text": "jangan",
+     "start": 27.04,
+     "end": 27.2
+    },
+    {
+     "id": "w54",
+     "text": "ditarik",
+     "start": 27.2,
+     "end": 27.54
+    },
+    {
+     "id": "w55",
+     "text": "kencang.",
+     "start": 27.54,
+     "end": 28.14
+    },
+    {
+     "id": "w56",
+     "text": "Kalau",
+     "start": 28.86,
+     "end": 29.1
+    },
+    {
+     "id": "w57",
+     "text": "lampu",
+     "start": 29.1,
+     "end": 29.38
+    },
+    {
+     "id": "w58",
+     "text": "sering",
+     "start": 29.38,
+     "end": 29.64
+    },
+    {
+     "id": "w59",
+     "text": "mati",
+     "start": 29.64,
+     "end": 29.8
+    },
+    {
+     "id": "w60",
+     "text": "sendiri,",
+     "start": 29.8,
+     "end": 30.26
+    },
+    {
+     "id": "w61",
+     "text": "curigai",
+     "start": 30.68,
+     "end": 31.04
+    },
+    {
+     "id": "w62",
+     "text": "kabel.",
+     "start": 31.04,
+     "end": 31.52
+    },
+    {
+     "id": "w63",
+     "text": "Contohnya",
+     "start": 32.37,
+     "end": 32.85
+    },
+    {
+     "id": "w64",
+     "text": "kabel",
+     "start": 32.85,
+     "end": 33.09
+    },
+    {
+     "id": "w65",
+     "text": "ties",
+     "start": 33.09,
+     "end": 33.39
+    },
+    {
+     "id": "w66",
+     "text": "nylon",
+     "start": 33.39,
+     "end": 33.61
+    },
+    {
+     "id": "w67",
+     "text": "isi",
+     "start": 33.61,
+     "end": 33.91
+    },
+    {
+     "id": "w68",
+     "text": "empat",
+     "start": 33.91,
+     "end": 34.19
+    },
+    {
+     "id": "w69",
+     "text": "ratus.",
+     "start": 34.19,
+     "end": 34.47
+    },
+    {
+     "id": "w70",
+     "text": "Cek",
+     "start": 35,
+     "end": 35.66
+    },
+    {
+     "id": "w71",
+     "text": "kabel",
+     "start": 35.66,
+     "end": 35.88
+    },
+    {
+     "id": "w72",
+     "text": "motormu",
+     "start": 35.88,
+     "end": 36.28
+    },
+    {
+     "id": "w73",
+     "text": "sekarang,",
+     "start": 36.28,
+     "end": 36.9
+    },
+    {
+     "id": "w74",
+     "text": "sebelum",
+     "start": 37.16,
+     "end": 37.4
+    },
+    {
+     "id": "w75",
+     "text": "korslet.",
+     "start": 37.4,
+     "end": 37.82
+    }
+   ]
+  }
+ ]
+}
