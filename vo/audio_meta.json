@@ -1,0 +1,556 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Mantan Kapolri Listyo Sigit dipecat dari Polri, dan berstatus tersangka dugaan makar. Tiga November, polisi menetapkan tiga tersangka kasus penyadapan. Menko Yusril bilang, belum ada indikasi makar. Sehari kemudian, Istana menyebut kasusnya mengarah ke makar. Dua puluh tiga November, Bareskrim menetapkan enam tersangka makar. Ancaman maksimalnya hukuman mati. Dua puluh sembilan November, Presiden Prabowo berkata Listyo ingin membunuhnya. Tapi di pidato itu, bukti tidak dipaparkan. Tiga puluh November, sidang etik memecatnya tidak hormat. Dia tidak hadir. Para tersangka belum menanggapi secara publik. Proses pidana masih berjalan, dan semuanya masih dugaan.",
+   "wav": "vo.wav",
+   "duration": 45.096,
+   "speechStart": 0,
+   "speechEnd": 44.28,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Mantan",
+     "start": 0,
+     "end": 0.56
+    },
+    {
+     "id": "w1",
+     "text": "Kapolri",
+     "start": 0.56,
+     "end": 0.92
+    },
+    {
+     "id": "w2",
+     "text": "Listyo",
+     "start": 0.92,
+     "end": 1.26
+    },
+    {
+     "id": "w3",
+     "text": "Sigit",
+     "start": 1.26,
+     "end": 1.58
+    },
+    {
+     "id": "w4",
+     "text": "dipecat",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "id": "w5",
+     "text": "dari",
+     "start": 1.9,
+     "end": 2.1
+    },
+    {
+     "id": "w6",
+     "text": "Polri,",
+     "start": 2.1,
+     "end": 2.76
+    },
+    {
+     "id": "w7",
+     "text": "dan",
+     "start": 2.76,
+     "end": 3.04
+    },
+    {
+     "id": "w8",
+     "text": "berstatus",
+     "start": 3.04,
+     "end": 3.5
+    },
+    {
+     "id": "w9",
+     "text": "tersangka",
+     "start": 3.5,
+     "end": 3.9
+    },
+    {
+     "id": "w10",
+     "text": "dugaan",
+     "start": 3.9,
+     "end": 4.26
+    },
+    {
+     "id": "w11",
+     "text": "makar.",
+     "start": 4.26,
+     "end": 4.7
+    },
+    {
+     "id": "w12",
+     "text": "Tiga",
+     "start": 5.58,
+     "end": 5.74
+    },
+    {
+     "id": "w13",
+     "text": "November,",
+     "start": 5.74,
+     "end": 6.18
+    },
+    {
+     "id": "w14",
+     "text": "polisi",
+     "start": 6.72,
+     "end": 6.94
+    },
+    {
+     "id": "w15",
+     "text": "menetapkan",
+     "start": 6.94,
+     "end": 7.46
+    },
+    {
+     "id": "w16",
+     "text": "tiga",
+     "start": 7.46,
+     "end": 7.7
+    },
+    {
+     "id": "w17",
+     "text": "tersangka",
+     "start": 7.7,
+     "end": 8.16
+    },
+    {
+     "id": "w18",
+     "text": "kasus",
+     "start": 8.16,
+     "end": 8.46
+    },
+    {
+     "id": "w19",
+     "text": "penyadapan.",
+     "start": 8.46,
+     "end": 9.34
+    },
+    {
+     "id": "w20",
+     "text": "Menko",
+     "start": 10.08,
+     "end": 10.3
+    },
+    {
+     "id": "w21",
+     "text": "Yusril",
+     "start": 10.3,
+     "end": 10.58
+    },
+    {
+     "id": "w22",
+     "text": "bilang,",
+     "start": 10.58,
+     "end": 11.06
+    },
+    {
+     "id": "w23",
+     "text": "belum",
+     "start": 11.38,
+     "end": 11.58
+    },
+    {
+     "id": "w24",
+     "text": "ada",
+     "start": 11.58,
+     "end": 11.8
+    },
+    {
+     "id": "w25",
+     "text": "indikasi",
+     "start": 11.8,
+     "end": 12.16
+    },
+    {
+     "id": "w26",
+     "text": "makar.",
+     "start": 12.16,
+     "end": 12.82
+    },
+    {
+     "id": "w27",
+     "text": "Sehari",
+     "start": 13.58,
+     "end": 13.8
+    },
+    {
+     "id": "w28",
+     "text": "kemudian,",
+     "start": 13.8,
+     "end": 14.6
+    },
+    {
+     "id": "w29",
+     "text": "Istana",
+     "start": 14.86,
+     "end": 15.06
+    },
+    {
+     "id": "w30",
+     "text": "menyebut",
+     "start": 15.06,
+     "end": 15.38
+    },
+    {
+     "id": "w31",
+     "text": "kasusnya",
+     "start": 15.38,
+     "end": 15.88
+    },
+    {
+     "id": "w32",
+     "text": "mengarah",
+     "start": 15.88,
+     "end": 16.14
+    },
+    {
+     "id": "w33",
+     "text": "ke",
+     "start": 16.14,
+     "end": 16.3
+    },
+    {
+     "id": "w34",
+     "text": "makar.",
+     "start": 16.3,
+     "end": 16.7
+    },
+    {
+     "id": "w35",
+     "text": "Dua",
+     "start": 17.63,
+     "end": 17.735
+    },
+    {
+     "id": "w36",
+     "text": "puluh",
+     "start": 17.735,
+     "end": 17.91
+    },
+    {
+     "id": "w37",
+     "text": "tiga",
+     "start": 17.91,
+     "end": 18.05
+    },
+    {
+     "id": "w38",
+     "text": "November,",
+     "start": 18.05,
+     "end": 18.67
+    },
+    {
+     "id": "w39",
+     "text": "Bareskrim",
+     "start": 19.09,
+     "end": 19.41
+    },
+    {
+     "id": "w40",
+     "text": "menetapkan",
+     "start": 19.41,
+     "end": 19.93
+    },
+    {
+     "id": "w41",
+     "text": "enam",
+     "start": 19.93,
+     "end": 20.15
+    },
+    {
+     "id": "w42",
+     "text": "tersangka",
+     "start": 20.15,
+     "end": 20.55
+    },
+    {
+     "id": "w43",
+     "text": "makar.",
+     "start": 20.55,
+     "end": 21.21
+    },
+    {
+     "id": "w44",
+     "text": "Ancaman",
+     "start": 21.91,
+     "end": 22.29
+    },
+    {
+     "id": "w45",
+     "text": "maksimalnya",
+     "start": 22.29,
+     "end": 22.87
+    },
+    {
+     "id": "w46",
+     "text": "hukuman",
+     "start": 22.87,
+     "end": 23.19
+    },
+    {
+     "id": "w47",
+     "text": "mati.",
+     "start": 23.19,
+     "end": 23.83
+    },
+    {
+     "id": "w48",
+     "text": "Dua",
+     "start": 24.65,
+     "end": 24.725
+    },
+    {
+     "id": "w49",
+     "text": "puluh",
+     "start": 24.725,
+     "end": 24.85
+    },
+    {
+     "id": "w50",
+     "text": "sembilan",
+     "start": 24.85,
+     "end": 25.05
+    },
+    {
+     "id": "w51",
+     "text": "November,",
+     "start": 25.05,
+     "end": 25.65
+    },
+    {
+     "id": "w52",
+     "text": "Presiden",
+     "start": 26.11,
+     "end": 26.35
+    },
+    {
+     "id": "w53",
+     "text": "Prabowo",
+     "start": 26.35,
+     "end": 26.75
+    },
+    {
+     "id": "w54",
+     "text": "berkata",
+     "start": 26.75,
+     "end": 27.05
+    },
+    {
+     "id": "w55",
+     "text": "Listyo",
+     "start": 27.05,
+     "end": 27.47
+    },
+    {
+     "id": "w56",
+     "text": "ingin",
+     "start": 27.47,
+     "end": 27.71
+    },
+    {
+     "id": "w57",
+     "text": "membunuhnya.",
+     "start": 27.71,
+     "end": 28.41
+    },
+    {
+     "id": "w58",
+     "text": "Tapi",
+     "start": 29.25,
+     "end": 29.45
+    },
+    {
+     "id": "w59",
+     "text": "di",
+     "start": 29.45,
+     "end": 29.59
+    },
+    {
+     "id": "w60",
+     "text": "pidato",
+     "start": 29.59,
+     "end": 29.85
+    },
+    {
+     "id": "w61",
+     "text": "itu,",
+     "start": 29.85,
+     "end": 30.43
+    },
+    {
+     "id": "w62",
+     "text": "bukti",
+     "start": 30.65,
+     "end": 30.91
+    },
+    {
+     "id": "w63",
+     "text": "tidak",
+     "start": 30.91,
+     "end": 31.11
+    },
+    {
+     "id": "w64",
+     "text": "dipaparkan.",
+     "start": 31.11,
+     "end": 31.65
+    },
+    {
+     "id": "w65",
+     "text": "Tiga",
+     "start": 32.18,
+     "end": 32.544
+    },
+    {
+     "id": "w66",
+     "text": "puluh",
+     "start": 32.544,
+     "end": 33
+    },
+    {
+     "id": "w67",
+     "text": "November,",
+     "start": 33,
+     "end": 33.56
+    },
+    {
+     "id": "w68",
+     "text": "sidang",
+     "start": 34.04,
+     "end": 34.2
+    },
+    {
+     "id": "w69",
+     "text": "etik",
+     "start": 34.2,
+     "end": 34.42
+    },
+    {
+     "id": "w70",
+     "text": "memecatnya",
+     "start": 34.42,
+     "end": 34.96
+    },
+    {
+     "id": "w71",
+     "text": "tidak",
+     "start": 34.96,
+     "end": 35.18
+    },
+    {
+     "id": "w72",
+     "text": "hormat.",
+     "start": 35.18,
+     "end": 35.78
+    },
+    {
+     "id": "w73",
+     "text": "Dia",
+     "start": 36.61,
+     "end": 36.75
+    },
+    {
+     "id": "w74",
+     "text": "tidak",
+     "start": 36.75,
+     "end": 37.01
+    },
+    {
+     "id": "w75",
+     "text": "hadir.",
+     "start": 37.01,
+     "end": 37.65
+    },
+    {
+     "id": "w76",
+     "text": "Para",
+     "start": 38.37,
+     "end": 38.51
+    },
+    {
+     "id": "w77",
+     "text": "tersangka",
+     "start": 38.51,
+     "end": 38.97
+    },
+    {
+     "id": "w78",
+     "text": "belum",
+     "start": 38.97,
+     "end": 39.15
+    },
+    {
+     "id": "w79",
+     "text": "menanggapi",
+     "start": 39.15,
+     "end": 39.61
+    },
+    {
+     "id": "w80",
+     "text": "secara",
+     "start": 39.61,
+     "end": 39.95
+    },
+    {
+     "id": "w81",
+     "text": "publik.",
+     "start": 39.95,
+     "end": 40.55
+    },
+    {
+     "id": "w82",
+     "text": "Proses",
+     "start": 41.32,
+     "end": 41.5
+    },
+    {
+     "id": "w83",
+     "text": "pidana",
+     "start": 41.5,
+     "end": 41.8
+    },
+    {
+     "id": "w84",
+     "text": "masih",
+     "start": 41.8,
+     "end": 42
+    },
+    {
+     "id": "w85",
+     "text": "berjalan,",
+     "start": 42,
+     "end": 42.6
+    },
+    {
+     "id": "w86",
+     "text": "dan",
+     "start": 43.08,
+     "end": 43.24
+    },
+    {
+     "id": "w87",
+     "text": "semuanya",
+     "start": 43.24,
+     "end": 43.52
+    },
+    {
+     "id": "w88",
+     "text": "masih",
+     "start": 43.52,
+     "end": 43.78
+    },
+    {
+     "id": "w89",
+     "text": "dugaan.",
+     "start": 43.78,
+     "end": 44.28
+    }
+   ]
+  }
+ ]
+}
