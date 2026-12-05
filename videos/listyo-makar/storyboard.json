@@ -1,0 +1,22 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "watermark": false,
+  "timeline": ["3 NOV", "4 NOV", "23 NOV", "29 NOV", "30 NOV"],
+  "keys": ["dipecat", "tersangka", "belum", "makar", "bukti", "dugaan"],
+  "scenes": [
+    { "type": "presenter", "at": null, "img": "presenter-studio.png", "head": "EKS KAPOLRI<br>LISTYO SIGIT" },
+    { "type": "stamp", "at": "dipecat", "pillLabel": "EKS KAPOLRI", "stamp": "DIPECAT", "sub": "Berstatus tersangka dugaan makar" },
+    { "type": "word", "at": "Tiga", "tl": 0, "pillLabel": "KRONOLOGI", "words": ["3 NOV"], "sub": "3 tersangka · kasus penyadapan", "size": 300 },
+    { "type": "doc", "at": "Menko", "tl": 0, "tag": "MENKO YUSRIL · 3 NOV", "quote": "…<span id=\"HL\" class=\"hl\">tidak ada indikasi</span>-indikasi ke arah sana (makar)", "src": "KUTIPAN · RCTI+/OKEZONE, 3 NOV 2026", "sub": "Belum ada pasal makar saat itu" },
+    { "type": "doc", "at": "Sehari", "tl": 1, "tag": "ISTANA · 4 NOV", "quote": "Istana: Kasus Penyadapan Listyo Dkk <span id=\"HL\" class=\"hl\">Mengarah ke Makar</span>", "src": "JUDUL · RMOL, 4 NOV 2026", "sub": "Penilaian berubah sehari kemudian" },
+    { "type": "stat", "at": "Dua", "tl": 2, "pillLabel": "23 NOV", "value": "6", "caption": "TERSANGKA MAKAR", "sub": "Bareskrim Polri · Jawa Pos", "size": 420, "top": 500 },
+    { "type": "doc", "at": "Ancaman", "tl": 2, "tag": "KABARESKRIM · 23 NOV", "quote": "“Perbuatan makar merupakan tindak pidana yang <span id=\"HL\" class=\"hl\">tergolong berat</span>”", "src": "KOMJEN ASEP SAFRUDIN · JAWA POS", "sub": "Ancaman maksimal: hukuman mati" },
+    { "type": "word", "at": "Dua", "tl": 3, "pillLabel": "PIDATO PRESIDEN", "words": ["29 NOV"], "sub": "Prabowo soal eks Kapolri", "size": 300 },
+    { "type": "doc", "at": "Presiden", "tl": 3, "tag": "PRESIDEN PRABOWO · 29 NOV", "quote": "Prabowo: Listyo Sigit <span id=\"HL\" class=\"hl\">Mau Bunuh Saya</span>", "src": "JUDUL · DETIK.COM", "sub": "Klaim presiden, bukan putusan pengadilan" },
+    { "type": "word", "at": "Tapi", "tl": 3, "pillLabel": "KATA AP", "words": ["TANPA BUKTI", "DI PIDATO"], "sub": "Tidak ada rincian maupun bukti dipaparkan", "size": 150 },
+    { "type": "word", "at": "Tiga", "tl": 4, "pillLabel": "SIDANG ETIK", "words": ["30 NOV"], "sub": "Komisi Kode Etik Polri", "size": 300 },
+    { "type": "doc", "at": "sidang", "tl": 4, "tag": "PUTUSAN KKEP · 30 NOV", "quote": "<span id=\"HL\" class=\"hl\">Pemberhentian Tidak Dengan Hormat</span> (PTDH)", "src": "JOURNALARTA, 1 DES 2026", "sub": "Diputus tanpa kehadiran Listyo" },
+    { "type": "word", "at": "Para", "tl": 4, "pillLabel": "TANGGAPAN", "words": ["BELUM ADA", "TANGGAPAN"], "sub": "Para tersangka · per AP, 30 Nov", "size": 170 },
+    { "type": "presenter", "at": "Proses", "img": "presenter-studio.png", "head": "SEMUANYA<br>MASIH DUGAAN" }
+  ]
+}

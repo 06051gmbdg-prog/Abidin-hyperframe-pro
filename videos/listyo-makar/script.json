@@ -1,0 +1,21 @@
+{
+  "slug": "listyo-makar",
+  "mode": "berita",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Mantan Kapolri Listyo Sigit dipecat dari Polri, dan berstatus tersangka dugaan makar. Tiga November, polisi menetapkan tiga tersangka kasus penyadapan. Menko Yusril bilang, belum ada indikasi makar. Sehari kemudian, Istana menyebut kasusnya mengarah ke makar. Dua puluh tiga November, Bareskrim menetapkan enam tersangka makar. Ancaman maksimalnya hukuman mati. Dua puluh sembilan November, Presiden Prabowo berkata Listyo ingin membunuhnya. Tapi di pidato itu, bukti tidak dipaparkan. Tiga puluh November, sidang etik memecatnya tidak hormat. Dia tidak hadir. Para tersangka belum menanggapi secara publik. Proses pidana masih berjalan, dan semuanya masih dugaan."
+    }
+  ]
+}

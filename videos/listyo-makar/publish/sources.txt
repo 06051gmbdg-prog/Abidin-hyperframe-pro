@@ -1,0 +1,26 @@
+# Sumber video listyo-makar (diverifikasi 5 Des 2026)
+Format: berita timeline + kartu bukti. Semua klaim dengan status "dugaan"; proses pidana masih berjalan.
+
+3 Nov  Polisi menetapkan 3 tersangka kasus penyadapan; Menko Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril: "tidak ada indikasi-indikasi ke arah sana (makar)", pasal makar tidak digunakan.
+       RCTI+/Okezone, 3 Nov 2026: https://www.rctiplus.com/news/detail/okezone/5508592/kasus-penyadapan-presiden-prabowo--menko-yusril--belum-ada-indikasi-makar
+       (TANGGAL PENETAPAN 3 TERSANGKA tepatnya perlu dicek; artikel terbit 3 Nov 21.48 WIB)
+4 Nov  Istana: kasus penyadapan mengarah ke makar. DIKUTIP DARI JUDUL SAJA (isi halaman belum dibuka; Bisnis.com gagal diambil).
+       RMOL: https://rmol.id/read/2026/11/04/727195/istana-kasus-penyadapan-listyo-dkk-mengarah-ke-makar
+       Bisnis.com: https://kabar24.bisnis.com/read/20261104/16/2018330/listyo-sadap-prabowo-istana-sebut-ada-dugaan-makar
+23 Nov Bareskrim menetapkan 6 tersangka makar (termasuk Listyo Sigit); ancaman hukuman mati, seumur hidup, atau maksimal 20 tahun; kutipan Kabareskrim Komjen Asep Safrudin.
+       Jawa Pos, 23 Nov 2026: https://www.jawapos.com/nasional/2611230531/jadi-tersangka-makar-jenderal-listyo-sigit-cs-terancam-hukuman-mati
+29 Nov Presiden Prabowo (pidato HUT Golkar): Listyo "wanted to kill me"; tidak ada rincian maupun bukti dipaparkan; tersangka belum menanggapi; analis ISEAS meminta pembuktian.
+       AP via CP24, 30 Nov 2026: https://www.cp24.com/news/world/2026/11/30/indonesias-president-alleges-former-police-chief-wanted-to-kill-him-in-a-treason-plot/
+       Al Jazeera, 30 Nov 2026: https://aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him
+       Judul Detik "Prabowo: Listyo Sigit Mau Bunuh Saya" (dikutip dari judul): https://www.detik.com/sumut/berita/d-8775789/prabowo-listyo-sigit-mau-bunuh-saya
+30 Nov Sidang etik KKEP: Pemberhentian Tidak Dengan Hormat (PTDH); Listyo tidak hadir, putusan dibacakan tanpa kehadirannya.
+       Journalarta, 1 Des 2026: https://journalarta.com/news/2026/12/01/listyo-sigit-dipecat-polri-putusan-etik/
+
+Belum terverifikasi / tidak dipakai:
+- Pernyataan kuasa hukum Listyo Sigit: tidak ditemukan; "belum menanggapi" mengacu AP per 30 Nov, cek ulang sebelum tayang.
+- Jabatan Kepala Staf Kepresidenan: hanya Al Jazeera dan RCTI+ yang menyebut; tidak dipakai di video.
+- Klaim Prabowo soal sabotase program MBG: satu sumber, tidak dipakai.
+
+Aset:
+presenter-studio.png - foto presenter milik pengguna (diam, tanpa lip-sync), dari videos/gta6-rekor. Tanpa foto tokoh berita; semua kartu dirender dengan kode, kutipan persis dengan atribusi.
+Narasi: ElevenLabs (suara AI) via workflow render-video. DRAFT lokal memakai audio senyap dan perkiraan waktu kata.
