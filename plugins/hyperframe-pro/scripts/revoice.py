@@ -9,20 +9,28 @@ lines = [re.sub(r"^n\d+\s+", "", l).strip() for l in open(f"{d}/naskah_narasi.tx
 assert len(lines) == len(slots), (len(lines), len(slots))
 dur = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f"{d}/in.mp4"]))
 async def tts(i, t):
-    await edge_tts.Communicate(t, "id-ID-ArdiNeural", rate="+5%").save(f"{d}/s{i}.mp3")
+    await edge_tts.Communicate(t, "id-ID-ArdiNeural", rate="+12%").save(f"{d}/s{i}.mp3")
 async def main():
     for i, t in enumerate(lines): await tts(i, t)
 asyncio.run(main())
-inputs, filt, mix = [], [], []
-for i, (a, b) in enumerate(slots):
+# Tiap segmen video (dari awal slot ke awal slot berikut) diregangkan bila kalimat baru lebih panjang.
+starts = [a for a, _ in slots] + [dur]
+starts[0] = 0.0
+inputs, vf, af, segs = [], [], [], []
+total = 0.0
+for i in range(len(slots)):
     f = f"{d}/s{i}.mp3"
     L = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]))
-    slot = b - a
-    tempo = min(1.3, max(1.0, L / slot)) if L > slot else 1.0
-    print(f"n{i+1:02d} tts={L:.2f}s slot={slot:.2f}s tempo={tempo:.2f}")
+    orig = starts[i+1] - starts[i]
+    new = max(orig, L + 0.3)
+    factor = new / orig
+    print(f"n{i+1:02d} tts={L:.2f}s segmen={orig:.2f}s -> {new:.2f}s (video x{factor:.2f})")
     inputs += ["-i", f]
-    filt.append(f"[{i+1}:a]atempo={tempo:.3f},adelay={int(a*1000)}|{int(a*1000)}[a{i}]")
-    mix.append(f"[a{i}]")
-fc = ";".join(filt) + ";" + "".join(mix) + f"amix=inputs={len(slots)}:normalize=0,apad,atrim=0:{dur:.2f},loudnorm=I=-16:TP=-1.5[out]"
-subprocess.check_call(["ffmpeg","-y","-v","error","-i",f"{d}/in.mp4",*inputs,"-filter_complex",fc,"-map","0:v","-map","[out]","-c:v","copy","-c:a","aac","-b:a","160k",f"{d}/out.mp4"])
+    vf.append(f"[0:v]trim={starts[i]:.3f}:{starts[i+1]:.3f},setpts=(PTS-STARTPTS)*{factor:.4f}[v{i}]")
+    af.append(f"[{i+1}:a]apad=whole_dur={new:.3f},atrim=0:{new:.3f}[a{i}]")
+    segs.append(f"[v{i}][a{i}]")
+    total += new
+print(f"durasi baru {total:.1f}s (asli {dur:.1f}s)")
+fc = ";".join(vf + af) + ";" + "".join(segs) + f"concat=n={len(slots)}:v=1:a=1[v][ao];[ao]loudnorm=I=-16:TP=-1.5[out]"
+subprocess.check_call(["ffmpeg","-y","-v","error","-i",f"{d}/in.mp4",*inputs,"-filter_complex",fc,"-map","[v]","-map","[out]","-c:v","libx264","-crf","20","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k",f"{d}/out.mp4"])
 for i in range(len(slots)): os.remove(f"{d}/s{i}.mp3")
