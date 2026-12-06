@@ -1,0 +1,16 @@
+NASKAH NARASI - Video Jiwasraya (11 kalimat, 46 detik)
+
+n01  Vonis seumur hidup sudah dijatuhkan. Tapi kasus Jiwasraya belum selesai.
+n02  Gagal bayar sejak 2018: klaim tertunda lebih dari 12 triliun rupiah.
+n03  Oktober 2020: Benny Tjokrosaputro dan Heru Hidayat divonis seumur hidup.
+n04  Kerugian negara: 16,8 triliun rupiah.
+n05  2021: kasasi ditolak Mahkamah Agung.
+n06  Agustus 2026: sidang praperadilan mencatat dugaan uang 40 miliar dari Tan Kian, saksi Jiwasraya.
+n07  Kejaksaan Agung mengaku menelusuri aliran dana itu.
+n08  Saksi Ferry mengembalikan sekitar 5 miliar, diduga bagian dari 40 miliar itu.
+n09  Kuasa hukum Febrie Adriansyah membantah: hakim tak menyimpulkan ia menerima uang itu.
+n10  7 Oktober: Febrie didakwa memeras Tan Kian 55 miliar rupiah.
+n11  Semua masih dugaan. Belum ada putusan.
+
+Catatan: narasi pada video berupa suara sintetis. Untuk memasang suara sendiri,
+rekam per kalimat (n01.wav ... n11.wav) lalu kirim untuk dirender ulang.
