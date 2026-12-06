@@ -13,11 +13,14 @@
       "head": "DUA CERITA<br>TANPA SAKSI?"
     },
     {
-      "type": "photo",
+      "type": "kinetic",
       "at": "kamera",
-      "img": "b2-helm.png",
-      "desc": "action cam di helm",
-      "head": "REKAMAN KAMERA<br>JADI PETUNJUK"
+      "word": "REKAMAN",
+      "lines": [
+        "Tabrakan di jalan, dua cerita berbeda, saksi tidak ada",
+        "Rekaman kamera membantu polisi menganalisis penyebab insiden"
+      ],
+      "img": "b2-helm.png"
     },
     {
       "type": "photo",
