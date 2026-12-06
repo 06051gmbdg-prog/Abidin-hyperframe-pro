@@ -1,0 +1,96 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-tabrak.png",
+      "desc": "tabrakan motor, dua pihak berselisih",
+      "head": "DUA CERITA<br>TANPA SAKSI?"
+    },
+    {
+      "type": "photo",
+      "at": "kamera",
+      "img": "b2-helm.png",
+      "desc": "action cam di helm",
+      "head": "REKAMAN KAMERA<br>JADI PETUNJUK"
+    },
+    {
+      "type": "photo",
+      "at": "menganalisis",
+      "img": "t3-polisi.png",
+      "desc": "polisi melihat rekaman",
+      "head": "BANTU POLISI<br>ANALISIS KEJADIAN",
+      "sub": "detikOto · 28 Jun 2026"
+    },
+    {
+      "type": "stat",
+      "at": "alat",
+      "pillLabel": "KATA NTMC POLRI",
+      "n": "",
+      "value": "ALAT BUKTI",
+      "size": 150,
+      "caption": "Rekaman video, merujuk Pasal 184 KUHAP",
+      "sub": "CNN Indonesia · 6 Agu 2026"
+    },
+    {
+      "type": "ui",
+      "at": "syaratnya",
+      "n": "",
+      "pillLabel": "SYARAT BUKTI",
+      "title": "AGAR DITERIMA",
+      "topImg": "b2-helm.png",
+      "top": 970,
+      "cardH": 190,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "DATA UTUH & ASLI"
+        },
+        {
+          "g": "ok",
+          "t": "DIBUAT SECARA SAH, TANPA LANGGAR PRIVASI"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "utuh"
+        },
+        {
+          "at": "sah"
+        }
+      ]
+    },
+    {
+      "type": "word",
+      "at": "sebar",
+      "pillLabel": "PERINGATAN",
+      "n": "",
+      "words": [
+        "JANGAN",
+        "ASAL SEBAR"
+      ],
+      "size": 170,
+      "sub": "Tanpa izin bisa langgar UU PDP (NTMC)"
+    },
+    {
+      "type": "photo",
+      "at": "simpan",
+      "img": "t3-polisi.png",
+      "desc": "serahkan rekaman ke polisi",
+      "head": "SIMPAN ASLINYA<br>SERAHKAN KE POLISI"
+    },
+    {
+      "type": "photo",
+      "at": "contohnya",
+      "img": "b2-helm.png",
+      "desc": "action cam di helm",
+      "head": "CONTOH: ACTION CAM<br>GOBOOX (LINK BIO)",
+      "sub": "Cek spesifikasi di Shopee"
+    }
+  ]
+}

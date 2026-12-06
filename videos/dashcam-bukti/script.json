@@ -1,0 +1,21 @@
+{
+  "slug": "dashcam-bukti",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Tabrakan di jalan, dua cerita berbeda, saksi tidak ada. Di sinilah rekaman kamera berguna. Menurut detikOto, Juni 2026, rekaman dashcam membantu polisi menganalisis penyebab insiden dan siapa yang bertanggung jawab. NTMC Polri menyebut rekaman video bisa menjadi alat bukti, merujuk Pasal 184 KUHAP. Tapi ada syaratnya. Datanya harus utuh, dan dibuat secara sah tanpa melanggar privasi orang lain. Satu lagi: jangan asal sebar. Menurut NTMC, menyebarkan rekaman tanpa izin dapat melanggar UU Perlindungan Data Pribadi. Jadi simpan rekaman aslinya, serahkan ke polisi, jangan langsung unggah. Contohnya action cam GOBOOX di link bio. Cek spesifikasinya di Shopee."
+    }
+  ]
+}
