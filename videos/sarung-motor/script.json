@@ -1,0 +1,21 @@
+{
+  "slug": "sarung-motor",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Motor dijemur tiap hari? Kerusakannya pelan tapi pasti. Menurut detikOto, sinar UV bisa merusak cat motor, apalagi kalau bodi yang kena matahari lalu terkena hujan. Jok yang terus kena panas dan hujan juga bisa kaku, lalu robek. Cegahnya gampang. Satu, parkir di tempat teduh. Dua, kalau tidak ada, pakai cover. Tiga, lap jok dengan kain lembut, jangan sering disabun. Contohnya sarung motor anti panas dan waterproof di link bio. Cek dulu ukurannya di Shopee. Periksa tempat parkir motormu hari ini."
+    }
+  ]
+}

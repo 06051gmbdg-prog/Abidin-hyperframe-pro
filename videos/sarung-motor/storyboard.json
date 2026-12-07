@@ -1,0 +1,95 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-parkir.png",
+      "desc": "motor diparkir di terik siang",
+      "head": "MOTOR DIJEMUR<br>TIAP HARI?"
+    },
+    {
+      "type": "kinetic",
+      "at": "sinar",
+      "word": "UV",
+      "lines": [
+        "Sinar UV bisa merusak cat motor",
+        "Menurut detikOto, apalagi bila bodi terkena hujan"
+      ],
+      "img": "b1-parkir.png"
+    },
+    {
+      "type": "photo",
+      "at": "apalagi",
+      "img": "b2-cat.png",
+      "desc": "cat motor pudar",
+      "head": "CAT TERKENA UV<br>LALU HUJAN",
+      "sub": "detikOto · 28 Jul 2022"
+    },
+    {
+      "type": "photo",
+      "at": "jok",
+      "img": "b3-jok.png",
+      "desc": "jok motor kaku dan aus",
+      "head": "JOK KAKU<br>LALU ROBEK",
+      "sub": "detikOto · 7 Feb 2023"
+    },
+    {
+      "type": "ui",
+      "at": "cegahnya",
+      "n": "",
+      "pillLabel": "CEGAH KERUSAKAN",
+      "title": "3 LANGKAH GAMPANG",
+      "topImg": "b1-parkir.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "PARKIR DI TEMPAT TEDUH"
+        },
+        {
+          "g": "ok",
+          "t": "PAKAI COVER BILA TIDAK ADA"
+        },
+        {
+          "g": "ok",
+          "t": "LAP JOK, JANGAN SERING DISABUN"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "teduh"
+        },
+        {
+          "at": "cover"
+        },
+        {
+          "at": "lembut"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "at": "contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "SARUNG MOTOR ANTI PANAS & WATERPROOF",
+      "lines": [
+        "Cover motor universal (menurut listing)",
+        "Cek ukuran & kecocokan di Shopee"
+      ],
+      "img": "sarung-produk.png"
+    },
+    {
+      "type": "photo",
+      "at": "periksa",
+      "img": "b1-parkir.png",
+      "desc": "motor di tempat parkir",
+      "head": "PERIKSA TEMPAT PARKIR<br>MOTORMU HARI INI"
+    }
+  ]
+}
