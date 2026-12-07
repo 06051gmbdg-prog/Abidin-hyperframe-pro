@@ -1,0 +1,496 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Motor dijemur tiap hari? Kerusakannya pelan tapi pasti. Menurut detikOto, sinar UV bisa merusak cat motor, apalagi kalau bodi yang kena matahari lalu terkena hujan. Jok yang terus kena panas dan hujan juga bisa kaku, lalu robek. Cegahnya gampang. Satu, parkir di tempat teduh. Dua, kalau tidak ada, pakai cover. Tiga, lap jok dengan kain lembut, jangan sering disabun. Contohnya sarung motor anti panas dan waterproof di link bio. Cek dulu ukurannya di Shopee. Periksa tempat parkir motormu hari ini.",
+   "wav": "vo.wav",
+   "duration": 36.552,
+   "speechStart": 0.09,
+   "speechEnd": 35.67,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Motor",
+     "start": 0.09,
+     "end": 0.55
+    },
+    {
+     "id": "w1",
+     "text": "dijemur",
+     "start": 0.55,
+     "end": 0.95
+    },
+    {
+     "id": "w2",
+     "text": "tiap",
+     "start": 0.95,
+     "end": 1.19
+    },
+    {
+     "id": "w3",
+     "text": "hari?",
+     "start": 1.19,
+     "end": 1.59
+    },
+    {
+     "id": "w4",
+     "text": "Kerusakannya",
+     "start": 2.47,
+     "end": 2.99
+    },
+    {
+     "id": "w5",
+     "text": "pelan",
+     "start": 2.99,
+     "end": 3.257
+    },
+    {
+     "id": "w6",
+     "text": "tapi",
+     "start": 3.257,
+     "end": 3.47
+    },
+    {
+     "id": "w7",
+     "text": "pasti.",
+     "start": 3.47,
+     "end": 3.93
+    },
+    {
+     "id": "w8",
+     "text": "Menurut",
+     "start": 4.82,
+     "end": 5.08
+    },
+    {
+     "id": "w9",
+     "text": "detikOto,",
+     "start": 5.08,
+     "end": 5.74
+    },
+    {
+     "id": "w10",
+     "text": "sinar",
+     "start": 6.22,
+     "end": 6.38
+    },
+    {
+     "id": "w11",
+     "text": "UV",
+     "start": 6.38,
+     "end": 6.58
+    },
+    {
+     "id": "w12",
+     "text": "bisa",
+     "start": 6.58,
+     "end": 6.86
+    },
+    {
+     "id": "w13",
+     "text": "merusak",
+     "start": 6.86,
+     "end": 7.14
+    },
+    {
+     "id": "w14",
+     "text": "cat",
+     "start": 7.14,
+     "end": 7.24
+    },
+    {
+     "id": "w15",
+     "text": "motor,",
+     "start": 7.24,
+     "end": 7.88
+    },
+    {
+     "id": "w16",
+     "text": "apalagi",
+     "start": 8.06,
+     "end": 8.42
+    },
+    {
+     "id": "w17",
+     "text": "kalau",
+     "start": 8.42,
+     "end": 8.62
+    },
+    {
+     "id": "w18",
+     "text": "bodi",
+     "start": 8.62,
+     "end": 8.9
+    },
+    {
+     "id": "w19",
+     "text": "yang",
+     "start": 8.9,
+     "end": 9.02
+    },
+    {
+     "id": "w20",
+     "text": "kena",
+     "start": 9.02,
+     "end": 9.12
+    },
+    {
+     "id": "w21",
+     "text": "matahari",
+     "start": 9.12,
+     "end": 9.54
+    },
+    {
+     "id": "w22",
+     "text": "lalu",
+     "start": 9.54,
+     "end": 9.76
+    },
+    {
+     "id": "w23",
+     "text": "terkena",
+     "start": 9.76,
+     "end": 10.02
+    },
+    {
+     "id": "w24",
+     "text": "hujan.",
+     "start": 10.02,
+     "end": 10.46
+    },
+    {
+     "id": "w25",
+     "text": "Jok",
+     "start": 11.45,
+     "end": 11.57
+    },
+    {
+     "id": "w26",
+     "text": "yang",
+     "start": 11.57,
+     "end": 11.73
+    },
+    {
+     "id": "w27",
+     "text": "terus",
+     "start": 11.73,
+     "end": 11.87
+    },
+    {
+     "id": "w28",
+     "text": "kena",
+     "start": 11.87,
+     "end": 12.07
+    },
+    {
+     "id": "w29",
+     "text": "panas",
+     "start": 12.07,
+     "end": 12.43
+    },
+    {
+     "id": "w30",
+     "text": "dan",
+     "start": 12.43,
+     "end": 12.59
+    },
+    {
+     "id": "w31",
+     "text": "hujan",
+     "start": 12.59,
+     "end": 12.87
+    },
+    {
+     "id": "w32",
+     "text": "juga",
+     "start": 12.87,
+     "end": 13.07
+    },
+    {
+     "id": "w33",
+     "text": "bisa",
+     "start": 13.07,
+     "end": 13.31
+    },
+    {
+     "id": "w34",
+     "text": "kaku,",
+     "start": 13.31,
+     "end": 13.89
+    },
+    {
+     "id": "w35",
+     "text": "lalu",
+     "start": 14.13,
+     "end": 14.29
+    },
+    {
+     "id": "w36",
+     "text": "robek.",
+     "start": 14.29,
+     "end": 14.83
+    },
+    {
+     "id": "w37",
+     "text": "Cegahnya",
+     "start": 15.6,
+     "end": 16.06
+    },
+    {
+     "id": "w38",
+     "text": "gampang.",
+     "start": 16.06,
+     "end": 16.8
+    },
+    {
+     "id": "w39",
+     "text": "Satu,",
+     "start": 17.56,
+     "end": 18.02
+    },
+    {
+     "id": "w40",
+     "text": "parkir",
+     "start": 18.28,
+     "end": 18.68
+    },
+    {
+     "id": "w41",
+     "text": "di",
+     "start": 18.68,
+     "end": 18.8
+    },
+    {
+     "id": "w42",
+     "text": "tempat",
+     "start": 18.8,
+     "end": 19
+    },
+    {
+     "id": "w43",
+     "text": "teduh.",
+     "start": 19,
+     "end": 20.094
+    },
+    {
+     "id": "w44",
+     "text": "Dua,",
+     "start": 20.094,
+     "end": 20.75
+    },
+    {
+     "id": "w45",
+     "text": "kalau",
+     "start": 21.03,
+     "end": 21.23
+    },
+    {
+     "id": "w46",
+     "text": "tidak",
+     "start": 21.23,
+     "end": 21.51
+    },
+    {
+     "id": "w47",
+     "text": "ada,",
+     "start": 21.51,
+     "end": 21.85
+    },
+    {
+     "id": "w48",
+     "text": "pakai",
+     "start": 22.27,
+     "end": 22.43
+    },
+    {
+     "id": "w49",
+     "text": "cover.",
+     "start": 22.43,
+     "end": 22.81
+    },
+    {
+     "id": "w50",
+     "text": "Tiga,",
+     "start": 23.74,
+     "end": 24.244
+    },
+    {
+     "id": "w51",
+     "text": "lap",
+     "start": 24.244,
+     "end": 24.622
+    },
+    {
+     "id": "w52",
+     "text": "jok",
+     "start": 24.622,
+     "end": 25
+    },
+    {
+     "id": "w53",
+     "text": "dengan",
+     "start": 25,
+     "end": 25.24
+    },
+    {
+     "id": "w54",
+     "text": "kain",
+     "start": 25.24,
+     "end": 25.4
+    },
+    {
+     "id": "w55",
+     "text": "lembut,",
+     "start": 25.4,
+     "end": 25.92
+    },
+    {
+     "id": "w56",
+     "text": "jangan",
+     "start": 26.06,
+     "end": 26.38
+    },
+    {
+     "id": "w57",
+     "text": "sering",
+     "start": 26.38,
+     "end": 26.64
+    },
+    {
+     "id": "w58",
+     "text": "disabun.",
+     "start": 26.64,
+     "end": 27.36
+    },
+    {
+     "id": "w59",
+     "text": "Contohnya",
+     "start": 28.05,
+     "end": 28.51
+    },
+    {
+     "id": "w60",
+     "text": "sarung",
+     "start": 28.51,
+     "end": 28.71
+    },
+    {
+     "id": "w61",
+     "text": "motor",
+     "start": 28.71,
+     "end": 28.91
+    },
+    {
+     "id": "w62",
+     "text": "anti",
+     "start": 28.91,
+     "end": 29.141
+    },
+    {
+     "id": "w63",
+     "text": "panas",
+     "start": 29.141,
+     "end": 29.43
+    },
+    {
+     "id": "w64",
+     "text": "dan",
+     "start": 29.43,
+     "end": 29.69
+    },
+    {
+     "id": "w65",
+     "text": "waterproof",
+     "start": 29.69,
+     "end": 30.13
+    },
+    {
+     "id": "w66",
+     "text": "di",
+     "start": 30.13,
+     "end": 30.31
+    },
+    {
+     "id": "w67",
+     "text": "link",
+     "start": 30.31,
+     "end": 30.47
+    },
+    {
+     "id": "w68",
+     "text": "bio.",
+     "start": 30.47,
+     "end": 30.77
+    },
+    {
+     "id": "w69",
+     "text": "Cek",
+     "start": 31.73,
+     "end": 31.89
+    },
+    {
+     "id": "w70",
+     "text": "dulu",
+     "start": 31.89,
+     "end": 32.09
+    },
+    {
+     "id": "w71",
+     "text": "ukurannya",
+     "start": 32.09,
+     "end": 32.47
+    },
+    {
+     "id": "w72",
+     "text": "di",
+     "start": 32.47,
+     "end": 32.67
+    },
+    {
+     "id": "w73",
+     "text": "Shopee.",
+     "start": 32.67,
+     "end": 32.89
+    },
+    {
+     "id": "w74",
+     "text": "Periksa",
+     "start": 33.45,
+     "end": 34.27
+    },
+    {
+     "id": "w75",
+     "text": "tempat",
+     "start": 34.27,
+     "end": 34.55
+    },
+    {
+     "id": "w76",
+     "text": "parkir",
+     "start": 34.55,
+     "end": 34.85
+    },
+    {
+     "id": "w77",
+     "text": "motormu",
+     "start": 34.85,
+     "end": 35.27
+    },
+    {
+     "id": "w78",
+     "text": "hari",
+     "start": 35.27,
+     "end": 35.43
+    },
+    {
+     "id": "w79",
+     "text": "ini.",
+     "start": 35.43,
+     "end": 35.67
+    }
+   ]
+  }
+ ]
+}
