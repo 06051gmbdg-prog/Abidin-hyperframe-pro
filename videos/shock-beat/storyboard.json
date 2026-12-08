@@ -1,0 +1,102 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-lubang.png",
+      "desc": "motor melewati jalan berlubang",
+      "head": "KASAR DI JALAN<br>BERLUBANG?"
+    },
+    {
+      "type": "kinetic",
+      "at": "menghentak",
+      "word": "SHOCK",
+      "lines": [
+        "Tanda shock bermasalah: suara menghentak, pantulan tidak normal",
+        "Ban belakang bergoyang saat melewati lubang"
+      ],
+      "img": "b3-shock.png"
+    },
+    {
+      "type": "photo",
+      "at": "bergoyang",
+      "img": "b1-lubang.png",
+      "desc": "motor melewati lubang",
+      "head": "BAN BELAKANG<br>BERGOYANG",
+      "sub": "detikOto · 13 Des 2023"
+    },
+    {
+      "type": "photo",
+      "at": "oli",
+      "img": "b3-shock.png",
+      "desc": "shock belakang berminyak",
+      "head": "OLI BOCOR<br>BAHAYA REM BLONG",
+      "sub": "detikOto · 5 Apr 2024"
+    },
+    {
+      "type": "ui",
+      "at": "mudah",
+      "n": "",
+      "pillLabel": "CEK SENDIRI",
+      "title": "3 CARA CEK SHOCK",
+      "topImg": "t5-mekanik.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "TEKAN SHOCK: MEMANTUL CEPAT = LEMAH"
+        },
+        {
+          "g": "ok",
+          "t": "CARI REMBESAN OLI"
+        },
+        {
+          "g": "ok",
+          "t": "TANYA BONCENGER SOAL HENTAKAN"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "tekan"
+        },
+        {
+          "at": "rembesan"
+        },
+        {
+          "at": "boncenger"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "usia",
+      "img": "t5-mekanik.png",
+      "desc": "mekanik memeriksa suspensi",
+      "head": "USIA NYAMAN SHOCK<br>SEKITAR 2–3 TAHUN",
+      "sub": "detikOto · 5 Apr 2024"
+    },
+    {
+      "type": "product",
+      "at": "contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "ZACRO SHOCK BELAKANG 290 MM",
+      "lines": [
+        "Untuk Honda Beat FI/ESP, Beat Street, Beat Pop (menurut listing)",
+        "Pastikan tipe motormu cocok"
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "periksa",
+      "img": "b1-lubang.png",
+      "desc": "motor di jalan",
+      "head": "PERIKSA SHOCK<br>MOTORMU HARI INI"
+    }
+  ]
+}

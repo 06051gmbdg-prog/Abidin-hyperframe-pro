@@ -1,0 +1,21 @@
+{
+  "slug": "shock-beat",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Motor terasa kasar di jalan berlubang? Jangan cuek. Menurut detikOto, tanda shock bermasalah adalah suara menghentak, pantulan tidak normal, dan ban belakang bergoyang. Oli bocor juga bahaya, karena oli yang menetes ke kampas rem bisa membuat rem blong. Cek mudah. Satu, tekan shock, kalau memantul cepat berarti lemah. Dua, cari rembesan oli. Tiga, tanya boncenger soal hentakan. Usia nyaman shock sekitar dua sampai tiga tahun. Contohnya shock ZACRO dua ratus sembilan puluh milimeter untuk Honda Beat, di link bio. Pastikan tipe motormu cocok. Periksa shock motormu hari ini."
+    }
+  ]
+}
