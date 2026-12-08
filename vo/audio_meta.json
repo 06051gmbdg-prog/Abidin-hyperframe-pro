@@ -1,0 +1,544 @@
+{
+ "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+ "modelId": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "id": "vo",
+   "text": "Motor terasa kasar di jalan berlubang? Jangan cuek. Menurut detikOto, tanda shock bermasalah adalah suara menghentak, pantulan tidak normal, dan ban belakang bergoyang. Oli bocor juga bahaya, karena oli yang menetes ke kampas rem bisa membuat rem blong. Cek mudah. Satu, tekan shock, kalau memantul cepat berarti lemah. Dua, cari rembesan oli. Tiga, tanya boncenger soal hentakan. Usia nyaman shock sekitar dua sampai tiga tahun. Contohnya shock ZACRO dua ratus sembilan puluh milimeter untuk Honda Beat, di link bio. Pastikan tipe motormu cocok. Periksa shock motormu hari ini.",
+   "wav": "vo.wav",
+   "duration": 40.776,
+   "speechStart": 0.02,
+   "speechEnd": 39.92,
+   "words": [
+    {
+     "id": "w0",
+     "text": "Motor",
+     "start": 0.02,
+     "end": 0.48
+    },
+    {
+     "id": "w1",
+     "text": "terasa",
+     "start": 0.48,
+     "end": 0.78
+    },
+    {
+     "id": "w2",
+     "text": "kasar",
+     "start": 0.78,
+     "end": 1.1
+    },
+    {
+     "id": "w3",
+     "text": "di",
+     "start": 1.1,
+     "end": 1.28
+    },
+    {
+     "id": "w4",
+     "text": "jalan",
+     "start": 1.28,
+     "end": 1.42
+    },
+    {
+     "id": "w5",
+     "text": "berlubang?",
+     "start": 1.42,
+     "end": 2.24
+    },
+    {
+     "id": "w6",
+     "text": "Jangan",
+     "start": 2.98,
+     "end": 3.3
+    },
+    {
+     "id": "w7",
+     "text": "cuek.",
+     "start": 3.3,
+     "end": 3.72
+    },
+    {
+     "id": "w8",
+     "text": "Menurut",
+     "start": 4.62,
+     "end": 4.9
+    },
+    {
+     "id": "w9",
+     "text": "detikOto,",
+     "start": 4.9,
+     "end": 5.76
+    },
+    {
+     "id": "w10",
+     "text": "tanda",
+     "start": 5.94,
+     "end": 6.16
+    },
+    {
+     "id": "w11",
+     "text": "shock",
+     "start": 6.16,
+     "end": 6.28
+    },
+    {
+     "id": "w12",
+     "text": "bermasalah",
+     "start": 6.28,
+     "end": 6.78
+    },
+    {
+     "id": "w13",
+     "text": "adalah",
+     "start": 6.78,
+     "end": 7.06
+    },
+    {
+     "id": "w14",
+     "text": "suara",
+     "start": 7.06,
+     "end": 7.28
+    },
+    {
+     "id": "w15",
+     "text": "menghentak,",
+     "start": 7.28,
+     "end": 7.98
+    },
+    {
+     "id": "w16",
+     "text": "pantulan",
+     "start": 8.13,
+     "end": 8.45
+    },
+    {
+     "id": "w17",
+     "text": "tidak",
+     "start": 8.45,
+     "end": 8.69
+    },
+    {
+     "id": "w18",
+     "text": "normal,",
+     "start": 8.69,
+     "end": 9.07
+    },
+    {
+     "id": "w19",
+     "text": "dan",
+     "start": 9.41,
+     "end": 9.59
+    },
+    {
+     "id": "w20",
+     "text": "ban",
+     "start": 9.59,
+     "end": 9.73
+    },
+    {
+     "id": "w21",
+     "text": "belakang",
+     "start": 9.73,
+     "end": 10.03
+    },
+    {
+     "id": "w22",
+     "text": "bergoyang.",
+     "start": 10.03,
+     "end": 10.81
+    },
+    {
+     "id": "w23",
+     "text": "Oli",
+     "start": 11.5,
+     "end": 11.64
+    },
+    {
+     "id": "w24",
+     "text": "bocor",
+     "start": 11.64,
+     "end": 11.9
+    },
+    {
+     "id": "w25",
+     "text": "juga",
+     "start": 11.9,
+     "end": 12.14
+    },
+    {
+     "id": "w26",
+     "text": "bahaya,",
+     "start": 12.14,
+     "end": 12.7
+    },
+    {
+     "id": "w27",
+     "text": "karena",
+     "start": 13.02,
+     "end": 13.24
+    },
+    {
+     "id": "w28",
+     "text": "oli",
+     "start": 13.24,
+     "end": 13.44
+    },
+    {
+     "id": "w29",
+     "text": "yang",
+     "start": 13.44,
+     "end": 13.56
+    },
+    {
+     "id": "w30",
+     "text": "menetes",
+     "start": 13.56,
+     "end": 13.84
+    },
+    {
+     "id": "w31",
+     "text": "ke",
+     "start": 13.84,
+     "end": 14
+    },
+    {
+     "id": "w32",
+     "text": "kampas",
+     "start": 14,
+     "end": 14.32
+    },
+    {
+     "id": "w33",
+     "text": "rem",
+     "start": 14.32,
+     "end": 14.46
+    },
+    {
+     "id": "w34",
+     "text": "bisa",
+     "start": 14.46,
+     "end": 14.72
+    },
+    {
+     "id": "w35",
+     "text": "membuat",
+     "start": 14.72,
+     "end": 15.02
+    },
+    {
+     "id": "w36",
+     "text": "rem",
+     "start": 15.02,
+     "end": 15.24
+    },
+    {
+     "id": "w37",
+     "text": "blong.",
+     "start": 15.24,
+     "end": 15.56
+    },
+    {
+     "id": "w38",
+     "text": "Cek",
+     "start": 16.43,
+     "end": 16.65
+    },
+    {
+     "id": "w39",
+     "text": "mudah.",
+     "start": 16.65,
+     "end": 17.35
+    },
+    {
+     "id": "w40",
+     "text": "Satu,",
+     "start": 18.12,
+     "end": 18.58
+    },
+    {
+     "id": "w41",
+     "text": "tekan",
+     "start": 18.86,
+     "end": 19.2
+    },
+    {
+     "id": "w42",
+     "text": "shock,",
+     "start": 19.2,
+     "end": 19.5
+    },
+    {
+     "id": "w43",
+     "text": "kalau",
+     "start": 19.76,
+     "end": 19.96
+    },
+    {
+     "id": "w44",
+     "text": "memantul",
+     "start": 19.96,
+     "end": 20.32
+    },
+    {
+     "id": "w45",
+     "text": "cepat",
+     "start": 20.32,
+     "end": 20.62
+    },
+    {
+     "id": "w46",
+     "text": "berarti",
+     "start": 20.62,
+     "end": 20.94
+    },
+    {
+     "id": "w47",
+     "text": "lemah.",
+     "start": 20.94,
+     "end": 21.32
+    },
+    {
+     "id": "w48",
+     "text": "Dua,",
+     "start": 22.22,
+     "end": 22.7
+    },
+    {
+     "id": "w49",
+     "text": "cari",
+     "start": 23,
+     "end": 23.22
+    },
+    {
+     "id": "w50",
+     "text": "rembesan",
+     "start": 23.22,
+     "end": 23.62
+    },
+    {
+     "id": "w51",
+     "text": "oli.",
+     "start": 23.62,
+     "end": 23.9
+    },
+    {
+     "id": "w52",
+     "text": "Tiga,",
+     "start": 24.8,
+     "end": 25.34
+    },
+    {
+     "id": "w53",
+     "text": "tanya",
+     "start": 25.7,
+     "end": 25.88
+    },
+    {
+     "id": "w54",
+     "text": "boncenger",
+     "start": 25.88,
+     "end": 26.36
+    },
+    {
+     "id": "w55",
+     "text": "soal",
+     "start": 26.36,
+     "end": 26.58
+    },
+    {
+     "id": "w56",
+     "text": "hentakan.",
+     "start": 26.58,
+     "end": 27.1
+    },
+    {
+     "id": "w57",
+     "text": "Usia",
+     "start": 28.1,
+     "end": 28.32
+    },
+    {
+     "id": "w58",
+     "text": "nyaman",
+     "start": 28.32,
+     "end": 28.58
+    },
+    {
+     "id": "w59",
+     "text": "shock",
+     "start": 28.58,
+     "end": 28.76
+    },
+    {
+     "id": "w60",
+     "text": "sekitar",
+     "start": 28.76,
+     "end": 29.14
+    },
+    {
+     "id": "w61",
+     "text": "dua",
+     "start": 29.14,
+     "end": 29.302
+    },
+    {
+     "id": "w62",
+     "text": "sampai",
+     "start": 29.302,
+     "end": 29.625
+    },
+    {
+     "id": "w63",
+     "text": "tiga",
+     "start": 29.625,
+     "end": 29.84
+    },
+    {
+     "id": "w64",
+     "text": "tahun.",
+     "start": 29.84,
+     "end": 30.26
+    },
+    {
+     "id": "w65",
+     "text": "Contohnya",
+     "start": 30.82,
+     "end": 31.7
+    },
+    {
+     "id": "w66",
+     "text": "shock",
+     "start": 31.7,
+     "end": 31.91
+    },
+    {
+     "id": "w67",
+     "text": "ZACRO",
+     "start": 31.91,
+     "end": 32.12
+    },
+    {
+     "id": "w68",
+     "text": "dua",
+     "start": 32.12,
+     "end": 32.246
+    },
+    {
+     "id": "w69",
+     "text": "ratus",
+     "start": 32.246,
+     "end": 32.456
+    },
+    {
+     "id": "w70",
+     "text": "sembilan",
+     "start": 32.456,
+     "end": 32.792
+    },
+    {
+     "id": "w71",
+     "text": "puluh",
+     "start": 32.792,
+     "end": 33.002
+    },
+    {
+     "id": "w72",
+     "text": "milimeter",
+     "start": 33.002,
+     "end": 33.38
+    },
+    {
+     "id": "w73",
+     "text": "untuk",
+     "start": 33.38,
+     "end": 33.64
+    },
+    {
+     "id": "w74",
+     "text": "Honda",
+     "start": 33.64,
+     "end": 33.9
+    },
+    {
+     "id": "w75",
+     "text": "Beat,",
+     "start": 33.9,
+     "end": 34.16
+    },
+    {
+     "id": "w76",
+     "text": "di",
+     "start": 34.16,
+     "end": 34.62
+    },
+    {
+     "id": "w77",
+     "text": "link",
+     "start": 34.62,
+     "end": 34.82
+    },
+    {
+     "id": "w78",
+     "text": "bio.",
+     "start": 34.82,
+     "end": 35.2
+    },
+    {
+     "id": "w79",
+     "text": "Pastikan",
+     "start": 36.19,
+     "end": 36.55
+    },
+    {
+     "id": "w80",
+     "text": "tipe",
+     "start": 36.55,
+     "end": 36.79
+    },
+    {
+     "id": "w81",
+     "text": "motormu",
+     "start": 36.79,
+     "end": 37.17
+    },
+    {
+     "id": "w82",
+     "text": "cocok.",
+     "start": 37.17,
+     "end": 37.83
+    },
+    {
+     "id": "w83",
+     "text": "Periksa",
+     "start": 38.56,
+     "end": 38.88
+    },
+    {
+     "id": "w84",
+     "text": "shock",
+     "start": 38.88,
+     "end": 39.06
+    },
+    {
+     "id": "w85",
+     "text": "motormu",
+     "start": 39.06,
+     "end": 39.5
+    },
+    {
+     "id": "w86",
+     "text": "hari",
+     "start": 39.5,
+     "end": 39.66
+    },
+    {
+     "id": "w87",
+     "text": "ini.",
+     "start": 39.66,
+     "end": 39.92
+    }
+   ]
+  }
+ ]
+}
