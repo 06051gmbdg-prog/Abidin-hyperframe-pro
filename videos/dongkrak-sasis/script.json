@@ -1,0 +1,21 @@
+{
+  "slug": "dongkrak-sasis",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Ban bocor di jalan? Salah titik dongkrak bisa membuat sasis bengkok. Menurut Autofun, mobil juga bisa tidak seimbang dan jatuh, berbahaya bagi yang memasang ban. Cari titik tumpu di buku manual. Pada mobil monokok, letaknya di besi memanjang di bawah pintu. Ada tiga aturan. Satu, permukaan harus rata dan keras. Dua, penumpang turun, rem parkir ditarik. Tiga, jangan lama menahan beban, pakai jack stand. Contohnya dongkrak gunting portable di link bio. Pastikan kapasitasnya sesuai mobilmu. Cek buku manual mobilmu hari ini."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-dongkrak.png",
+      "desc": "mobil diangkat dongkrak di tepi jalan",
+      "head": "BAN BOCOR<br>SALAH DONGKRAK?"
+    },
+    {
+      "type": "kinetic",
+      "at": "sasis",
+      "word": "DONGKRAK",
+      "lines": [
+        "Salah titik dongkrak bisa membuat sasis bengkok",
+        "Mobil juga bisa tidak seimbang dan jatuh"
+      ],
+      "img": "b3-titik.png"
+    },
+    {
+      "type": "photo",
+      "at": "seimbang",
+      "img": "b1-dongkrak.png",
+      "desc": "mobil diangkat dongkrak",
+      "head": "MOBIL BISA<br>TIDAK SEIMBANG",
+      "sub": "Autofun · 31 Mar 2021"
+    },
+    {
+      "type": "photo",
+      "at": "titik",
+      "img": "b3-titik.png",
+      "desc": "titik tumpu di bawah pintu",
+      "head": "CARI TITIK TUMPU<br>DI BUKU MANUAL",
+      "sub": "CNN Indonesia · 21 Mar 2024"
+    },
+    {
+      "type": "ui",
+      "at": "aturan",
+      "n": "",
+      "pillLabel": "3 ATURAN",
+      "title": "DONGKRAK AMAN",
+      "topImg": "t4-ban.png",
+      "top": 970,
+      "cardH": 190,
+      "cards": [
+        {
+          "g": "ok",
+          "t": "PERMUKAAN RATA & KERAS"
+        },
+        {
+          "g": "ok",
+          "t": "PENUMPANG TURUN, REM PARKIR DITARIK"
+        },
+        {
+          "g": "ok",
+          "t": "JANGAN LAMA MENAHAN BEBAN, PAKAI JACK STAND"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "rata"
+        },
+        {
+          "at": "penumpang"
+        },
+        {
+          "at": "jack"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "at": "contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "DONGKRAK GUNTING PORTABLE 1–4 TON",
+      "lines": [
+        "Garansi 1 tahun (menurut listing)",
+        "Pastikan kapasitas sesuai mobilmu"
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "buku",
+      "img": "t4-ban.png",
+      "desc": "memasang ban di permukaan rata",
+      "head": "CEK BUKU MANUAL<br>MOBILMU HARI INI"
+    }
+  ]
+}
