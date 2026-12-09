@@ -1,0 +1,488 @@
+[
+ {
+  "id": "w0",
+  "text": "Ban",
+  "start": 0.06,
+  "end": 0.44
+ },
+ {
+  "id": "w1",
+  "text": "bocor",
+  "start": 0.44,
+  "end": 0.74
+ },
+ {
+  "id": "w2",
+  "text": "di",
+  "start": 0.74,
+  "end": 0.94
+ },
+ {
+  "id": "w3",
+  "text": "jalan?",
+  "start": 0.94,
+  "end": 1.5
+ },
+ {
+  "id": "w4",
+  "text": "Salah",
+  "start": 2.32,
+  "end": 2.42
+ },
+ {
+  "id": "w5",
+  "text": "titik",
+  "start": 2.42,
+  "end": 2.66
+ },
+ {
+  "id": "w6",
+  "text": "dongkrak",
+  "start": 2.66,
+  "end": 3.02
+ },
+ {
+  "id": "w7",
+  "text": "bisa",
+  "start": 3.02,
+  "end": 3.26
+ },
+ {
+  "id": "w8",
+  "text": "membuat",
+  "start": 3.26,
+  "end": 3.58
+ },
+ {
+  "id": "w9",
+  "text": "sasis",
+  "start": 3.58,
+  "end": 3.88
+ },
+ {
+  "id": "w10",
+  "text": "bengkok.",
+  "start": 3.88,
+  "end": 4.44
+ },
+ {
+  "id": "w11",
+  "text": "Menurut",
+  "start": 5.22,
+  "end": 5.56
+ },
+ {
+  "id": "w12",
+  "text": "Autofun,",
+  "start": 5.56,
+  "end": 6.3
+ },
+ {
+  "id": "w13",
+  "text": "mobil",
+  "start": 6.54,
+  "end": 6.72
+ },
+ {
+  "id": "w14",
+  "text": "juga",
+  "start": 6.72,
+  "end": 6.92
+ },
+ {
+  "id": "w15",
+  "text": "bisa",
+  "start": 6.92,
+  "end": 7.12
+ },
+ {
+  "id": "w16",
+  "text": "tidak",
+  "start": 7.12,
+  "end": 7.32
+ },
+ {
+  "id": "w17",
+  "text": "seimbang",
+  "start": 7.32,
+  "end": 7.66
+ },
+ {
+  "id": "w18",
+  "text": "dan",
+  "start": 7.66,
+  "end": 7.86
+ },
+ {
+  "id": "w19",
+  "text": "jatuh,",
+  "start": 7.86,
+  "end": 8.48
+ },
+ {
+  "id": "w20",
+  "text": "berbahaya",
+  "start": 8.74,
+  "end": 9.12
+ },
+ {
+  "id": "w21",
+  "text": "bagi",
+  "start": 9.12,
+  "end": 9.4
+ },
+ {
+  "id": "w22",
+  "text": "yang",
+  "start": 9.4,
+  "end": 9.5
+ },
+ {
+  "id": "w23",
+  "text": "memasang",
+  "start": 9.5,
+  "end": 9.84
+ },
+ {
+  "id": "w24",
+  "text": "ban.",
+  "start": 9.84,
+  "end": 10.1
+ },
+ {
+  "id": "w25",
+  "text": "Cari",
+  "start": 11.04,
+  "end": 11.26
+ },
+ {
+  "id": "w26",
+  "text": "titik",
+  "start": 11.26,
+  "end": 11.52
+ },
+ {
+  "id": "w27",
+  "text": "tumpu",
+  "start": 11.52,
+  "end": 11.78
+ },
+ {
+  "id": "w28",
+  "text": "di",
+  "start": 11.78,
+  "end": 11.94
+ },
+ {
+  "id": "w29",
+  "text": "buku",
+  "start": 11.94,
+  "end": 12.08
+ },
+ {
+  "id": "w30",
+  "text": "manual.",
+  "start": 12.08,
+  "end": 12.52
+ },
+ {
+  "id": "w31",
+  "text": "Pada",
+  "start": 13.42,
+  "end": 13.64
+ },
+ {
+  "id": "w32",
+  "text": "mobil",
+  "start": 13.64,
+  "end": 13.88
+ },
+ {
+  "id": "w33",
+  "text": "monokok,",
+  "start": 13.88,
+  "end": 14.54
+ },
+ {
+  "id": "w34",
+  "text": "letaknya",
+  "start": 14.78,
+  "end": 15.12
+ },
+ {
+  "id": "w35",
+  "text": "di",
+  "start": 15.12,
+  "end": 15.24
+ },
+ {
+  "id": "w36",
+  "text": "besi",
+  "start": 15.24,
+  "end": 15.42
+ },
+ {
+  "id": "w37",
+  "text": "memanjang",
+  "start": 15.42,
+  "end": 15.84
+ },
+ {
+  "id": "w38",
+  "text": "di",
+  "start": 15.84,
+  "end": 16.0
+ },
+ {
+  "id": "w39",
+  "text": "bawah",
+  "start": 16.0,
+  "end": 16.18
+ },
+ {
+  "id": "w40",
+  "text": "pintu.",
+  "start": 16.18,
+  "end": 16.86
+ },
+ {
+  "id": "w41",
+  "text": "Ada",
+  "start": 17.52,
+  "end": 17.78
+ },
+ {
+  "id": "w42",
+  "text": "tiga",
+  "start": 17.78,
+  "end": 18.06
+ },
+ {
+  "id": "w43",
+  "text": "aturan.",
+  "start": 18.06,
+  "end": 18.5
+ },
+ {
+  "id": "w44",
+  "text": "Satu,",
+  "start": 19.6,
+  "end": 20.16
+ },
+ {
+  "id": "w45",
+  "text": "permukaan",
+  "start": 20.3,
+  "end": 20.78
+ },
+ {
+  "id": "w46",
+  "text": "harus",
+  "start": 20.78,
+  "end": 20.98
+ },
+ {
+  "id": "w47",
+  "text": "rata",
+  "start": 20.98,
+  "end": 21.24
+ },
+ {
+  "id": "w48",
+  "text": "dan",
+  "start": 21.24,
+  "end": 21.48
+ },
+ {
+  "id": "w49",
+  "text": "keras.",
+  "start": 21.48,
+  "end": 21.88
+ },
+ {
+  "id": "w50",
+  "text": "Dua,",
+  "start": 22.83,
+  "end": 23.17
+ },
+ {
+  "id": "w51",
+  "text": "penumpang",
+  "start": 23.55,
+  "end": 23.87
+ },
+ {
+  "id": "w52",
+  "text": "turun,",
+  "start": 23.87,
+  "end": 24.47
+ },
+ {
+  "id": "w53",
+  "text": "rem",
+  "start": 24.67,
+  "end": 24.83
+ },
+ {
+  "id": "w54",
+  "text": "parkir",
+  "start": 24.83,
+  "end": 25.17
+ },
+ {
+  "id": "w55",
+  "text": "ditarik.",
+  "start": 25.17,
+  "end": 25.77
+ },
+ {
+  "id": "w56",
+  "text": "Tiga,",
+  "start": 26.49,
+  "end": 26.91
+ },
+ {
+  "id": "w57",
+  "text": "jangan",
+  "start": 27.41,
+  "end": 27.61
+ },
+ {
+  "id": "w58",
+  "text": "lama",
+  "start": 27.61,
+  "end": 27.81
+ },
+ {
+  "id": "w59",
+  "text": "menahan",
+  "start": 27.81,
+  "end": 28.07
+ },
+ {
+  "id": "w60",
+  "text": "beban,",
+  "start": 28.07,
+  "end": 28.55
+ },
+ {
+  "id": "w61",
+  "text": "pakai",
+  "start": 28.97,
+  "end": 29.13
+ },
+ {
+  "id": "w62",
+  "text": "jack",
+  "start": 29.13,
+  "end": 29.41
+ },
+ {
+  "id": "w63",
+  "text": "stand.",
+  "start": 29.41,
+  "end": 29.73
+ },
+ {
+  "id": "w64",
+  "text": "Contohnya",
+  "start": 30.65,
+  "end": 31.13
+ },
+ {
+  "id": "w65",
+  "text": "dongkrak",
+  "start": 31.13,
+  "end": 31.43
+ },
+ {
+  "id": "w66",
+  "text": "gunting",
+  "start": 31.43,
+  "end": 31.69
+ },
+ {
+  "id": "w67",
+  "text": "portable",
+  "start": 31.69,
+  "end": 32.13
+ },
+ {
+  "id": "w68",
+  "text": "di",
+  "start": 32.13,
+  "end": 32.33
+ },
+ {
+  "id": "w69",
+  "text": "link",
+  "start": 32.33,
+  "end": 32.47
+ },
+ {
+  "id": "w70",
+  "text": "bio.",
+  "start": 32.47,
+  "end": 32.81
+ },
+ {
+  "id": "w71",
+  "text": "Pastikan",
+  "start": 33.4,
+  "end": 34.14
+ },
+ {
+  "id": "w72",
+  "text": "kapasitasnya",
+  "start": 34.14,
+  "end": 34.86
+ },
+ {
+  "id": "w73",
+  "text": "sesuai",
+  "start": 34.86,
+  "end": 35.18
+ },
+ {
+  "id": "w74",
+  "text": "mobilmu.",
+  "start": 35.18,
+  "end": 35.78
+ },
+ {
+  "id": "w75",
+  "text": "Cek",
+  "start": 36.63,
+  "end": 36.81
+ },
+ {
+  "id": "w76",
+  "text": "buku",
+  "start": 36.81,
+  "end": 37.05
+ },
+ {
+  "id": "w77",
+  "text": "manual",
+  "start": 37.05,
+  "end": 37.31
+ },
+ {
+  "id": "w78",
+  "text": "mobilmu",
+  "start": 37.31,
+  "end": 37.79
+ },
+ {
+  "id": "w79",
+  "text": "hari",
+  "start": 37.79,
+  "end": 37.99
+ },
+ {
+  "id": "w80",
+  "text": "ini.",
+  "start": 37.99,
+  "end": 38.17
+ }
+]
