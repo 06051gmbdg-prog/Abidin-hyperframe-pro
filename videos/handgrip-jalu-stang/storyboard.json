@@ -1,0 +1,109 @@
+{
+  "presenterImage": "presenter-studio.png",
+  "light": true,
+  "darkPresenter": true,
+  "perScene": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "b1-grip.png",
+      "desc": "tangan di handgrip motor saat gerimis",
+      "head": "HUJAN,<br>TANGAN LICIN?"
+    },
+    {
+      "type": "photo",
+      "at": "Autofun",
+      "img": "b1-grip.png",
+      "desc": "handgrip motor",
+      "head": "HANDGRIP AUS<br>= GENGGAMAN LICIN",
+      "sub": "Autofun · 14 Okt 2026"
+    },
+    {
+      "type": "kinetic",
+      "at": "titik",
+      "word": "GENGGAMAN",
+      "lines": [
+        "Handgrip adalah titik kontak utama",
+        "Antara kamu dan motor"
+      ],
+      "img": "b3-stang.png"
+    },
+    {
+      "type": "ui",
+      "at": "Ganti",
+      "n": "",
+      "pillLabel": "GANTI KALAU",
+      "title": "TANDA HANDGRIP",
+      "topImg": "b1-grip.png",
+      "top": 970,
+      "cardH": 170,
+      "cards": [
+        {
+          "g": "bad",
+          "t": "LICIN"
+        },
+        {
+          "g": "bad",
+          "t": "LONGGAR"
+        },
+        {
+          "g": "bad",
+          "t": "MENGERAS"
+        },
+        {
+          "g": "bad",
+          "t": "LENGKET KENA PANAS"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "kalau"
+        },
+        {
+          "at": "longgar"
+        },
+        {
+          "at": "mengeras"
+        },
+        {
+          "at": "lengket"
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "at": "Jalu",
+      "img": "t4-jalu.png",
+      "desc": "jalu stang di ujung setang motor",
+      "head": "JALU STANG<br>BUKAN PAJANGAN",
+      "sub": "Autofun · 26 Mei 2023"
+    },
+    {
+      "type": "photo",
+      "at": "kesemutan",
+      "img": "t4-jalu.png",
+      "desc": "ujung setang motor",
+      "head": "GETARAN BERLEBIH<br>BIKIN KESEMUTAN",
+      "sub": "Autofun · Wahana Honda"
+    },
+    {
+      "type": "photo",
+      "at": "kencang",
+      "img": "b3-stang.png",
+      "desc": "setang motor",
+      "head": "BAUT JALU STANG<br>HARUS KENCANG"
+    },
+    {
+      "type": "product",
+      "at": "Contohnya",
+      "pillLabel": "CONTOH PRODUK",
+      "name": "HANDGRIP RCB HG77<br>+ JALU STANG CNC",
+      "lines": [
+        "Anti karat, anti licin (menurut listing)",
+        "Pastikan cocok dengan motormu"
+      ]
+    }
+  ]
+}

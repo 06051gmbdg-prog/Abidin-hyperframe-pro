@@ -1,0 +1,21 @@
+{
+  "slug": "handgrip-jalu-stang",
+  "mode": "tutorial",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "modelId": "eleven_multilingual_v2",
+  "language": "id",
+  "seed": 42,
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 1.0,
+    "use_speaker_boost": true
+  },
+  "scenes": [
+    {
+      "id": "vo",
+      "text": "Hujan turun, tanganmu licin di stang. Itu bukan hal sepele. Menurut Autofun, handgrip yang aus membuat genggaman licin, terutama saat hujan atau tangan berkeringat. Handgrip adalah titik kontak utama antara kamu dan motor. Ganti kalau licin, longgar, mengeras, atau lengket kena panas. Jalu stang juga bukan pajangan. Ia meredam getaran. Getaran berlebih bisa mengganggu aliran darah dan bikin tangan kesemutan. Pastikan baut jalu stang tetap kencang. Contohnya paket handgrip dan jalu stang CNC ada di link produk. Menurut listing, anti karat dan anti licin. Pastikan cocok dengan motormu."
+    }
+  ]
+}
