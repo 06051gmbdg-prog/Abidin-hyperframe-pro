@@ -37,23 +37,23 @@
       "pillLabel": "GANTI KALAU",
       "title": "TANDA HANDGRIP",
       "topImg": "b1-grip.png",
-      "top": 970,
+      "top": 800,
       "cardH": 170,
       "cards": [
         {
-          "g": "bad",
+          "g": "no",
           "t": "LICIN"
         },
         {
-          "g": "bad",
+          "g": "no",
           "t": "LONGGAR"
         },
         {
-          "g": "bad",
+          "g": "no",
           "t": "MENGERAS"
         },
         {
-          "g": "bad",
+          "g": "no",
           "t": "LENGKET KENA PANAS"
         }
       ],
