@@ -1,0 +1,120 @@
+{
+  "light": true,
+  "perScene": true,
+  "watermark": true,
+  "keys": [],
+  "scenes": [
+    {
+      "type": "photo",
+      "at": null,
+      "img": "ladang-beku.png",
+      "label": "ILUSTRASI",
+      "desc": "ladang beku",
+      "head": "1816:<br>TANPA MUSIM PANAS",
+      "sub": "Ilustrasi"
+    },
+    {
+      "type": "stat",
+      "at": "Pulau",
+      "pillLabel": "SUMBAWA, NTB",
+      "value": "2.850 M",
+      "caption": "TINGGI TAMBORA KINI",
+      "sub": "Gunung api aktif di Semenanjung Sanggar",
+      "label": "ABIDIN AI"
+    },
+    {
+      "type": "photo",
+      "at": "Sebelum",
+      "img": "kaldera-udara.png",
+      "label": "ILUSTRASI",
+      "desc": "kaldera tambora",
+      "head": "DULU ±4.000–4.300 M",
+      "sub": "Estimasi tinggi sebelum 1815 · Ilustrasi"
+    },
+    {
+      "type": "photo",
+      "at": "Pada",
+      "img": "letusan-malam.png",
+      "label": "ILUSTRASI",
+      "desc": "letusan",
+      "head": "10 APRIL 1815<br>VEI 7",
+      "sub": "Letusan terbesar dalam sejarah tercatat · Ilustrasi"
+    },
+    {
+      "type": "kinetic",
+      "at": "Kolom",
+      "word": "AWAN PANAS",
+      "lines": [
+        "Kolom abu menjulang puluhan kilometer",
+        "Awan panas mengalir sampai ke laut dan memicu tsunami"
+      ],
+      "img": "letusan-malam.png",
+      "label": "ILUSTRASI"
+    },
+    {
+      "type": "photo",
+      "at": "Kerajaan",
+      "img": "galian-abu.png",
+      "label": "ILUSTRASI",
+      "desc": "galian",
+      "head": "DESA TERKUBUR",
+      "sub": "Ditemukan 2004 di bawah abu ±3 m · Ilustrasi"
+    },
+    {
+      "type": "stat",
+      "at": "Tapi",
+      "pillLabel": "DAMPAK DI LANGIT",
+      "value": "±60 JUTA TON",
+      "size": 120,
+      "caption": "BELERANG KE ATMOSFER",
+      "sub": "Estimasi USGS · memantulkan sinar Matahari",
+      "label": "ABIDIN AI"
+    },
+    {
+      "type": "photo",
+      "at": "Suhu",
+      "img": "ladang-beku.png",
+      "label": "ILUSTRASI",
+      "desc": "ladang beku",
+      "head": "−0,4 S/D −0,8 °C",
+      "sub": "Belahan bumi utara, 1816 · Ilustrasi"
+    },
+    {
+      "type": "ui",
+      "at": "Jejaknya",
+      "n": "",
+      "pillLabel": "JEJAK 1816",
+      "title": "BUKTI & DAMPAK",
+      "cardH": 230,
+      "top": 760,
+      "cards": [
+        {
+          "g": "drop",
+          "t": "LAPISAN SULFUR DI INTI ES GREENLAND"
+        },
+        {
+          "g": "warn2",
+          "t": "KORBAN: PULUHAN RIBU HINGGA 100 RIBU+ (ESTIMASI)"
+        }
+      ],
+      "overlays": [
+        {
+          "at": "terekam"
+        },
+        {
+          "at": "diperkirakan"
+        }
+      ],
+      "label": "ABIDIN AI"
+    },
+    {
+      "type": "photo",
+      "at": "Satu",
+      "img": "kaldera-udara.png",
+      "label": "ILUSTRASI",
+      "desc": "kaldera",
+      "head": "TAMBORA<br>MASIH AKTIF",
+      "sub": "Ikuti ABIDIN AI untuk episode berikutnya · Ilustrasi"
+    }
+  ]
+}
