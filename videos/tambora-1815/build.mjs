@@ -118,18 +118,19 @@ S.forEach((sc, i) => {
     sc._kn = { phaseA, step, V };
     let vars = "", wv = "";
     for (let v = 0; v < V; v++) {
-      const f = FONTS[v % FONTS.length], cs = v % 2 ? 150 : 170;
+      const f = FONTS[v % FONTS.length], cs0 = Math.max(52, Math.min(100, Math.floor(876 / (0.62 * ((sc.word || "").length + 12))))), cs = v % 2 ? Math.round(cs0 * 0.9) : cs0; // muat 1080px, tidak melewati layar
       const lines = [];
       for (let r = -4; r <= 4; r++) {
-        const sz = r === 0 ? cs : 84 + Math.floor(rnd() * 50), off = -Math.floor(rnd() * 420) + 20, fam = FONTS[Math.floor(rnd() * FONTS.length)];
-        if (r === 0) lines.push(`<div class="kn-ln kn-c" style="${f};font-size:${cs}px"><span>${esc(slice(1 + Math.floor(rnd() * 2)))}</span><mark>${Wk}</mark><span>${esc(slice(2))}</span></div>`);
+        const sz = r === 0 ? cs : 46 + Math.floor(rnd() * 26), off = -Math.floor(rnd() * 420) + 20, fam = FONTS[Math.floor(rnd() * FONTS.length)];
+        if (r === 0) lines.push(`<div class="kn-ln kn-c" style="${f};font-size:${cs}px"><span>${esc(slice(1))}</span><mark>${Wk}</mark><span>${esc(slice(1))}</span></div>`);
         else lines.push(`<div class="kn-ln" style="${fam};font-size:${sz}px;margin-left:${off}px;opacity:${Math.max(0.45, 1 - Math.abs(r) * 0.1)}">${esc(slice(3 + Math.floor(rnd() * 3)))}</div>`);
       }
       const col = `<div class="kn-col" style="transform:translateY(${Math.floor(rnd() * 90) - 45}px)">${lines.join("")}</div>`;
       vars += `<div id="${id}v${v}" class="kn-var"><div class="kn-lay kn-bl" style="filter:url(#${id}mb)">${col}</div><div class="kn-lay kn-sh">${col}</div></div>`;
     }
     const WF = ['font-family:Liberation Serif,Georgia,serif;font-style:italic;font-weight:400;font-size:120px', 'font-family:Liberation Serif,Georgia,serif;font-weight:400;font-size:110px', 'font-family:Liberation Sans,Arial,sans-serif;font-weight:300;letter-spacing:0.28em;font-size:96px', 'font-family:Liberation Serif,Georgia,serif;font-style:italic;font-weight:700;font-size:124px', 'font-family:Liberation Sans,Arial,sans-serif;font-weight:800;font-size:112px'];
-    WF.forEach((f, k) => (wv += `<div id="${id}w${k}" class="kn-wv" style="${f}">${Wk}</div>`));
+    const wcap = Math.floor(940 / (Math.max(4, (sc.word || "").length) * 0.9));
+    WF.forEach((f, k) => (wv += `<div id="${id}w${k}" class="kn-wv" style="${f.replace(/font-size:(\d+)px/, (_, n) => `font-size:${Math.min(Math.round(n * 0.8), wcap)}px`)}">${Wk}</div>`));
     inner = `<svg width="0" height="0" style="position:absolute"><filter id="${id}mb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.5 16"/></filter><filter id="${id}cr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.014" numOctaves="4" seed="7" result="n"/><feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" diffuseConstant="1.05"><feDistantLight azimuth="40" elevation="62"/></feDiffuseLighting></filter></svg><div id="${id}p" class="kn-paper"><div class="kn-crumple" style="filter:url(#${id}cr)"></div>${vars}</div><div id="${id}d" class="kn-dark"${okk ? ` style="background-image:url('assets/img/${esc(sc.img)}')"` : ""}><div class="kn-shade"></div>${wv}</div>`;
   } else if (sc.type === "ui") {
     const okg = sc.topImg && fs.existsSync(path.join(proj, "assets/img", sc.topImg));
@@ -274,9 +275,9 @@ body{font-family:Inter,system-ui,sans-serif;color:${NAVY};-webkit-font-smoothing
 .kn-sh{-webkit-mask-image:linear-gradient(transparent 40%,#000 44%,#000 57%,transparent 61%);mask-image:linear-gradient(transparent 40%,#000 44%,#000 57%,transparent 61%)}
 .kn-col{width:1080px;color:#2a2a2a}
 .kn-ln{white-space:nowrap;line-height:1.28;color:#2a2a2a;overflow:visible}
-.kn-c{display:flex;justify-content:center;align-items:center;gap:34px;margin:10px 0;color:#1d1d1d}
+.kn-c{display:flex;justify-content:center;align-items:center;gap:22px;margin:10px 0;color:#1d1d1d}
 .kn-c span{opacity:.92}
-.kn-c mark{background:#F0E75C;color:#111;padding:0 28px;border-radius:2px}
+.kn-c mark{background:#F0E75C;color:#111;padding:0 18px;border-radius:2px}
 .kn-dark{background:radial-gradient(ellipse at 50% 40%,#555,#111);background-size:cover;background-position:50% 30%;opacity:0;z-index:2}
 .kn-shade{position:absolute;inset:0;background:rgba(0,0,0,.52)}
 .kn-wv{position:absolute;left:0;right:0;top:830px;font-size:150px;text-align:center;color:#fff;white-space:nowrap;opacity:0}
