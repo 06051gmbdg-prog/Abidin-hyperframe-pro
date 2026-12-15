@@ -105,32 +105,47 @@ S.forEach((sc, i) => {
   } else if (sc.type === "word") {
     inner = `${bg}<div class="pill"><span>${esc(sc.pillLabel || "TIPS")} ${sc.n ?? ""}</span></div>${sc.words.map((w, k) => `<div id="${id}w${k}" class="wd" style="top:${470 + k * (sc.size ? 230 : 270)}px;color:${k % 2 ? ACC : NAVY}${sc.size ? `;font-size:${sc.size}px` : ""}">${esc(w)}</div>`).join("")}<div id="${id}x" class="stats" style="top:1330px">${esc(sc.sub || "")}</div>`;
   } else if (sc.type === "kinetic") {
-    // Meniru referensi pengguna: kertas lecek + teks artikel berkedip cepat, kata kunci di kotak sorot kuning (ganti font tiap kedipan),
-    // lalu latar foto gelap dengan kata kunci putih berganti font. Teks sekitar buram (vertikal), hanya pita tengah yang tajam.
-    const Wk = esc(sc.word || ""), okk = sc.img && fs.existsSync(path.join(proj, "assets/img", sc.img));
-    const corpus = ((sc.lines && sc.lines.length ? sc.lines.join(". ") : "") + " " + (sc.lead || "") + " " + (sc.trail || "")).replace(/[.,:;!?]/g, " ").split(/\s+/).filter((w) => w.length > 1);
-    const words = corpus.length >= 8 ? corpus : [...corpus, "informasi", "penting", "untuk", "kita", "semua", "dengan", "cara", "yang", "tepat", "hari", "ini"];
-    let seed = 0; for (const ch of (sc.word || "x") + (sc.at || "")) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+    // Meniru referensi pengguna (15 Des 2026): layar kertas terang, kata kunci di kotak sorot kuning SELALU di tengah,
+    // teks koran di sekelilingnya berganti hampir tiap frame (~20x/detik) dengan font serif tebal/miring/biasa, terpotong di tepi layar.
+    // Tanpa fase foto gelap. Kolom nama koran memakai nama karangan (bukan media nyata).
+    const Wk = esc(sc.word || ""), WL = (sc.word || "").length || 4;
+    const FILL = ["Warga mengaku tidak menyangka kejadian itu", "Pihak berwenang masih menyelidiki hal tersebut", "Sumber menyebut keputusan belum final", "Saksi mata mengatakan semuanya berlangsung cepat", "Penjelasan resmi belum disampaikan kepada publik", "Beberapa orang menilai kejadian ini bukan yang pertama", "Pernyataan itu dibantah oleh pihak terkait", "Informasi masih terus diperbarui hingga malam", "Para ahli meminta masyarakat tetap tenang", "Tidak ada keterangan tambahan sampai berita ini diturunkan"];
+    const corpus = ((sc.lines || []).join(" ") + " " + (sc.lead || "") + " " + (sc.trail || "") + " " + FILL.join(" ")).replace(/[.,:;!?"]/g, " ").split(/\s+/).filter((w) => w.length > 1);
+    let seed = 7; for (const ch of (sc.word || "x") + (sc.at || "")) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
     const rnd = () => { seed = (seed + 0x6d2b79f5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-    const slice = (n) => { const st = Math.floor(rnd() * words.length); return Array.from({ length: n }, (_, q) => words[(st + q) % words.length]).join(" "); };
-    const FONTS = ['font-family:Liberation Sans,Arial,sans-serif;font-weight:800', 'font-family:Liberation Serif,Georgia,serif;font-weight:700', 'font-family:Liberation Sans Narrow,Arial Narrow,Arial,sans-serif;font-weight:800;letter-spacing:-0.04em', 'font-family:DejaVu Sans,Verdana,sans-serif;font-weight:700', 'font-family:Liberation Serif,Georgia,serif;font-weight:400;font-style:italic'];
-    const phaseA = Math.max(1.4, Math.min(3.6, (sc.end - sc.start) * 0.55)), step = 0.22, V = Math.max(4, Math.min(16, Math.round(phaseA / step)));
-    sc._kn = { phaseA, step, V };
-    let vars = "", wv = "";
+    const pick = (a) => a[Math.floor(rnd() * a.length)];
+    const slice = (n) => { const st = Math.floor(rnd() * corpus.length); return Array.from({ length: n }, (_, q) => corpus[(st + q) % corpus.length]).join(" "); };
+    const SER = "font-family:Liberation Serif,Georgia,'Times New Roman',serif", SER2 = "font-family:DejaVu Serif,Georgia,serif";
+    const FONTS = [`${SER};font-weight:700`, `${SER};font-weight:700`, `${SER};font-weight:400`, `${SER};font-weight:700;font-style:italic`, `${SER2};font-weight:700`, `${SER2};font-weight:700;font-style:italic`, `${SER};font-weight:400;font-style:italic`];
+    const NAMES = ["HARIAN SEPUTAR KITA", "WARTA TENGAH KOTA", "SUARA YANG BELUM TERBIT", "BERITA ENTAH SIAPA", "KORAN PAGI RIBUT", "KABAR DARI GANG SEBELAH", "LEMBAR PERISTIWA", "GEMA PASAR MALAM"], DAYS = ["SEN", "SEL", "RAB", "KAM", "JUM", "SAB", "MIN"], MON = ["JAN", "FEB", "MAR", "APR", "MEI", "JUN", "JUL", "AGU", "SEP", "OKT", "NOV", "DES"];
+    const fsK = Math.max(70, Math.min(170, Math.floor(800 / (0.6 * WL + 0.9)))); // kata kunci muat di kotak <= ~880px
+    const step = 0.05, V = Math.max(6, Math.min(110, Math.ceil((sc.end - sc.start + 0.3) / step)));
+    sc._kn = { step, V };
+    let vars = "";
     for (let v = 0; v < V; v++) {
-      const f = FONTS[v % FONTS.length], cs = v % 2 ? 150 : 170;
-      const lines = [];
-      for (let r = -4; r <= 4; r++) {
-        const sz = r === 0 ? cs : 84 + Math.floor(rnd() * 50), off = -Math.floor(rnd() * 420) + 20, fam = FONTS[Math.floor(rnd() * FONTS.length)];
-        if (r === 0) lines.push(`<div class="kn-ln kn-c" style="${f};font-size:${cs}px"><span>${esc(slice(1 + Math.floor(rnd() * 2)))}</span><mark>${Wk}</mark><span>${esc(slice(2))}</span></div>`);
-        else lines.push(`<div class="kn-ln" style="${fam};font-size:${sz}px;margin-left:${off}px;opacity:${Math.max(0.45, 1 - Math.abs(r) * 0.1)}">${esc(slice(3 + Math.floor(rnd() * 3)))}</div>`);
+      const f = pick(FONTS), cy = 960, lay = [];
+      const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+      // baris tengah: [teks kiri terpotong][kotak kuning di tengah][teks kanan terpotong]
+      const q = rnd() < 0.3 ? "&ldquo;" : "";
+      lay.push(`<div class="kn-row" style="top:${cy - fsK * 0.62}px;height:${fsK * 1.24}px;font-size:${fsK}px;${f}"><div class="kn-l"><span>${esc(slice(2 + Math.floor(rnd() * 2)))} ${q}</span></div><mark style="padding:0 ${Math.round(fsK * 0.2)}px">${Wk}</mark><div class="kn-r"><span>${esc(slice(2 + Math.floor(rnd() * 2)))}</span></div></div>`);
+      // baris atas/bawah: teks lebih besar/tebal atau abu-abu, geser horizontal acak, terpotong
+      for (const dir of [-1, 1]) {
+        let edge = fsK * 0.62; // tepi bawah/atas baris tengah; baris tetangga menempel rapat seperti referensi
+        for (let k = 0; k < 2; k++) {
+          const sz = Math.round(fsK * (k === 0 ? 0.72 + rnd() * 0.3 : 0.4 + rnd() * 0.3)), top = cy + dir * (edge + sz * 0.62) - sz * 0.6;
+          if (k === 1 && rnd() < 0.35) break;
+          const bold = rnd() < 0.5, ln = slice(4 + Math.floor(rnd() * 3));
+          lay.push(`<div class="kn-ln" style="top:${Math.round(top)}px;font-size:${sz}px;${pick(FONTS)};margin-left:${-Math.floor(rnd() * 700) + 60}px;color:${bold ? "#1c1c1c" : "#5b5b5b"}">${bold && rnd() < 0.4 ? "&ldquo;" : ""}${esc(cap(ln))}</div>`);
+          edge += sz * 1.15;
+        }
+        if (rnd() < 0.7) lay.push(`<div class="kn-ln kn-sm" style="top:${Math.round(cy + dir * (edge + 30 + rnd() * 120))}px;margin-left:${-Math.floor(rnd() * 500) + 40}px">${esc(cap(slice(9)))}</div>`);
       }
-      const col = `<div class="kn-col" style="transform:translateY(${Math.floor(rnd() * 90) - 45}px)">${lines.join("")}</div>`;
-      vars += `<div id="${id}v${v}" class="kn-var"><div class="kn-lay kn-bl" style="filter:url(#${id}mb)">${col}</div><div class="kn-lay kn-sh">${col}</div></div>`;
+      // nama koran karangan + garis rambut
+      if (rnd() < 0.55) lay.push(`<div class="kn-mast" style="top:${Math.round(cy - fsK * 2.6 - 40 - rnd() * 120)}px">${pick(NAMES)}<small>${pick(DAYS)} · ${Math.ceil(rnd() * 28)} ${pick(MON)} ${1960 + Math.floor(rnd() * 60)} · VOL.${100 + Math.floor(rnd() * 900)} NO.${Math.ceil(rnd() * 300)}</small></div>`);
+      if (rnd() < 0.55) lay.push(`<div class="kn-rule" style="top:${Math.round(cy - fsK * 0.52)}px;left:${-Math.floor(rnd() * 120)}px;right:${-Math.floor(rnd() * 120)}px"></div>`);
+      vars += `<div id="${id}v${v}" class="kn-var" style="transform:scale(${(1 + rnd() * 0.06).toFixed(3)})">${lay.join("")}</div>`;
     }
-    const WF = ['font-family:Liberation Serif,Georgia,serif;font-style:italic;font-weight:400;font-size:120px', 'font-family:Liberation Serif,Georgia,serif;font-weight:400;font-size:110px', 'font-family:Liberation Sans,Arial,sans-serif;font-weight:300;letter-spacing:0.28em;font-size:96px', 'font-family:Liberation Serif,Georgia,serif;font-style:italic;font-weight:700;font-size:124px', 'font-family:Liberation Sans,Arial,sans-serif;font-weight:800;font-size:112px'];
-    WF.forEach((f, k) => (wv += `<div id="${id}w${k}" class="kn-wv" style="${f}">${Wk}</div>`));
-    inner = `<svg width="0" height="0" style="position:absolute"><filter id="${id}mb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.5 16"/></filter><filter id="${id}cr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.014" numOctaves="4" seed="7" result="n"/><feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" diffuseConstant="1.05"><feDistantLight azimuth="40" elevation="62"/></feDiffuseLighting></filter></svg><div id="${id}p" class="kn-paper"><div class="kn-crumple" style="filter:url(#${id}cr)"></div>${vars}</div><div id="${id}d" class="kn-dark"${okk ? ` style="background-image:url('assets/img/${esc(sc.img)}')"` : ""}><div class="kn-shade"></div>${wv}</div>`;
+    inner = `<div id="${id}p" class="kn-paper">${vars}</div>`;
   } else if (sc.type === "ui") {
     const okg = sc.topImg && fs.existsSync(path.join(proj, "assets/img", sc.topImg));
     const top = sc.topImg ? (okg ? `<img id="${id}g" class="uimg" src="assets/img/${esc(sc.topImg)}">` : `<div id="${id}g" class="uimg ph2">GAMBAR AI<br>${esc(sc.desc || sc.topImg)}</div>`) : `<div class="ttl">${esc(sc.title)}</div>`;
@@ -172,18 +187,10 @@ S.forEach((sc, i) => {
     tl.push(`tl.fromTo("#${id}x",{y:40,opacity:0},{y:0,opacity:1,duration:0.4},${fx(t0 + 0.2 + sc.words.length * 0.45)});`);
   }
   if (sc.type === "kinetic" && sc._kn) {
-    const { phaseA, step, V } = sc._kn, tB = fx(t0 + phaseA);
+    const { step, V } = sc._kn;
     for (let v = 0; v < V; v++) {
       tl.push(`tl.set("#${id}v${v}",{opacity:1},${fx(t0 + v * step)});`);
       tl.push(`tl.set("#${id}v${v}",{opacity:0},${fx(t0 + (v + 1) * step)});`);
-    }
-    tl.push(`tl.fromTo("#${id}p .kn-crumple",{scale:1.0},{scale:1.08,duration:${fx(phaseA)},ease:"none"},${t0});`);
-    tl.push(`tl.fromTo("#${id}d",{opacity:0},{opacity:1,duration:0.12,ease:"none"},${tB});`);
-    tl.push(`tl.fromTo("#${id}d",{scale:1.0},{scale:1.12,duration:${dur},ease:"none"},${tB});`);
-    for (let k = 0; k < 5; k++) {
-      const last = k === 4;
-      tl.push(`tl.set("#${id}w${k}",{opacity:1},${fx(tB + 0.08 + k * 0.2)});`);
-      if (!last) tl.push(`tl.set("#${id}w${k}",{opacity:0},${fx(tB + 0.08 + (k + 1) * 0.2)});`);
     }
   }
   if (sc.type === "ui" && sc.topImg) tl.push(`tl.fromTo("#${id}g",{scale:0.9,opacity:0},{scale:1,opacity:1,duration:0.5,ease:"power3.out"},${fx(t0 + 0.1)});`);
@@ -265,22 +272,17 @@ body{font-family:Inter,system-ui,sans-serif;color:${NAVY};-webkit-font-smoothing
 .stat{position:absolute;left:0;right:0;top:520px;text-align:center;font-size:330px;line-height:1;font-weight:900;letter-spacing:-0.04em;color:${ACC};opacity:0;z-index:3}
 .statl{position:absolute;left:50px;right:50px;top:930px;text-align:center;font-size:62px;font-weight:900;color:${NAVY};opacity:0;z-index:3}
 .stats{position:absolute;left:50px;right:50px;top:1060px;text-align:center;font-size:48px;font-weight:700;color:#7A6A55;opacity:0;z-index:3}
-.kn-paper,.kn-dark{position:absolute;inset:0}
-.kn-paper{background:#E7E6E2;overflow:hidden;z-index:1}
-.kn-crumple{position:absolute;inset:-6%;background:#bdbdbd;mix-blend-mode:multiply;opacity:.95}
-.kn-var{position:absolute;inset:0;opacity:0}
-.kn-lay{position:absolute;inset:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.kn-bl{filter:blur(9px)}
-.kn-sh{-webkit-mask-image:linear-gradient(transparent 40%,#000 44%,#000 57%,transparent 61%);mask-image:linear-gradient(transparent 40%,#000 44%,#000 57%,transparent 61%)}
-.kn-col{width:1080px;color:#2a2a2a}
-.kn-ln{white-space:nowrap;line-height:1.28;color:#2a2a2a;overflow:visible}
-.kn-c{display:flex;justify-content:center;align-items:center;gap:34px;margin:10px 0;color:#1d1d1d}
-.kn-c span{opacity:.92}
-.kn-c mark{background:#F0E75C;color:#111;padding:0 28px;border-radius:2px}
-.kn-dark{background:radial-gradient(ellipse at 50% 40%,#555,#111);background-size:cover;background-position:50% 30%;opacity:0;z-index:2}
-.kn-shade{position:absolute;inset:0;background:rgba(0,0,0,.52)}
-.kn-wv{position:absolute;left:0;right:0;top:830px;font-size:150px;text-align:center;color:#fff;white-space:nowrap;opacity:0}
-.kn-wv:last-child{opacity:0}
+.kn-paper{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#f4f4f2 0%,#e4e4e0 70%,#d6d6d2 100%);overflow:hidden}
+.kn-var{position:absolute;inset:0;opacity:0;overflow:hidden;transform-origin:50% 50%}
+.kn-row{position:absolute;left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;white-space:nowrap;color:#1d1d1d;text-shadow:0 3px 6px rgba(0,0,0,.22);line-height:1.1}
+.kn-row mark{background:#F7EA3B;color:#111;border-radius:2px;line-height:1.05;text-shadow:none}
+.kn-l,.kn-r{min-width:0;overflow:hidden;display:flex}
+.kn-l{justify-content:flex-end}.kn-l span,.kn-r span{white-space:nowrap;padding:0 .3em}
+.kn-ln{position:absolute;left:0;white-space:nowrap;line-height:1.15;text-shadow:0 2px 5px rgba(0,0,0,.18)}
+.kn-sm{font-family:Liberation Serif,Georgia,serif;font-size:30px;color:#777;text-shadow:none}
+.kn-mast{position:absolute;left:0;right:0;text-align:center;font-family:Liberation Sans,Arial,sans-serif;font-weight:700;font-size:34px;color:#222;letter-spacing:.02em}
+.kn-mast small{display:block;font-weight:400;font-size:22px;color:#777;margin-top:8px;letter-spacing:.04em}
+.kn-rule{position:absolute;height:2px;background:#222;opacity:.85}
 .wd{position:absolute;left:30px;right:30px;text-align:center;font-size:190px;line-height:1;font-weight:900;letter-spacing:-0.04em;opacity:0;z-index:3;white-space:nowrap}
 .wg{position:absolute;left:70px;right:70px;height:290px;display:flex;align-items:center;gap:36px;padding:0 50px;background:${BLUE2};border:4px solid ${ORG};border-radius:44px;font-size:58px;font-weight:900;line-height:1.1;opacity:0;z-index:3;box-shadow:0 24px 50px rgba(150,100,30,0.28)}
 .pimg{position:absolute;left:240px;top:340px;width:600px;height:625px;object-fit:cover;border-radius:36px;border:4px solid ${ORG};z-index:3}
